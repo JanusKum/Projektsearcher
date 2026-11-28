@@ -48,9 +48,9 @@ a, b = int(HUSH0 * SR), int(HUSH1 * SR); mus[a:b] *= .05; fx[a:b] = 0
 venv = uniform_filter1d(maximum_filter1d(np.abs(vo).max(1), int(.25 * SR)), int(.12 * SR)); kv = np.clip(venv / (venv.max() * .25 + 1e-9), 0, 1)
 duck = 1 - (1 - 10 ** (-10 / 20)) * kv
 band = np.stack([bp(mus[:, c], 300, 4000) for c in range(2)], 1); musd = (mus - band * (.6 * kv)[:, None]) * duck[:, None]
-mix = musd * .7 + fx * .5 * (1 - .3 * kv)[:, None] + vo
+mix = musd * 1.6 + fx * .5 * (1 - .3 * kv)[:, None] + vo
 mix = mix / (np.abs(mix).max() + 1e-9) * .89
 mix = np.stack([limit(mix[:, 0], .7), limit(mix[:, 1], .7)], 1) / .7 * .85
 os.makedirs(os.path.join(HERE, 'out'), exist_ok=True); sf.write(os.path.join(HERE, 'out', 'mix.wav'), mix.astype(np.float32), SR, subtype='FLOAT')
 r = lambda a, b, x: 20 * np.log10(np.sqrt((x[int(a * SR):int(b * SR)] ** 2).mean()) + 1e-12)
-print('voice', ' '.join(f'{r(a, a + 2, vo):.0f}' for a in range(0, 36, 2))); print('music', ' '.join(f'{r(a, a + 2, musd * .7):.0f}' for a in range(0, 36, 2)))
+print('voice', ' '.join(f'{r(a, a + 2, vo):.0f}' for a in range(0, 36, 2))); print('music', ' '.join(f'{r(a, a + 2, musd * 1.6):.0f}' for a in range(0, 36, 2)))

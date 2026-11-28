@@ -1,0 +1,16 @@
+UNSICHTBAR — Credits
+
+Picture, score and sound effects: made entirely in code for this film (Canvas 2D, a 2D ray tracer, numpy synthesis). No stock footage, samples or generated images. Aircraft outlines are generic.
+
+Fonts
+  IBM Plex Sans — Copyright IBM Corp. — SIL Open Font License 1.1 — https://github.com/google/fonts/tree/main/ofl/ibmplexsans
+  JetBrains Mono — Copyright The JetBrains Mono Project Authors — SIL Open Font License 1.1 — https://github.com/google/fonts/tree/main/ofl/jetbrainsmono
+
+Voice
+  German narration: vidIQ AI voiceover, voice "Ben - Effortless and Casual". Check vidIQ's terms for the generated voiceover before commercial use.
+
+Software
+  Lemo-Opuscar film toolkit (render tools; Radar Sweep Documentary style) — https://github.com/lemomo-ai/lemo-opuscar (see its LICENSE)
+  numpy, scipy, soundfile, soxr (BSD/MIT-style licences), ffmpeg (LGPL/GPL)
+
+Facts and sources: FACTS.md.

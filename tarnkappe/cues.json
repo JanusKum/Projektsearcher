@@ -1,0 +1,57 @@
+[
+ {
+  "t0": 0.4,
+  "t1": 3.0,
+  "text": "Dieses Flugzeug ist über 50 Meter breit."
+ },
+ {
+  "t0": 3.0,
+  "t1": 6.6,
+  "text": "Auf dem Radar ist es so klein wie ein Vogel."
+ },
+ {
+  "t0": 7.0,
+  "t1": 9.0,
+  "text": "Radar ist ein Echo:"
+ },
+ {
+  "t0": 9.0,
+  "t1": 12.3,
+  "text": "Ein Puls fliegt los, trifft etwas und kommt zurück."
+ },
+ {
+  "t0": 12.6,
+  "t1": 15.4,
+  "text": "Ein normales Flugzeug hat Kanten und Ecken."
+ },
+ {
+  "t0": 15.4,
+  "t1": 19.7,
+  "text": "Die werfen das Echo direkt zurück. Hell. Unübersehbar."
+ },
+ {
+  "t0": 20.0,
+  "t1": 22.4,
+  "text": "Der Tarnkappenbomber ist so geformt,"
+ },
+ {
+  "t0": 22.4,
+  "t1": 25.4,
+  "text": "dass er die Wellen wegspiegelt. Weg vom Radar."
+ },
+ {
+  "t0": 25.7,
+  "t1": 29.4,
+  "text": "Und was trotzdem trifft, schluckt eine spezielle Beschichtung."
+ },
+ {
+  "t0": 30.0,
+  "t1": 32.2,
+  "text": "Zurück kommt fast nichts."
+ },
+ {
+  "t0": 32.2,
+  "t1": 34.8,
+  "text": "Ein Vogel. Oder gar nichts."
+ }
+]

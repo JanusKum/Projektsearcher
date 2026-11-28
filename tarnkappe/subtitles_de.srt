@@ -1,0 +1,43 @@
+1
+00:00:00,400 --> 00:00:03,000
+Dieses Flugzeug ist über 50 Meter breit.
+
+2
+00:00:03,000 --> 00:00:06,600
+Auf dem Radar ist es so klein wie ein Vogel.
+
+3
+00:00:07,000 --> 00:00:09,000
+Radar ist ein Echo:
+
+4
+00:00:09,000 --> 00:00:12,300
+Ein Puls fliegt los, trifft etwas und kommt zurück.
+
+5
+00:00:12,600 --> 00:00:15,400
+Ein normales Flugzeug hat Kanten und Ecken.
+
+6
+00:00:15,400 --> 00:00:19,700
+Die werfen das Echo direkt zurück. Hell. Unübersehbar.
+
+7
+00:00:20,000 --> 00:00:22,400
+Der Tarnkappenbomber ist so geformt,
+
+8
+00:00:22,400 --> 00:00:25,400
+dass er die Wellen wegspiegelt. Weg vom Radar.
+
+9
+00:00:25,700 --> 00:00:29,400
+Und was trotzdem trifft, schluckt eine spezielle Beschichtung.
+
+10
+00:00:30,000 --> 00:00:32,200
+Zurück kommt fast nichts.
+
+11
+00:00:32,200 --> 00:00:34,800
+Ein Vogel. Oder gar nichts.
