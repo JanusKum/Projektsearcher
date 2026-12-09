@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Q1-Übungen – Der zerbrochne Krug & Erörterung</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Inter", "DejaVu Sans", Arial, sans-serif;
+    font-size: 8.6pt; line-height: 1.32; color: #111;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .page {
+    width: 210mm; height: 297mm; padding: 9mm 10mm 8mm;
+    overflow: hidden; page-break-after: always; break-after: page;
+    display: flex; flex-direction: column;
+  }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+  header {
+    display: flex; justify-content: space-between; align-items: flex-end;
+    border-bottom: 2.2pt solid #111; padding-bottom: 2mm; margin-bottom: 3mm;
+  }
+  header .nr { font-size: 8pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #444; }
+  header h1 { font-size: 17pt; margin: 0; line-height: 1.1; font-weight: 800; }
+  header .sub { font-size: 8pt; color: #444; text-align: right; }
+  .cols { display: flex; gap: 4mm; flex: 1; min-height: 0; }
+  .col { flex: 1; display: flex; flex-direction: column; gap: 2.6mm; min-width: 0; }
+  .box { border: 0.8pt solid #333; border-radius: 2mm; padding: 2mm 2.6mm 2.2mm; }
+  .box h2 {
+    font-size: 9.6pt; margin: -2mm -2.6mm 1.6mm; padding: 1.2mm 2.6mm;
+    background: #e6e6e6; border-bottom: 0.8pt solid #333; border-radius: 2mm 2mm 0 0;
+    font-weight: 800;
+  }
+  .box.key { border-width: 1.6pt; }
+  .box.key h2 { background: #222; color: #fff; }
+  h3 { font-size: 8.8pt; margin: 1.4mm 0 .6mm; font-weight: 800; }
+  p { margin: 0 0 1mm; }
+  ul, ol { margin: 0 0 1mm; padding-left: 4.2mm; }
+  li { margin: 0 0 .5mm; }
+  b, strong { font-weight: 700; }
+  table { width: 100%; border-collapse: collapse; font-size: 8.1pt; }
+  th, td { border: 0.6pt solid #666; padding: .8mm 1.2mm; vertical-align: top; text-align: left; }
+  th { background: #efefef; font-weight: 700; }
+  .tip { background: #f2f2f2; border-left: 2.4pt solid #111; padding: 1.2mm 2mm; margin: 1mm 0; }
+  .small { font-size: 7.8pt; color: #333; }
+  .two { display: flex; gap: 2mm; }
+  .two > div { flex: 1; }
+  .line { border-bottom: 0.6pt dotted #555; height: 5.2mm; }
+  .chk li { list-style: none; margin-left: -4.2mm; }
+  .chk li::before { content: "☐  "; font-size: 9pt; }
+  .tag { display: inline-block; border: 0.7pt solid #111; border-radius: 1mm; padding: 0 1.2mm; font-size: 7.4pt; font-weight: 700; }
+  .flow { display: flex; align-items: stretch; gap: 1mm; margin: 1mm 0; }
+  .flow div { flex: 1; border: 0.8pt solid #333; border-radius: 1.4mm; padding: 1mm; text-align: center; font-size: 7.9pt; }
+  .flow div b { display: block; font-size: 8.6pt; }
+  .arrow { flex: 0 0 auto !important; border: none !important; padding: 1mm 0 !important; align-self: center; }
+  footer { font-size: 7pt; color: #666; text-align: right; margin-top: 2mm; }
+  .q { font-weight: 700; margin-top: 1mm; }
+</style>
+</head>
+<body>
+
+<!-- ===================== A ===================== -->
+<section class="page">
+  <header>
+    <div><div class="nr">Q1-Übungsblatt A</div><h1>Sachtextanalyse auf Q1-Niveau</h1></div>
+    <div class="sub">Material: Florian L. Arnold, „Dieser Kleist<br>wird zur Gegenwart“ (2022)</div>
+  </header>
+  <div class="cols">
+    <div class="col">
+      <div class="box key">
+        <h2>Anforderungsbereiche (AFB) und Operatoren</h2>
+        <table>
+          <tr><th style="width:17%">AFB</th><th style="width:33%">Was verlangt wird</th><th>Typische Operatoren</th></tr>
+          <tr><td><b>I</b> Wiedergabe</td><td>Inhalte richtig und strukturiert erfassen</td><td>darstellen, zusammenfassen, beschreiben</td></tr>
+          <tr><td><b>II</b> Anwendung</td><td>Mittel und Strukturen erkennen und ihre Funktion erklären</td><td>analysieren, untersuchen, erläutern, einordnen</td></tr>
+          <tr><td><b>III</b> Urteil</td><td>begründet bewerten, abwägen, eigene Position entwickeln</td><td>erörtern, beurteilen, Stellung nehmen, prüfen</td></tr>
+        </table>
+        <p class="tip"><b>Q1-Maßstab:</b> Nicht nur benennen („Das ist eine Metapher“), sondern immer die <b>Funktion für die Aussageabsicht</b> erklären. Erst dann ist es AFB II.</p>
+      </div>
+      <div class="box">
+        <h2>A1: Gedankengang gliedern <span class="tag">AFB I/II</span></h2>
+        <p>Gliedere Arnolds Text in <b>5 Sinnabschnitte</b>. Gib jeweils die Zeilen, eine Überschrift und die <b>Funktion</b> des Abschnitts im Gedankengang an (z. B. Hinführung, Beleg, Wendepunkt, Fazit).</p>
+        <table>
+          <tr><th style="width:15%">Z.</th><th style="width:38%">Überschrift</th><th>Funktion</th></tr>
+          <tr><td>&nbsp;</td><td></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td></tr>
+        </table>
+      </div>
+      <div class="box">
+        <h2>A2: Kernthese formulieren <span class="tag">AFB I</span></h2>
+        <p>Formuliere Arnolds Kernthese in <b>einem</b> Satz, in indirekter Rede (Konjunktiv I). Die These muss sowohl das <i>Was</i> (Wirkung der Inszenierung) als auch das <i>Wie</i> (Mittel der Inszenierung) enthalten.</p>
+        <div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="box">
+        <h2>A3: Argumentationsweise bestimmen <span class="tag">AFB II</span></h2>
+        <p>Bestimme den <b>Argumenttyp</b> und erläutere seine <b>Funktion</b>:</p>
+        <ol type="a">
+          <li>„Heute gilt es […] als eines der besten Gerichtsstücke deutscher Sprache.“ (Z. 4 ff.)</li>
+          <li>„Wenn man das Thema des Machtmissbrauchs […] ernstlich thematisieren will, muss man den Weg der Komödie verlassen.“ (Z. 38 ff.)</li>
+          <li>„Indem man […] die Handlung in ein geometrisch-konnotationsfreies Bühnenbild einsetzt, wird dieses Stück zur Gegenwart.“ (Z. 54 ff.)</li>
+        </ol>
+        <p class="small">Zur Auswahl: Faktenargument · normatives Argument · Autoritätsargument · Kausalargument · Analogieargument · Werturteil</p>
+      </div>
+      <div class="box">
+        <h2>A4: Sprache und Funktion <span class="tag">AFB II</span></h2>
+        <p>Bestimme jeweils das <b>sprachliche Mittel</b> und erläutere seine <b>Funktion</b> im Zusammenhang mit Arnolds Aussageabsicht (Dreischritt: Mittel, Zitat, Funktion).</p>
+        <ol type="a">
+          <li>„noch ausgepfiffen. Heute gilt es […] als eines der besten […]“ (Z. 4 ff.)</li>
+          <li>„Kleindespot“ (Z. 30)</li>
+          <li>„Biotop aus kleinen Betrügereien, Gefälligkeiten und Ruchlosigkeiten“ (Z. 32 f.)</li>
+          <li>„Kokon aus Korruption und Rechtsbeugung“ (Z. 36)</li>
+          <li>„Gerieten bis hierhin ‚nur‘ die Ordnung, die Staatsraison, das Gesetz an die Grenze der Belastbarkeit, so ist es nun die Unschuld, die Menschlichkeit, die Familie.“ (Z. 43 ff.)</li>
+          <li>„Eve, nun allein im Rampenlicht, […] wird vollends sichtbar als das eigentliche Opfer.“ (Z. 49 ff.)</li>
+        </ol>
+        <p class="tip"><b>Für Bestnoten:</b> Zeig, wie mehrere Mittel <b>zusammenwirken</b>. Die Metaphern in c) und d) bauen zum Beispiel gemeinsam ein Bild von Adams abgeschlossenem Machtsystem auf.</p>
+      </div>
+      <div class="box">
+        <h2>A5: Textsorte prüfen <span class="tag">AFB II/III</span></h2>
+        <p>Nenne drei Merkmale einer <b>Theaterkritik (Rezension)</b> und weise sie am Text nach. Beurteile anschließend: Ist Arnolds Text eher <b>informierend</b> oder eher <b>wertend</b>? Begründe mit zwei Textstellen.</p>
+        <div class="line"></div><div class="line"></div>
+      </div>
+      <div class="box key">
+        <h2>A6: Behauptung am Drama prüfen <span class="tag">AFB III</span></h2>
+        <p>Arnold behauptet, die Schwerpunktsetzung auf Eve als „das eigentliche Opfer“ sei „von Kleist angelegt“ (Z. 52 f.).</p>
+        <p><b>Prüfe</b> diese Behauptung am Dramentext. Finde mindestens <b>zwei Belege dafür</b> und <b>einen Einwand dagegen</b> (Tipp: Wer steht bei Kleist im Mittelpunkt der Handlung? Wie viel Raum bekommt Eves Perspektive?).</p>
+        <div class="line"></div><div class="line"></div><div class="line"></div>
+      </div>
+    </div>
+  </div>
+  <footer>Q1-Übungsblatt A · Sachtextanalyse · Erwartungshorizont auf Blatt E1</footer>
+</section>
+
+<!-- ===================== B ===================== -->
+<section class="page">
+  <header>
+    <div><div class="nr">Q1-Übungsblatt B</div><h1>Argumentieren auf Q1-Niveau</h1></div>
+    <div class="sub">Gewichten · Entkräften · Differenzieren<br>Gattungstheorie · Fehlschlüsse</div>
+  </header>
+  <div class="cols">
+    <div class="col">
+      <div class="box">
+        <h2>B1: Argumente gewichten <span class="tag">AFB III</span></h2>
+        <p><b>These:</b> <i>Kleists Lustspiel entlarvt Machtmissbrauch, statt ihn zu verharmlosen.</i></p>
+        <p>Bringe die Argumente in eine Rangfolge (1 = am stärksten). Streiche <b>Scheinargumente</b> durch und begründe deine Gewichtung mit Kriterien (Textnähe, Reichweite, Bezug zur These).</p>
+        <table>
+          <tr><th>Argument</th><th style="width:10mm">Rang</th></tr>
+          <tr><td>a) Das Publikum lacht über Adam.</td><td></td></tr>
+          <tr><td>b) Die analytische Struktur zwingt den Täter, sich als Richter selbst zu überführen. So wird die Manipulation Schritt für Schritt offengelegt.</td><td></td></tr>
+          <tr><td>c) Walter vertuscht. Damit richtet sich die Kritik nicht nur gegen einen Einzeltäter, sondern gegen das System.</td><td></td></tr>
+          <tr><td>d) Kleist ist einer der bedeutendsten deutschen Dramatiker.</td><td></td></tr>
+          <tr><td>e) Eves erzwungenes Schweigen zeigt die Folgen der Macht für das Opfer.</td><td></td></tr>
+          <tr><td>f) Das Verlachen schafft Distanz, die kritisches Nachdenken erst ermöglicht.</td><td></td></tr>
+        </table>
+        <p class="q">Begründung der Gewichtung:</p><div class="line"></div><div class="line"></div><div class="line"></div>
+        <p class="small"><b>Kriterien für starke Argumente:</b> konkreter Textbeleg · erklärt Ursachen, nicht nur Wirkungen · trifft die These im Kern · ist nicht leicht zu widerlegen</p>
+      </div>
+      <div class="box">
+        <h2>B2: Gegenargumente entkräften <span class="tag">AFB III</span></h2>
+        <p>Schreibe zu jedem Einwand eine <b>Entkräftung</b> mit dem Muster <i>„Zwar …, doch …“</i> (zugestehen, dann einschränken) und einem Textbezug.</p>
+        <ol type="a">
+          <li>„Weil Adam so komisch ist, wird sein Verbrechen verharmlost.“</li>
+          <li>„MeToo-Bezüge sind unhistorisch, denn 1808 gab es diesen Diskurs nicht.“</li>
+          <li>„Da Adam am Ende entlarvt wird, siegt die Gerechtigkeit.“</li>
+        </ol>
+        <div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="box">
+        <h2>B3: Pauschale Thesen differenzieren <span class="tag">AFB III</span></h2>
+        <p>Formuliere jede pauschale These zu einer <b>differenzierten These</b> um. Sie soll eine Einschränkung, eine Bedingung oder einen Aspekt enthalten.</p>
+        <ol type="a">
+          <li>„Der zerbrochne Krug ist eine Tragödie.“</li>
+          <li>„Die Ulmer Inszenierung ist gelungen.“</li>
+          <li>„Walter ist der Gute im Stück.“</li>
+        </ol>
+        <p class="small">Beispiel: „Kleist ist aktuell.“ wird zu: „Kleists Stück ist vor allem dort aktuell, wo es zeigt, wie Abhängigkeit Opfer zum Schweigen bringt. Weniger aktuell ist die Ständeordnung des Dorfes.“</p>
+        <div class="line"></div><div class="line"></div><div class="line"></div>
+      </div>
+      <div class="box key">
+        <h2>B4: Gattungstheorie anwenden <span class="tag">AFB II/III</span></h2>
+        <ul>
+          <li><b>Ständeklausel</b> (Poetik des 17./18. Jh.): Die Tragödie zeigt hohe Stände (Könige, Adel), die Komödie niedere Stände (Bürger, Bauern).</li>
+          <li><b>Fallhöhe:</b> Je höher eine Figur steht, desto tiefer und tragischer ist ihr Sturz.</li>
+          <li><b>Verlachen:</b> Die Komödie stellt Fehler und Laster bloß, damit das Publikum sie erkennt.</li>
+        </ul>
+        <p><b>Aufgabe:</b> Erörtere, ob Adam eine <b>tragische Figur</b> ist. Beziehe alle drei Begriffe ein und vergleiche ihn mit Ödipus, der ebenfalls als Richter gegen sich selbst ermittelt.</p>
+        <div class="line"></div><div class="line"></div><div class="line"></div>
+      </div>
+      <div class="box">
+        <h2>B5: Fehlschlüsse erkennen <span class="tag">AFB II</span></h2>
+        <p>Benenne den Fehler und verbessere die Aussage.</p>
+        <ol type="a">
+          <li>„Das Stück ist eine Komödie, weil es lustig ist, und es ist lustig, weil es eine Komödie ist.“</li>
+          <li>„Richter missbrauchen ihre Macht, das sieht man an Adam.“</li>
+          <li>„Arnold ist Journalist und kein Wissenschaftler, also ist seine Kritik wertlos.“</li>
+          <li>„Kleist wollte mit dem Stück auf MeToo aufmerksam machen.“</li>
+          <li>„Eve ist ein Opfer: ‚Eve, nun allein im Rampenlicht‘ (Z. 49 f.).“</li>
+        </ol>
+        <p class="small">Fehlertypen: Zirkelschluss · unzulässige Verallgemeinerung · Angriff auf die Person · Anachronismus · Scheinbeleg</p>
+        <div class="line"></div><div class="line"></div><div class="line"></div>
+      </div>
+    </div>
+  </div>
+  <footer>Q1-Übungsblatt B · Argumentieren · Erwartungshorizont auf Blatt E1</footer>
+</section>
+
+<!-- ===================== C ===================== -->
+<section class="page">
+  <header>
+    <div><div class="nr">Q1-Übungsblatt C</div><h1>Dramentext, Deutung &amp; Inszenierungsvergleich</h1></div>
+    <div class="sub">Textstelle · Namen · Walter · Schluss<br>Film 1937 vs. Ulm 2022</div>
+  </header>
+  <div class="cols">
+    <div class="col">
+      <div class="box key">
+        <h2>C1: Textstelle analysieren <span class="tag">AFB II/III</span></h2>
+        <p>Licht fragt Adam zu Beginn, was mit ihm geschehen sei. Adam antwortet:</p>
+        <p class="tip" style="font-style:italic">„Gestrauchelt bin ich hier; denn jeder trägt<br>Den leid'gen Stein zum Anstoß in sich selbst.“<br><span class="small" style="font-style:normal">(1. Auftritt, V. 5 f.; Wortlaut und Versangabe mit eurer Ausgabe abgleichen)</span></p>
+        <ol type="a">
+          <li>Erläutere die <b>Doppeldeutigkeit</b> der Verse: wörtlich (Sturz) und übertragen („Stein des Anstoßes“, Schuld, Sündenfall).</li>
+          <li>Erkläre die <b>Funktion</b> der Stelle am Dramenbeginn (Stichworte: Vorausdeutung, dramatische Ironie, unfreiwilliges Geständnis).</li>
+          <li>Beurteile, was die Stelle zur Frage <b>Komödie oder Tragödie</b> beiträgt.</li>
+        </ol>
+        <div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div>
+      </div>
+      <div class="box">
+        <h2>C2: Namen als Deutungsschlüssel <span class="tag">AFB III</span></h2>
+        <p>Adam, Eve, Licht, Walter: Erörtere die These: <i>„Kleists Lustspiel ist eine Parodie auf den biblischen Sündenfall.“</i></p>
+        <p class="small">Denk daran: Wer „fällt“ hier, und wer ist schuld? Ist die Rollenverteilung wie in der Bibel oder vertauscht? Welche Rolle spielt die Aufklärung (Licht)?</p>
+        <div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div>
+      </div>
+      <div class="box">
+        <h2>C3: Die Rolle Walters <span class="tag">AFB III</span></h2>
+        <p>Erörtere: <i>„Walter ist kein Vertreter der Gerechtigkeit, sondern Teil des Problems.“</i></p>
+        <p class="small">Beziehe ein: Er durchschaut Adam früh, lässt ihn aber weiterverhandeln. Ihm ist der Ruf des Gerichts wichtig. Wie geht er am Ende mit Adam um?</p>
+        <div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="box">
+        <h2>C4: Den Schluss deuten <span class="tag">AFB II/III</span></h2>
+        <p>Am Ende fragt Frau Marthe, wo in Utrecht die Regierung sitzt. Sie will ihre Klage um den Krug dort fortsetzen.</p>
+        <ol type="a">
+          <li>Deute dieses Ende: Was ist wiederhergestellt, und was bleibt zerbrochen?</li>
+          <li>Erörtere, ob man von einem <b>glücklichen Ausgang</b> sprechen kann.</li>
+        </ol>
+        <div class="line"></div><div class="line"></div><div class="line"></div>
+      </div>
+      <div class="box key">
+        <h2>C5: Inszenierungen vergleichen <span class="tag">AFB II/III</span></h2>
+        <p>Vergleiche die Verfilmung von <b>Gustav Ucicky (1937)</b> mit Emil Jannings als Adam, die ihr im Unterricht gesehen habt, mit der <b>Ulmer Inszenierung (2022)</b>, wie Arnold sie beschreibt.</p>
+        <table>
+          <tr><th style="width:27%">Kriterium</th><th>Film 1937</th><th>Ulm 2022</th></tr>
+          <tr><td>Wer steht im Zentrum?</td><td></td><td></td></tr>
+          <tr><td>Grundton: komisch oder ernst?</td><td></td><td></td></tr>
+          <tr><td>Raum, Bühnenbild, Setting</td><td></td><td></td></tr>
+          <tr><td>Darstellung Eves</td><td></td><td></td></tr>
+          <tr><td>Darstellung von Macht und Justiz</td><td></td><td></td></tr>
+          <tr><td>Bezug zur jeweiligen Gegenwart</td><td></td><td></td></tr>
+        </table>
+        <p style="margin-top:1.5mm"><b>Erörtere anschließend:</b> <i>„Jede Zeit inszeniert ihren eigenen ‚Zerbrochnen Krug‘.“</i> Welche Deutung wird Kleists Text eher gerecht?</p>
+        <p class="small"><b>Kontext mitdenken:</b> Der Film entstand 1937 im NS-Staat. Überlege, was ein Unterhaltungsfilm in einer Diktatur eher betont und was er eher ausblendet, wenn es um Machtmissbrauch durch Amtsträger geht.</p>
+        <div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div>
+      </div>
+      <div class="box">
+        <h2>C6: Transfer zur Gegenwart <span class="tag">AFB III</span></h2>
+        <p>Erörtere, inwiefern das mit dem Krug verbundene Thema <b>Wahrheit vor Gericht</b> heute noch relevant ist. Nenne ein Pro- und ein Kontra-Argument mit Beispiel. Beziehe dabei auch Rechtsstaat und Gewaltenteilung ein.</p>
+        <div class="line"></div><div class="line"></div>
+      </div>
+    </div>
+  </div>
+  <footer>Q1-Übungsblatt C · Drama &amp; Deutung · Erwartungshorizont auf Blatt E2</footer>
+</section>
+
+<!-- ===================== D ===================== -->
+<section class="page">
+  <header>
+    <div><div class="nr">Q1-Übungsblatt D</div><h1>Klausursimulation</h1></div>
+    <div class="sub">Zeit wie in eurer Klausur<br>(ca. 135–180 Minuten)</div>
+  </header>
+  <div class="cols">
+    <div class="col">
+      <div class="box key">
+        <h2>Aufgabenstellung</h2>
+        <p><b>Material:</b> Florian L. Arnold, „Dieser Kleist wird zur Gegenwart“ (2022)</p>
+        <p><b>1.</b> Analysiere den Text. Stelle dabei die zentralen Aussagen dar und untersuche die Argumentationsweise sowie die sprachlich-stilistische Gestaltung im Hinblick auf die Wirkungsabsicht. <span class="tag">ca. 40 %</span></p>
+        <p><b>2.</b> Arnold meint, man müsse „den Weg der Komödie verlassen“ (Z. 41), wenn man Machtmissbrauch „ernstlich“ (Z. 40) thematisieren wolle. Erörtere ausgehend von dieser Position, ob Kleists Lustspiel den Machtmissbrauch nicht gerade <b>durch seine Komik</b> entlarvt. Beziehe dein Wissen über das Drama und über Inszenierungen ein. <span class="tag">ca. 60 %</span></p>
+      </div>
+      <div class="box">
+        <h2>Planungsraster für Teil 2</h2>
+        <table>
+          <tr><th style="width:50%">Komik verharmlost (Arnold)</th><th>Komik entlarvt (Gegenposition)</th></tr>
+          <tr><td>&nbsp;<br>&nbsp;</td><td></td></tr>
+          <tr><td>&nbsp;<br>&nbsp;</td><td></td></tr>
+          <tr><td>&nbsp;<br>&nbsp;</td><td></td></tr>
+          <tr><td>&nbsp;<br>&nbsp;</td><td></td></tr>
+        </table>
+        <p class="q">Meine differenzierte These:</p>
+        <div class="line"></div><div class="line"></div>
+        <p class="q">Aufbau: blockweise oder im Wechsel? Reihenfolge:</p>
+        <div class="line"></div>
+      </div>
+      <div class="box">
+        <h2>Zeitplan</h2>
+        <table>
+          <tr><th>Phase</th><th>bei 135 Min.</th><th>bei 180 Min.</th></tr>
+          <tr><td>Lesen, Markieren, Randnotizen</td><td>20</td><td>25</td></tr>
+          <tr><td>Planung von Teil 1 und 2</td><td>20</td><td>25</td></tr>
+          <tr><td>Teil 1 schreiben</td><td>35</td><td>50</td></tr>
+          <tr><td>Teil 2 schreiben</td><td>50</td><td>65</td></tr>
+          <tr><td>Überarbeiten</td><td>10</td><td>15</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="col">
+      <div class="box key">
+        <h2>Bewertungsraster: Inhalt (Selbstcheck)</h2>
+        <table>
+          <tr><th>Anforderung</th><th style="width:9mm">Pkt.</th><th style="width:9mm">ich</th></tr>
+          <tr><td colspan="3"><b>Teil 1</b></td></tr>
+          <tr><td>Einleitung: Autor, Titel, Textsorte, Jahr, Thema, Kernthese</td><td>4</td><td></td></tr>
+          <tr><td>Gedankengang strukturiert und in eigenen Worten wiedergegeben (Konjunktiv)</td><td>8</td><td></td></tr>
+          <tr><td>Argumentationsweise: Argumenttypen, Wendepunkt Z. 38 ff., Fazit-These</td><td>6</td><td></td></tr>
+          <tr><td>Sprachliche Mittel mit Funktion (mind. 4), im Zusammenwirken</td><td>8</td><td></td></tr>
+          <tr><td>Wirkungsabsicht der Theaterkritik bestimmt</td><td>4</td><td></td></tr>
+          <tr><td colspan="3"><b>Teil 2</b></td></tr>
+          <tr><td>Überleitung und Erörterungsfrage geklärt</td><td>3</td><td></td></tr>
+          <tr><td>Arnolds Position nachvollzogen und mit Argumenten gestützt</td><td>9</td><td></td></tr>
+          <tr><td>Gegenposition: Komik als Entlarvung (dramatische Ironie, Verlachen, Textbelege)</td><td>12</td><td></td></tr>
+          <tr><td>Bezüge zu Inszenierungen (Ulm, Film 1937)</td><td>5</td><td></td></tr>
+          <tr><td>Abwägung, differenziertes Fazit, eigene Position</td><td>9</td><td></td></tr>
+          <tr><td><b>Summe Inhalt</b></td><td><b>68</b></td><td></td></tr>
+        </table>
+      </div>
+      <div class="box">
+        <h2>Darstellungsleistung</h2>
+        <table>
+          <tr><th>Kriterium</th><th style="width:9mm">Pkt.</th><th style="width:9mm">ich</th></tr>
+          <tr><td>Aufbau schlüssig, Absätze, Überleitungen</td><td>8</td><td></td></tr>
+          <tr><td>Textbelege und Zitiertechnik korrekt</td><td>6</td><td></td></tr>
+          <tr><td>Fachsprache, sachlicher Stil, präzise Formulierung</td><td>8</td><td></td></tr>
+          <tr><td>Sprachrichtigkeit</td><td>10</td><td></td></tr>
+          <tr><td><b>Summe Darstellung</b></td><td><b>32</b></td><td></td></tr>
+        </table>
+        <p class="small">Die Punktverteilung ist eine Orientierung. Eure Lehrkraft kann anders gewichten.</p>
+      </div>
+      <div class="box">
+        <h2>Typische Q1-Schwächen</h2>
+        <ul>
+          <li>Sprachmittel aufgezählt, aber nicht gedeutet</li>
+          <li>Teil 2 wiederholt Teil 1, statt eigenständig zu argumentieren</li>
+          <li>Nur Bezug auf den Sachtext, kein Bezug aufs Drama</li>
+          <li>Fazit „sowohl als auch“ ohne klare Gewichtung</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <footer>Q1-Übungsblatt D · Klausursimulation · Erwartungshorizont auf Blatt E2</footer>
+</section>
+
+<!-- ===================== E1 ===================== -->
+<section class="page">
+  <header>
+    <div><div class="nr">Erwartungshorizont E1</div><h1>Lösungen zu Blatt A und B</h1></div>
+    <div class="sub">Lösungsvorschläge: Andere gut<br>begründete Lösungen sind möglich.</div>
+  </header>
+  <div class="cols">
+    <div class="col">
+      <div class="box">
+        <h2>A1: Gliederung</h2>
+        <table>
+          <tr><th style="width:14%">Z.</th><th>Inhalt</th><th style="width:28%">Funktion</th></tr>
+          <tr><td>1–7</td><td>Gegensatz: Misserfolg 1808, heute ein Klassiker</td><td>Hinführung, Aufwertung</td></tr>
+          <tr><td>7–20</td><td>Ulmer Team, enges Bühnenbild, Musik</td><td>Information, Beschreibung</td></tr>
+          <tr><td>21–37</td><td>Sprache, Spiel, Waage zwischen den Gattungen, Röder als Adam</td><td>Wertung, Beleg</td></tr>
+          <tr><td>38–52</td><td>Forderung: Komödie verlassen. 2. Hälfte: Eve als Opfer</td><td>Wendepunkt, Kern</td></tr>
+          <tr><td>52–57</td><td>MeToo-Bezug, konnotationsfreies Bühnenbild</td><td>Fazit, Titelthese</td></tr>
+        </table>
+      </div>
+      <div class="box">
+        <h2>A2: Kernthese</h2>
+        <p>Arnold vertritt die These, die Ulmer Inszenierung mache Kleists Lustspiel zur Gegenwart, indem sie nach einem komischen Beginn den Weg der Komödie verlasse und Eve in einem bewusst neutralen Bühnenraum als eigentliches Opfer von Machtmissbrauch sichtbar mache.</p>
+      </div>
+      <div class="box">
+        <h2>A3: Argumenttypen</h2>
+        <ol type="a">
+          <li><b>Faktenargument mit Werturteil</b> („gilt als“): Es beruft sich auf den allgemeinen Konsens (fast ein Autoritätsargument). So wertet Arnold das Stück auf und rechtfertigt, dass es überhaupt besprochen wird.</li>
+          <li><b>Normatives Argument</b>, als Bedingungsgefüge („Wenn …, muss …“). Es ist das argumentative Zentrum: Ernst setzt das Verlassen der Komödie voraus. Damit begründet Arnold, warum er den Bruch der Inszenierung lobt. Zugleich ist es <b>angreifbar</b>, das ist die Steilvorlage für die Erörterung!</li>
+          <li><b>Kausalargument</b> („Indem …, wird …“): Ein Mittel bewirkt eine Wirkung. Es ist das Fazit und greift den Titel auf. Die Ursache-Wirkung-Beziehung wird eher behauptet als belegt.</li>
+        </ol>
+      </div>
+      <div class="box">
+        <h2>A5: Textsorte</h2>
+        <p><b>Merkmale:</b> Informationen zur Produktion (Regie, Dramaturgie, Bühnenbild, Z. 7 ff.), Beschreibung der Aufführung (Z. 11 ff.), Bewertung (Z. 21 ff.). <b>Urteil:</b> deutlich wertend, z. B. „Vergnügen“ (Z. 21), „überaus effektvoll“ (Z. 47). Arnold empfiehlt die Inszenierung indirekt.</p>
+      </div>
+    </div>
+    <div class="col">
+      <div class="box">
+        <h2>A4: Sprache und Funktion</h2>
+        <ol type="a">
+          <li><b>Antithese</b> mit Temporalangaben („noch“ und „Heute“) und <b>Superlativ</b>: Das Stück hat sich gegen die Ablehnung durchgesetzt. Das macht seine Bedeutung glaubwürdig.</li>
+          <li><b>Kompositum</b> mit Spannung zwischen „Klein“ und „Despot“: Adams Macht ist begrenzt, aber tyrannisch. Das Wort verbindet Komik und Bedrohung, genau die Balance der Inszenierung.</li>
+          <li><b>Metapher</b> und steigerndes <b>Trikolon</b> (Klimax bis „Ruchlosigkeiten“): Die Korruption ist über Jahre gewachsen. Sie ist ein System, kein Ausrutscher.</li>
+          <li><b>Metapher</b> und <b>Alliteration</b> (K-K): Abschottung und Selbstschutz. Zusammen mit c) entsteht das Bild eines geschlossenen Machtsystems, das plötzlich zerfällt.</li>
+          <li>Zwei <b>parallele Trikola</b> als <b>Antithese</b> (Staat gegen Mensch). Die Anführungszeichen um „nur“ wirken ironisch. Funktion: Steigerung vom Abstrakten zum Menschlichen, die moralische Fallhöhe wächst.</li>
+          <li><b>Lichtmetaphorik</b> (Rampenlicht, „sichtbar“) und Adverb „vollends“: Die Bühnentechnik wird zum Bedeutungsträger, die Wahrheit kommt ans Licht. Das verweist sogar auf die Figur Licht.</li>
+        </ol>
+      </div>
+      <div class="box">
+        <h2>A6: Prüfung</h2>
+        <p><b>Dafür:</b> Eves Schweigen trägt den analytischen Prozess. Ihre Not (Erpressung, Ostindien-Drohung) ist bei Kleist ausgearbeitet. Erst ihr Sprechen löst den Fall. <b>Dagegen:</b> Bei Kleist dominieren Adam und seine Komik den Großteil der Handlung. Eve kommt lange kaum zu Wort. Die Opfer-Perspektive ist also angelegt, aber nicht zentral. Die Gewichtung ist eine <b>Deutung</b> der Inszenierung.</p>
+      </div>
+      <div class="box">
+        <h2>B1: Gewichtung</h2>
+        <p><b>Stark:</b> b (strukturell, textnah), c (Systemkritik, große Reichweite), e (Opferperspektive). <b>Mittel:</b> f (theoretisch stark, braucht Textbeleg). <b>Schwach:</b> a (ambivalent, Lachen kann auch verharmlosen). <b>Scheinargument:</b> d, denn der Ruhm des Autors beweist nichts über den Text.</p>
+      </div>
+      <div class="box">
+        <h2>B2: Entkräftungen (Muster)</h2>
+        <ol type="a">
+          <li>Zwar wirkt Adam komisch, doch das Lachen ist ein <b>Verlachen</b>: Jede absurde Ausrede legt seine Manipulation offen.</li>
+          <li>Zwar gab es den Begriff 1808 nicht, doch das Muster (Macht, Abhängigkeit, erzwungenes Schweigen) ist im Text angelegt. Eine aktualisierende Deutung ist also legitim, wenn sie am Text belegt wird.</li>
+          <li>Zwar wird Adam entlarvt, doch er flieht, Walter schützt den Ruf des Gerichts, und Marthe bekommt kein Recht. Die Gerechtigkeit bleibt unvollständig.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  <footer>Erwartungshorizont E1 · Blatt A und B</footer>
+</section>
+
+<!-- ===================== E2 ===================== -->
+<section class="page">
+  <header>
+    <div><div class="nr">Erwartungshorizont E2</div><h1>Lösungen zu Blatt B (Rest), C und D</h1></div>
+    <div class="sub">mit Musterabsatz<br>auf Q1-Niveau</div>
+  </header>
+  <div class="cols">
+    <div class="col">
+      <div class="box">
+        <h2>B3: Differenzierte Thesen (Muster)</h2>
+        <ol type="a">
+          <li>Das Stück ist formal ein Lustspiel. Hinter der komischen Oberfläche verbirgt sich jedoch ein tragischer Kern, nämlich Eves Not und das Versagen der Justiz.</li>
+          <li>Die Inszenierung ist vor allem dort gelungen, wo sie den Machtmissbrauch sichtbar macht. Problematisch ist, dass die überdrehte Komik der ersten Hälfte Adam teilweise verharmlost.</li>
+          <li>Walter deckt die Wahrheit zwar auf, handelt dabei aber vor allem im Interesse der Institution, nicht der Opfer.</li>
+        </ol>
+      </div>
+      <div class="box">
+        <h2>B4: Ist Adam eine tragische Figur?</h2>
+        <p><b>Nein, eher nicht:</b> Er gehört nicht zum hohen Stand (Ständeklausel). Seine Fallhöhe ist gering, denn er stürzt vom Dorfrichterstuhl, nicht vom Thron. Sein Scheitern wird verlacht, nicht betrauert. Anders als Ödipus sucht er nicht unwissend nach dem Täter, sondern <b>weiß</b> alles und lügt. Er hat Schuld, aber keine tragische Verstrickung. <b>Aber:</b> Die Ödipus-Struktur, die Sündenfall-Anspielung und Eves Leid holen tragische Elemente ins Stück. Das spricht für eine Komödie mit tragischen Zügen.</p>
+      </div>
+      <div class="box">
+        <h2>B5: Fehlschlüsse</h2>
+        <p><b>a</b> Zirkelschluss · <b>b</b> unzulässige Verallgemeinerung (ein Fall, keine Regel) · <b>c</b> Angriff auf die Person statt auf die Argumente · <b>d</b> Anachronismus (Kleists Absicht wird unhistorisch unterstellt) · <b>e</b> Scheinbeleg: Das Zitat zeigt nur die Bühnensituation und muss erst gedeutet werden (Licht wird zum Bedeutungsträger, vgl. „das eigentliche Opfer“, Z. 52).</p>
+      </div>
+      <div class="box">
+        <h2>C1 bis C4: Kernpunkte</h2>
+        <ul>
+          <li><b>C1:</b> „Straucheln“ meint den Sturz und zugleich den moralischen Fehltritt. Der „Stein zum Anstoß“ ist ein biblisches Bild für Schuld. Dass jeder ihn „in sich selbst“ trägt, ist ein unfreiwilliges Geständnis und eine Vorausdeutung. Die dramatische Ironie beginnt in Vers 5. Sprachkomik und ein ernster Schuldbegriff liegen hier dicht beieinander, ein Argument für ein Lustspiel mit ernstem Kern.</li>
+          <li><b>C2:</b> Eine Parodie, aber mit verschobenen Rollen: Nicht Eve verführt, sondern Adam nötigt. Der „Fall“ betrifft den Mächtigen. Licht steht für die aufklärerische Wahrheitsfindung statt göttlicher Strafe.</li>
+          <li><b>C3:</b> Er durchschaut Adam früh, zögert aber die Entlarvung hinaus und schützt den Ruf des Gerichts. Er sorgt nicht für Gerechtigkeit für die Opfer, sondern sichert die Institution. Damit ist er Teil des Problems, aber zugleich die Instanz, die die Aufklärung zulässt.</li>
+          <li><b>C4:</b> Die Liebe zwischen Eve und Ruprecht ist wiederhergestellt. Rechtsfrieden und Krug bleiben zerbrochen. Die offene Klage verweist auf eine Ordnung, die erst noch hergestellt werden muss. Ein glücklicher Ausgang nur mit Einschränkung.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col">
+      <div class="box">
+        <h2>C5/C6: Hinweise</h2>
+        <p><b>C5:</b> Vergleiche anhand deiner Film-Notizen. Achte darauf, wie stark Adam als komischer Star in den Vordergrund rückt und wie viel Raum Eve bekommt. Die Ulmer Inszenierung verschiebt den Fokus deutlich auf Eve. <b>Fazit-Idee:</b> Beide Deutungen nutzen etwas, das bei Kleist angelegt ist. Keine ist „die richtige“, aber jede verrät etwas über ihre Zeit.</p>
+        <p><b>C6:</b> <i>Pro:</i> Auch heute gibt es Machtmissbrauch durch Amtsträger, und Opfer schweigen aus Abhängigkeit. <i>Kontra:</i> Gewaltenteilung, Instanzenwege und Medien machen eine Dorfwillkür wie in Huisum unwahrscheinlicher. <i>Aber:</i> Wo diese Kontrollen fehlen, wird das Thema wieder aktuell.</p>
+      </div>
+      <div class="box key">
+        <h2>D: Musterabsatz für Teil 2 (Q1-Niveau)</h2>
+        <p style="font-size:8.2pt">Gegen Arnolds Annahme, eine ernsthafte Kritik am Machtmissbrauch setze das Verlassen der Komödie voraus, lässt sich einwenden, dass gerade Kleists komische Konstruktion die Mechanismen der Macht offenlegt. Indem Adam als Richter über eine Tat verhandelt, die er selbst begangen hat, entsteht eine dramatische Ironie, die das Publikum zum wissenden Beobachter macht: Jede Ausrede und jede Verdächtigung Ruprechts wird für die Zuschauer als Manipulation durchschaubar. Bereits Adams erste Verse, jeder trage „den leid'gen Stein zum Anstoß in sich selbst“ (V. 6), deuten doppeldeutig an, dass die Schuld nicht außen, sondern im Richter selbst liegt. Das Lachen über Adams immer absurdere Erklärungen ist somit kein harmloses Vergnügen, sondern ein Verlachen, das die Willkür eines Amtsträgers bloßstellt. Allerdings stößt diese entlarvende Komik dort an ihre Grenzen, wo das Leid des Opfers in den Blick gerät: Eves erzwungenes Schweigen lässt sich nicht verlachen. Insofern ist Arnold zuzustimmen, dass die Ulmer Inszenierung mit ihrem Wechsel in einen ernsten Ton einen Aspekt sichtbar macht, den eine rein komische Spielweise überdecken könnte. Das Argument zeigt daher, dass Komik und Ernst bei Kleist keine Gegensätze sind, sondern einander ergänzen.</p>
+        <p class="small"><b>Warum das Q1-Niveau ist:</b> Bezug auf die Position des Sachtextes · Fachbegriffe (dramatische Ironie, Verlachen) · Textbeleg mit Deutung · eingebaute Einschränkung („Allerdings …“) · Rückbezug und Zwischenfazit</p>
+      </div>
+      <div class="box">
+        <h2>D: Mögliches Fazit</h2>
+        <p>Kleists Komik verharmlost den Machtmissbrauch nicht, sondern entlarvt ihn, solange es um den Täter geht. Für die Erfahrung des Opfers hat das Lustspiel jedoch nur begrenzt Raum. Arnolds Forderung trifft daher nicht auf Kleists Text als Ganzes zu, wohl aber auf eine Inszenierung, die Eves Perspektive ernst nehmen will.</p>
+      </div>
+    </div>
+  </div>
+  <footer>Erwartungshorizont E2 · Blatt B, C und D</footer>
+</section>
+
+</body>
+</html>
