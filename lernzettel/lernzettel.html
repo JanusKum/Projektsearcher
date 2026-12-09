@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Lernzettel – Der zerbrochne Krug & Erörterung</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Inter", "DejaVu Sans", Arial, sans-serif;
+    font-size: 8.6pt; line-height: 1.32; color: #111;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .page {
+    width: 210mm; height: 297mm; padding: 9mm 10mm 8mm;
+    overflow: hidden; page-break-after: always; break-after: page;
+    display: flex; flex-direction: column;
+  }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+  header {
+    display: flex; justify-content: space-between; align-items: flex-end;
+    border-bottom: 2.2pt solid #111; padding-bottom: 2mm; margin-bottom: 3mm;
+  }
+  header .nr { font-size: 8pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #444; }
+  header h1 { font-size: 17pt; margin: 0; line-height: 1.1; font-weight: 800; }
+  header .sub { font-size: 8pt; color: #444; text-align: right; }
+  .cols { display: flex; gap: 4mm; flex: 1; min-height: 0; }
+  .col { flex: 1; display: flex; flex-direction: column; gap: 2.6mm; min-width: 0; }
+  .box { border: 0.8pt solid #333; border-radius: 2mm; padding: 2mm 2.6mm 2.2mm; }
+  .box h2 {
+    font-size: 9.6pt; margin: -2mm -2.6mm 1.6mm; padding: 1.2mm 2.6mm;
+    background: #e6e6e6; border-bottom: 0.8pt solid #333; border-radius: 2mm 2mm 0 0;
+    font-weight: 800;
+  }
+  .box.key { border-width: 1.6pt; }
+  .box.key h2 { background: #222; color: #fff; }
+  h3 { font-size: 8.8pt; margin: 1.4mm 0 .6mm; font-weight: 800; }
+  p { margin: 0 0 1mm; }
+  ul, ol { margin: 0 0 1mm; padding-left: 4.2mm; }
+  li { margin: 0 0 .5mm; }
+  b, strong { font-weight: 700; }
+  table { width: 100%; border-collapse: collapse; font-size: 8.1pt; }
+  th, td { border: 0.6pt solid #666; padding: .8mm 1.2mm; vertical-align: top; text-align: left; }
+  th { background: #efefef; font-weight: 700; }
+  .tip { background: #f2f2f2; border-left: 2.4pt solid #111; padding: 1.2mm 2mm; margin: 1mm 0; }
+  .small { font-size: 7.8pt; color: #333; }
+  .two { display: flex; gap: 2mm; }
+  .two > div { flex: 1; }
+  .line { border-bottom: 0.6pt dotted #555; height: 5.2mm; }
+  .chk li { list-style: none; margin-left: -4.2mm; }
+  .chk li::before { content: "☐  "; font-size: 9pt; }
+  .tag { display: inline-block; border: 0.7pt solid #111; border-radius: 1mm; padding: 0 1.2mm; font-size: 7.4pt; font-weight: 700; }
+  .flow { display: flex; align-items: stretch; gap: 1mm; margin: 1mm 0; }
+  .flow div { flex: 1; border: 0.8pt solid #333; border-radius: 1.4mm; padding: 1mm; text-align: center; font-size: 7.9pt; }
+  .flow div b { display: block; font-size: 8.6pt; }
+  .arrow { flex: 0 0 auto !important; border: none !important; padding: 1mm 0 !important; align-self: center; }
+  footer { font-size: 7pt; color: #666; text-align: right; margin-top: 2mm; }
+  .q { font-weight: 700; margin-top: 1mm; }
+</style>
+</head>
+<body>
+
+<!-- ===================== LERNZETTEL 1 ===================== -->
+<section class="page">
+  <header>
+    <div><div class="nr">Lernzettel 1 von 4</div><h1>Das Stück: „Der zerbrochne Krug“</h1></div>
+    <div class="sub">Inhalt · Figuren · Symbole<br>Themen · Aktualität</div>
+  </header>
+  <div class="cols">
+    <div class="col">
+      <div class="box key">
+        <h2>Steckbrief</h2>
+        <ul>
+          <li><b>Autor:</b> Heinrich von Kleist (1777–1811)</li>
+          <li><b>Gattung:</b> Lustspiel (Komödie) in einem Akt, 13 Auftritte</li>
+          <li><b>Uraufführung:</b> 1808 in Weimar unter Goethe, ein Misserfolg (ausgepfiffen)</li>
+          <li><b>Ort/Zeit:</b> Gerichtsstube im Dorf Huisum bei Utrecht (Niederlande), Ende des 17. Jh., ein einziger Gerichtstag</li>
+          <li><b>Form:</b> Blankvers (fünfhebiger Jambus), Einheit von Ort, Zeit und Handlung</li>
+          <li><b>Bauform:</b> <b>analytisches Drama</b>: Die Tat ist schon geschehen und wird im Prozess Schritt für Schritt aufgedeckt (Vorbild: „König Ödipus“)</li>
+          <li><b>Kernidee:</b> Der Richter ist selbst der Täter und verhandelt seinen eigenen Fall.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h2>Handlung in 6 Schritten</h2>
+        <ol>
+          <li><b>Morgens:</b> Dorfrichter Adam ist am Kopf verletzt, seine Perücke fehlt. Er erfindet absurde Ausreden (Sturz am Ofen, „die Katze hat in die Perücke gejungt“).</li>
+          <li><b>Revision:</b> Gerichtsrat Walter kommt überraschend aus Utrecht und will das Dorfgericht prüfen.</li>
+          <li><b>Die Klage:</b> Frau Marthe Rull klagt, weil ihr Krug nachts in Eves Kammer zerbrochen wurde. Sie beschuldigt Ruprecht, Eves Verlobten.</li>
+          <li><b>Ruprechts Aussage:</b> Ein anderer Mann war bei Eve. Als er aus dem Fenster floh, schlug Ruprecht ihm mit der Türklinke auf den Kopf.</li>
+          <li><b>Eves Schweigen:</b> Adam lenkt den Verdacht auf Ruprecht. Eve schweigt, weil Adam sie erpresst hat: Ruprecht müsse sonst als Soldat nach Ostindien. Für ein (falsches) Attest verlangte er sexuelle Gefälligkeiten.</li>
+          <li><b>Auflösung:</b> Frau Brigitte findet die Perücke am Spalier unter Eves Fenster, dazu die Spur eines Klumpfußes im Schnee. Eve spricht, Adam flieht. Licht wird vorläufig Richter, Walter will den Ruf des Gerichts retten. Marthe will in Utrecht weiter um ihren Krug klagen.</li>
+        </ol>
+      </div>
+      <div class="box">
+        <h2>Zentrale Themen</h2>
+        <h3>1. Machtmissbrauch</h3>
+        <ul>
+          <li>Adam nutzt sein Amt aus, um Eve zu erpressen und sexuell zu nötigen.</li>
+          <li>Im Prozess manipuliert er, lenkt ab und beschuldigt Unschuldige.</li>
+          <li>Walter deckt das System. Das zeigt, dass es nicht nur ein Einzeltäter ist, sondern die Strukturen Machtmissbrauch ermöglichen.</li>
+        </ul>
+        <h3>2. Wahrheit und Lüge</h3>
+        <ul>
+          <li>Sprache wird zum Werkzeug der Täuschung: Adams Ausreden, Wortverdrehungen und Drohungen.</li>
+          <li>Die Wahrheit kommt erst durch Indizien (Perücke, Klumpfuß-Spur) und durch Eves Aussage ans Licht.</li>
+        </ul>
+        <h3>3. Vertrauen</h3>
+        <ul>
+          <li>Eve verlangt von Ruprecht Vertrauen ohne Beweis, Ruprecht glaubt dem Augenschein.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col">
+      <div class="box key">
+        <h2>Figuren &amp; Symbolik</h2>
+        <table>
+          <tr><th style="width:21%">Figur</th><th style="width:30%">Steht für</th><th>Deutung · heute</th></tr>
+          <tr><td><b>Adam</b><br><span class="small">(Name: Sündenfall)</span></td><td>Machtmissbrauch, Korruption, Lüge. Die <b>Perücke</b> steht für die Würde des Amtes und ist zugleich das Beweisstück.</td><td>Kritik am Versagen der Justiz. Er ist Richter in eigener Sache. Heute: Mächtige, die Skandale vertuschen</td></tr>
+          <tr><td><b>Eve</b><br><span class="small">(Name: Eva)</span></td><td>Unschuld, Reinheit, Rolle der Frau um 1800</td><td>Opfer von Erpressung und Nötigung. Ihr Dilemma: Sie schweigt, um Ruprecht zu schützen. Am Ende spricht sie und emanzipiert sich. Heute: MeToo</td></tr>
+          <tr><td><b>Licht</b><br><span class="small">(Schreiber)</span></td><td>Wahrheit, Vernunft, Aufklärung</td><td>Er bringt Adams Lügen „ans Licht“, ist aber auch selbst ehrgeizig und will Richter werden.</td></tr>
+          <tr><td><b>Walter</b><br><span class="small">(Gerichtsrat)</span></td><td>staatliche Kontrolle, Obrigkeit</td><td>Er durchschaut Adam früh, schützt aber das Ansehen des Systems. Seine Kritik bleibt halbherzig. Heute: fehlende Unabhängigkeit der Justiz</td></tr>
+          <tr><td><b>Ruprecht</b></td><td>Vertrauen und Misstrauen</td><td>Er ist eifersüchtig, glaubt dem Schein und verurteilt Eve vorschnell. Heute: Gerüchte, Fake News</td></tr>
+          <tr><td><b>Marthe</b></td><td>Beharren auf Recht</td><td>Sie will Recht statt Ersatz. Am Ende bleibt ihre Klage offen.</td></tr>
+          <tr><td><b>Der Krug</b></td><td>Eves Ehre, zerbrochenes Vertrauen, zerbrochene staatliche Ordnung</td><td>Er ist nur der Anlass des Prozesses, eigentlich geht es um Wahrheit und Schuld. Marthe beschreibt Bilder auf dem Krug aus der Geschichte der Niederlande, der Krug steht also auch für Staat und Ordnung.</td></tr>
+        </table>
+      </div>
+      <div class="box">
+        <h2>Warum ist das Stück heute noch aktuell?</h2>
+        <ul>
+          <li><b>MeToo:</b> Mächtige nutzen Abhängigkeiten sexuell aus, Opfer schweigen aus Angst.</li>
+          <li><b>Korruption:</b> Amtsträger vertuschen eigene Skandale.</li>
+          <li><b>Justiz:</b> In manchen Staaten fehlt die Unabhängigkeit der Gerichte.</li>
+          <li><b>Fake News:</b> Vorverurteilung durch Gerüchte und den Schein.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <footer>Kleist · „Der zerbrochne Krug“ · Lernzettel 1</footer>
+</section>
+
+<!-- ===================== LERNZETTEL 2 ===================== -->
+<section class="page">
+  <header>
+    <div><div class="nr">Lernzettel 2 von 4</div><h1>Die Erörterung: Aufbau &amp; Struktur</h1></div>
+    <div class="sub">Aufgabentyp · Zeitplan · Schreibplan<br>Argumentbau · Sachtextanalyse</div>
+  </header>
+  <div class="cols">
+    <div class="col">
+      <div class="box key">
+        <h2>Was wird in der Klausur verlangt?</h2>
+        <p><b>Aufgabentyp:</b> Einen literarischen Text auf der Grundlage eines Sachtextes erörtern</p>
+        <div class="flow">
+          <div><b>Teil 1</b>Sachtext analysieren<br><span class="small">(z. B. Theaterkritik von Arnold, Aufsatz von Hettche)</span></div>
+          <div class="arrow">➜</div>
+          <div><b>Teil 2</b>Frage oder These erörtern<br><span class="small">mit Bezug auf das Drama</span></div>
+        </div>
+        <h3>Wichtige Operatoren</h3>
+        <ul>
+          <li><b>analysieren:</b> Inhalt, Aufbau, Argumentation und Sprache untersuchen und deuten</li>
+          <li><b>darstellen/wiedergeben:</b> Inhalt in eigenen Worten, sachlich und im Präsens</li>
+          <li><b>erläutern:</b> etwas mit Beispielen verständlich machen</li>
+          <li><b>erörtern:</b> Pro und Kontra abwägen, dann ein begründetes eigenes Urteil</li>
+          <li><b>beurteilen/Stellung nehmen:</b> ein eigenes begründetes Urteil fällen</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h2>Zeitplan für die Klausur</h2>
+        <table>
+          <tr><th>Phase</th><th>Anteil</th><th>bei 135 Min.</th></tr>
+          <tr><td>Aufgabe und Text lesen, markieren, Randnotizen</td><td>15 %</td><td>ca. 20 Min.</td></tr>
+          <tr><td>Stoffsammlung (Pro/Kontra-Tabelle) und Schreibplan</td><td>15 %</td><td>ca. 20 Min.</td></tr>
+          <tr><td>Schreiben</td><td>60 %</td><td>ca. 80 Min.</td></tr>
+          <tr><td>Korrekturlesen (Zeitform, Zitate, Rechtschreibung)</td><td>10 %</td><td>ca. 15 Min.</td></tr>
+        </table>
+        <p class="tip"><b>Tipp:</b> Nie ohne Plan losschreiben! Die Planung spart beim Schreiben Zeit und verhindert, dass du abschweifst.</p>
+      </div>
+      <div class="box key">
+        <h2>Bauplan eines Arguments: B · B · B · R</h2>
+        <table>
+          <tr><th style="width:24%">Baustein</th><th>Beispiel</th></tr>
+          <tr><td><b>B</b>ehauptung</td><td>Das Stück enthält deutlich tragische Elemente.</td></tr>
+          <tr><td><b>B</b>egründung</td><td>Denn Eve wird von Adam erpresst und sexuell genötigt. Aus Angst schweigt sie lange.</td></tr>
+          <tr><td><b>B</b>eleg/Beispiel</td><td>Sie klärt selbst Ruprecht nicht auf (vgl. V. …) und erträgt, dass er sie beschimpft.</td></tr>
+          <tr><td><b>R</b>ückbezug</td><td>Damit spricht dieses Argument dafür, dass hinter der Komödie ein ernster, tragischer Kern steckt.</td></tr>
+        </table>
+        <p class="small">Ein Argument ohne Beleg ist nur eine Behauptung. Ein Argument ohne Rückbezug bleibt in der Luft hängen.</p>
+      </div>
+    </div>
+    <div class="col">
+      <div class="box key">
+        <h2>Schreibplan</h2>
+        <h3>Einleitung <span class="small">(ca. 3–5 Sätze)</span></h3>
+        <ul>
+          <li>Autor, Titel, Textsorte, Erscheinungsjahr des Sachtextes</li>
+          <li>Thema und Kernthese des Sachtextes</li>
+          <li>evtl. Einstieg mit aktuellem Bezug (z. B. MeToo)</li>
+        </ul>
+        <h3>Hauptteil 1: Analyse des Sachtextes</h3>
+        <ul>
+          <li>Kerngedanken in eigenen Worten (Konjunktiv bei indirekter Rede)</li>
+          <li>Aufbau der Argumentation: These, Argumente, Belege, Gegenargumente, Fazit</li>
+          <li>Sprachliche Mittel mit Wirkung (siehe unten)</li>
+        </ul>
+        <h3>Überleitung</h3>
+        <ul><li>Die Erörterungsfrage in eigenen Worten nennen</li></ul>
+        <h3>Hauptteil 2: Erörterung</h3>
+        <ul>
+          <li>Argumente nach B · B · B · R, immer mit Textbezug zum Drama</li>
+          <li>Gegenseite zuerst, eigene Position danach, das stärkste Argument zuletzt</li>
+        </ul>
+        <h3>Schluss</h3>
+        <ul>
+          <li>Fazit: Argumente gewichten und die Frage klar beantworten</li>
+          <li>eigene Position, evtl. Ausblick (Aktualität)</li>
+          <li><b>keine neuen Argumente!</b></li>
+        </ul>
+      </div>
+      <div class="box">
+        <h2>Zwei Aufbau-Modelle für den Hauptteil</h2>
+        <div class="two">
+          <div>
+            <h3>Blockweise (Sanduhr)</h3>
+            <p class="small">Erst alle Gegenargumente, vom stärksten zum schwächsten. Dann die eigenen Argumente, vom schwächsten zum stärksten.</p>
+            <p style="text-align:center;font-weight:700;">K3 · K2 · K1<br>▼<br>Wende<br>▼<br>P1 · P2 · P3</p>
+          </div>
+          <div>
+            <h3>Im Wechsel (Pingpong)</h3>
+            <p class="small">Pro und Kontra werden paarweise zum gleichen Aspekt gegenübergestellt.</p>
+            <p style="text-align:center;font-weight:700;">P1 ↔ K1<br>P2 ↔ K2<br>P3 ↔ K3</p>
+          </div>
+        </div>
+        <p class="tip">Blockweise ist übersichtlicher und sicherer.</p>
+      </div>
+      <div class="box">
+        <h2>Sachtext analysieren: der Dreischritt</h2>
+        <p><b>Mittel nennen ➜ Beispiel mit Zeile ➜ Wirkung/Funktion</b></p>
+        <p class="small">z. B. „Durch die Metapher ‚Biotop aus kleinen Betrügereien‘ (Z. 32) wird deutlich, dass Adam in einem eigenen kleinen Machtsystem lebt.“</p>
+        <table>
+          <tr><th>Mittel</th><th>Beispiel aus Arnold</th></tr>
+          <tr><td>wertende Adjektive</td><td>„brillant“, „gescheit“ (Z. 5), „klaustrophobisch“ (Z. 16)</td></tr>
+          <tr><td>Metapher</td><td>„Biotop aus kleinen Betrügereien“ (Z. 32)</td></tr>
+          <tr><td>Aufzählung</td><td>„die Unschuld, die Menschlichkeit, die Familie“ (Z. 46)</td></tr>
+          <tr><td>Fremdwörter, Fachbegriffe</td><td>„Groteske“, „MeToo“, „geometrisch-konnotationsfrei“</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+  <footer>Erörterung · Aufbau &amp; Struktur · Lernzettel 2</footer>
+</section>
+
+<!-- ===================== LERNZETTEL 3 ===================== -->
+<section class="page">
+  <header>
+    <div><div class="nr">Lernzettel 3 von 4</div><h1>Argumente finden &amp; Formulierungshilfen</h1></div>
+    <div class="sub">Methoden · Argument-Bank<br>Satzbausteine · Zitieren</div>
+  </header>
+  <div class="cols">
+    <div class="col">
+      <div class="box key">
+        <h2>So findest du Argumente: 6 Methoden</h2>
+        <ol>
+          <li><b>Den Sachtext ausschlachten:</b> Jede These und jeder Beleg des Autors kann ein Argument werden. Einschränkungen („zwar“, „allerdings“) liefern Gegenargumente.</li>
+          <li><b>Ebenen abklopfen:</b> Figuren · Handlung · Sprache · Gattungsmerkmale · Schluss · Inszenierung (Bühnenbild, Licht, Musik, Spiel) · Aktualität</li>
+          <li><b>Perspektiven wechseln:</b> Zuschauer 1808 oder heute? Opfer (Eve) oder Täter (Adam)? Regie, Literaturwissenschaft (Hettche, Seidlin)?</li>
+          <li><b>W-Fragen stellen:</b> Wer? Was? Warum? Mit welcher Wirkung? Was wäre, wenn …?</li>
+          <li><b>„Ja, aber …“-Probe:</b> Such zu jedem Argument sofort das Gegenargument. So entsteht die Pro/Kontra-Tabelle.</li>
+          <li><b>Gattungsmerkmale vergleichen:</b> Erfüllt das Stück die Merkmale von Komödie oder Tragödie (siehe Lernzettel 1)?</li>
+        </ol>
+        <p class="tip"><b>Merke:</b> Erst Stichpunkte sammeln, dann sortieren: Was ist stark, was ist schwach? Das stärkste Argument kommt ans Ende.</p>
+      </div>
+      <div class="box">
+        <h2>Argument-Bank A: Lustspiel oder Tragödie?</h2>
+        <h3>Pro Lustspiel</h3>
+        <ul>
+          <li><b>Figurenkomik:</b> Adam mit Glatze, Klumpfuß und Wunden. Brigitte hält den Täter deshalb sogar für den Teufel.</li>
+          <li><b>Sprachkomik:</b> Adams absurde Ausreden und Wortverdrehungen</li>
+          <li><b>Situationskomik und dramatische Ironie:</b> Der Richter verhört sich selbst, die Zuschauer wissen es früh.</li>
+          <li><b>Milieu:</b> dörflich-bäuerlich, niedere Stände (typisch für die Komödie)</li>
+          <li><b>Ausgang:</b> Der Täter ist entlarvt, Eve und Ruprecht versöhnen sich.</li>
+          <li><b>Hettche:</b> Komisch ist vor allem die Art und Weise, wie Licht Adam entlarvt. Auch Seidlin sieht ein Lustspiel.</li>
+        </ul>
+        <h3>Pro Tragödie</h3>
+        <ul>
+          <li><b>Eves Not:</b> Erpressung, sexuelle Nötigung, Angst um Ruprecht</li>
+          <li><b>Korrupte Justiz:</b> Machtmissbrauch durch den Richter, Walter vertuscht.</li>
+          <li><b>Bauform wie „König Ödipus“:</b> Der Richter sucht den Täter und ist es selbst.</li>
+          <li><b>Kein gerechtes Ende:</b> Adam flieht, Marthe bekommt kein Recht für den Krug.</li>
+        </ul>
+        <p class="small"><b>Gegen eine Tragödie spricht:</b> Es gibt keinen Tod und keine Katastrophe, und Adam scheitert nicht tragisch-erhaben, sondern lächerlich.</p>
+      </div>
+    </div>
+    <div class="col">
+      <div class="box">
+        <h2>Argument-Bank B: Problematisiert die Ulmer Inszenierung den Machtmissbrauch gelungen?</h2>
+        <div class="two">
+          <div>
+            <h3>Pro (gelungen)</h3>
+            <ul>
+              <li>Das karge, enge Bühnenbild macht Adams Täterrolle und die Beklemmung sichtbar (Z. 13 ff.).</li>
+              <li>Adam erscheint als „Kleindespot“ in einem „Biotop“ aus Betrügereien (Z. 30–33).</li>
+              <li>In der 2. Hälfte verlässt die Inszenierung bewusst die Komödie (Z. 38 ff.).</li>
+              <li>Eve steht allein im Rampenlicht und wird als „eigentliches Opfer“ sichtbar (Z. 49–52).</li>
+              <li>Der MeToo-Bezug macht das Stück aktuell.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Kontra (Schwächen)</h3>
+            <ul>
+              <li>„Vergnügen“ (Z. 21) passt kaum zu einem ernsten Thema.</li>
+              <li>Ein überdrehter Adam kann den Machtmissbrauch lächerlich und harmlos wirken lassen.</li>
+              <li>Komik und Groteske könnten vom Ernst ablenken.</li>
+              <li>Die Gefahr, ein Stück von 1808 mit heutiger Brille zu überdeuten</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="box key">
+        <h2>Formulierungshilfen</h2>
+        <h3>Einleitung</h3>
+        <ul>
+          <li>Der Text „…“ von … aus dem Jahr … thematisiert …</li>
+          <li>Im Folgenden soll erörtert werden, inwiefern …</li>
+        </ul>
+        <h3>Sachtext wiedergeben</h3>
+        <ul>
+          <li>Der Autor vertritt die These, dass … · Er begründet dies damit, dass …</li>
+          <li>Verben: <i>betont, kritisiert, hebt hervor, räumt ein, schränkt ein, schlussfolgert</i></li>
+          <li>Konjunktiv: Arnold meint, die Inszenierung <i>sei</i> … / <i>habe</i> …</li>
+        </ul>
+        <h3>Argumente einleiten</h3>
+        <ul>
+          <li><b>Pro:</b> Für diese These spricht, dass … · Hinzu kommt … · Das wichtigste Argument ist jedoch …</li>
+          <li><b>Kontra:</b> Dagegen spricht … · Andererseits muss man bedenken … · Zwar …, aber …</li>
+        </ul>
+        <h3>Belegen und Rückbezug</h3>
+        <ul>
+          <li>Dies zeigt sich daran, dass … (vgl. V. …) · Dadurch wird deutlich, dass …</li>
+          <li>Somit spricht dieses Argument dafür, dass …</li>
+        </ul>
+        <h3>Schluss</h3>
+        <ul>
+          <li>Nach Abwägung der Argumente komme ich zu dem Ergebnis, dass …</li>
+          <li>Insgesamt überwiegen für mich die Argumente für …, da …</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h2>Richtig zitieren</h2>
+        <ul>
+          <li><b>Wörtlich:</b> Röder spielt Adam „nuancenreich und scharf konturiert“ (Z. 33 f.).</li>
+          <li><b>Sinngemäß:</b> Arnold lobt die Schauspieler (vgl. Z. 26 f.).</li>
+          <li><b>Auslassung:</b> […] · <b>Anpassung:</b> „lädierte[r] Unhold“</li>
+          <li><b>Drama:</b> (V. 123) für Vers, mehrere Verse: (V. 123 f.) oder (V. 123 ff.)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <footer>Argumente &amp; Formulierungen · Lernzettel 3</footer>
+</section>
+
+<!-- ===================== LERNZETTEL 4 ===================== -->
+<section class="page">
+  <header>
+    <div><div class="nr">Lernzettel 4 von 4</div><h1>Übungen &amp; Klausur-Check</h1></div>
+    <div class="sub">6 Übungen · Fachbegriffe · Checkliste<br>Lösungen auf dem letzten Blatt</div>
+  </header>
+  <div class="cols">
+    <div class="col">
+      <div class="box">
+        <h2>Übung 1: Pro oder Kontra?</h2>
+        <p>Frage: <i>Ist „Der zerbrochne Krug“ ein Lustspiel?</i> Schreibe <b>P</b> (spricht dafür) oder <b>K</b> (spricht dagegen).</p>
+        <table>
+          <tr><td>a) Adam erfindet immer neue, absurde Ausreden für seine Wunden.</td><td style="width:9mm"></td></tr>
+          <tr><td>b) Eve wird von Adam erpresst und sexuell genötigt.</td><td></td></tr>
+          <tr><td>c) Die Zuschauer wissen früher als die Figuren, dass Adam der Täter ist.</td><td></td></tr>
+          <tr><td>d) Wie „König Ödipus“ sucht der Richter einen Täter, der er selbst ist.</td><td></td></tr>
+          <tr><td>e) Am Ende versöhnen sich Eve und Ruprecht.</td><td></td></tr>
+          <tr><td>f) Walter schützt vor allem den Ruf der Justiz.</td><td></td></tr>
+          <tr><td>g) Frau Brigitte hält den Täter wegen des Klumpfußes für den Teufel.</td><td></td></tr>
+          <tr><td>h) Marthe bekommt für ihren Krug kein Recht.</td><td></td></tr>
+        </table>
+      </div>
+      <div class="box">
+        <h2>Übung 2: Baue ein Argument (B · B · B · R)</h2>
+        <p><b>Behauptung:</b> Die Ulmer Inszenierung macht Eve als eigentliches Opfer sichtbar.</p>
+        <p class="q">Begründung:</p><div class="line"></div><div class="line"></div>
+        <p class="q">Beleg (mit Zeile):</p><div class="line"></div>
+        <p class="q">Rückbezug:</p><div class="line"></div>
+      </div>
+      <div class="box">
+        <h2>Fachbegriffe zum Wiederholen</h2>
+        <ul>
+          <li><b>Analytisches Drama:</b> Die Vorgeschichte wird nachträglich enthüllt.</li>
+          <li><b>Dramatische Ironie:</b> Die Zuschauer wissen mehr als die Figuren, sie ahnen früh, dass Adam der Täter ist.</li>
+          <li><b>Lustspiel/Komödie:</b> komische Figuren, niederer Stand, glücklicher Ausgang</li>
+          <li><b>Tragödie:</b> ernster Konflikt, Leid und Schuld, meist katastrophaler Ausgang</li>
+          <li><b>Groteske:</b> Komisches und Grauenhaftes zugleich, absurd-komisch</li>
+          <li><b>Inszenierung:</b> die Umsetzung auf der Bühne durch Regie, Bühnenbild, Licht, Musik und Spiel</li>
+          <li><b>Guckkastenbühne:</b> Bühne wie ein Kasten mit offener vierter Wand zum Publikum</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col">
+      <div class="box">
+        <h2>Übung 3: Finde die 4 Fehler</h2>
+        <p class="tip" style="font-style:italic">„Also am Anfang war Adam total verletzt und dann kam Walter. Adam war halt ein schlechter Richter. Das Stück ist voll eine Tragödie, weil es traurig ist.“</p>
+        <div class="line"></div><div class="line"></div><div class="line"></div>
+      </div>
+      <div class="box">
+        <h2>Übung 4: Schreibe eine Einleitung</h2>
+        <p>Zum Text von Florian L. Arnold, „Dieser Kleist wird zur Gegenwart“ (2022). Aufgabe: <i>Erörtere, inwiefern die Inszenierung das Thema Machtmissbrauch gelungen problematisiert.</i></p>
+        <div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div>
+      </div>
+      <div class="box">
+        <h2>Übung 5: Welches Zitat ist korrekt?</h2>
+        <ol type="a">
+          <li>Arnold sagt, das Bühnenbild ist klaustrophobisch.</li>
+          <li>Arnold beschreibt den Raum als „mal klaustrophobisch eng“ (Z. 16).</li>
+          <li>Arnold beschreibt den Raum als „mal klaustrophobisch eng“.</li>
+        </ol>
+        <p class="small">Begründe kurz, was an den anderen falsch ist.</p>
+        <div class="line"></div>
+      </div>
+      <div class="box">
+        <h2>Übung 6: Mini-Klausur (45 Min.)</h2>
+        <p><i>Erörtere, ob „Der zerbrochne Krug“ eher ein Lustspiel oder eine Tragödie ist.</i></p>
+        <ol>
+          <li>Pro/Kontra-Tabelle (10 Min.)</li>
+          <li>Einleitung, je 2 Argumente pro Seite nach B · B · B · R, Schluss (30 Min.)</li>
+          <li>Korrektur mit der Checkliste unten (5 Min.)</li>
+        </ol>
+      </div>
+      <div class="box key">
+        <h2>Klausur-Checkliste: vor der Abgabe</h2>
+        <ul class="chk">
+          <li>Einleitung: Autor, Titel, Textsorte, Jahr, Thema</li>
+          <li>Kerngedanken des Sachtextes im Konjunktiv</li>
+          <li>Sprachliche Mittel mit Beispiel, Zeile und Wirkung</li>
+          <li>Überleitung mit der Erörterungsfrage</li>
+          <li>Jedes Argument: B · B · B · R</li>
+          <li>Textbelege aus dem Drama (V. …) und dem Sachtext (Z. …)</li>
+          <li>Das stärkste Argument steht zuletzt</li>
+          <li>Klare Antwort und eigene Position im Schluss</li>
+          <li>Präsens, sachlich, keine Umgangssprache</li>
+          <li>Überleitungen zwischen den Absätzen</li>
+          <li>Rechtschreibung und Zeichensetzung geprüft</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <footer>Übungen &amp; Check · Lernzettel 4</footer>
+</section>
+
+<!-- ===================== LÖSUNGEN ===================== -->
+<section class="page">
+  <header>
+    <div><div class="nr">Lösungsblatt</div><h1>Lösungen zu Lernzettel 4</h1></div>
+    <div class="sub">Erst selbst lösen,<br>dann vergleichen!</div>
+  </header>
+  <div class="cols">
+    <div class="col">
+      <div class="box">
+        <h2>Übung 1</h2>
+        <p><b>P:</b> a (Sprachkomik), c (dramatische Ironie), e (glücklicher Ausgang), g (Figurenkomik)</p>
+        <p><b>K:</b> b (Eves Leid), d (Bauform einer Tragödie), f (Justiz versagt), h (kein gerechtes Ende)</p>
+      </div>
+      <div class="box">
+        <h2>Übung 2 (Musterlösung)</h2>
+        <p><b>Begründung:</b> Im zweiten Teil löst sich die Inszenierung von der Komödie. Die Bühne wird leer, alles konzentriert sich auf Eve und ihr Leid.</p>
+        <p><b>Beleg:</b> Arnold beschreibt, dass die Bühne in den Hintergrund fährt und Eve „nun allein im Rampenlicht“ (Z. 49 f.) als „das eigentliche Opfer“ (Z. 52) sichtbar wird.</p>
+        <p><b>Rückbezug:</b> Damit spricht dieses Argument dafür, dass die Inszenierung den Machtmissbrauch gelungen problematisiert, weil sie den Blick vom komischen Täter auf das Opfer lenkt.</p>
+      </div>
+      <div class="box">
+        <h2>Übung 3</h2>
+        <ol>
+          <li><b>Umgangssprache:</b> „total“, „halt“, „voll“</li>
+          <li><b>Präteritum</b> statt Präsens („war“, „kam“)</li>
+          <li><b>Nacherzählung</b> statt Argument (der erste Satz)</li>
+          <li><b>Behauptung ohne Begründung und Beleg</b>, „traurig“ ist kein Gattungsmerkmal</li>
+        </ol>
+        <p class="tip"><b>Besser:</b> „Für eine Tragödie spricht, dass Adam sein Richteramt missbraucht, um Eve zu erpressen. Dies zeigt sich daran, dass … (vgl. V. …).“</p>
+      </div>
+    </div>
+    <div class="col">
+      <div class="box">
+        <h2>Übung 4 (Mustereinleitung)</h2>
+        <p>Spätestens seit der MeToo-Debatte ist das Thema Machtmissbrauch wieder hochaktuell. In seiner Theaterkritik „Dieser Kleist wird zur Gegenwart“ aus dem Jahr 2022 bespricht Florian L. Arnold die Ulmer Inszenierung von Heinrich von Kleists Lustspiel „Der zerbrochne Krug“. Er vertritt die These, dass die Inszenierung das Stück durch ihren Fokus auf Eve als Opfer in die Gegenwart holt. Im Folgenden soll erörtert werden, inwiefern die Inszenierung das Thema Machtmissbrauch gelungen problematisiert.</p>
+      </div>
+      <div class="box">
+        <h2>Übung 5</h2>
+        <p><b>b ist korrekt.</b> In a fehlen die Anführungszeichen und die Zeilenangabe, und es steht der Indikativ statt Konjunktiv („sei“). In c fehlt die Zeilenangabe.</p>
+      </div>
+      <div class="box">
+        <h2>Übung 6: Gerüst für die Mini-Klausur</h2>
+        <ul>
+          <li><b>Einleitung:</b> Kleist, „Der zerbrochne Krug“, Lustspiel, 1808. Frage: Lustspiel oder Tragödie?</li>
+          <li><b>Kontra Lustspiel</b> (Gegenseite zuerst): (1) Machtmissbrauch und korrupte Justiz, (2) Eves Not durch Erpressung und Nötigung</li>
+          <li><b>Pro Lustspiel</b> (eigene Seite, das stärkste zuletzt): (1) Figuren- und Sprachkomik Adams, (2) dramatische Ironie: Der Richter verhört sich selbst, und die Art, wie Licht ihn entlarvt, wirkt komisch (Hettche).</li>
+          <li><b>Schluss:</b> Ein Lustspiel mit ernstem, tragischem Kern. Das Lachen macht den Machtmissbrauch erst richtig sichtbar.</li>
+        </ul>
+        <p class="small">Deine Position darf auch anders ausfallen. Wichtig ist nur, dass du sie gut begründest!</p>
+      </div>
+      <div class="box key">
+        <h2>Die 5 goldenen Regeln</h2>
+        <ol>
+          <li>Erst planen, dann schreiben.</li>
+          <li>Jedes Argument nach B · B · B · R.</li>
+          <li>Immer mit Textbelegen und Zeilen- bzw. Versangabe.</li>
+          <li>Das stärkste Argument zuletzt.</li>
+          <li>Im Schluss die Frage klar beantworten.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  <footer>Lösungsblatt · Viel Erfolg bei der Klausur!</footer>
+</section>
+
+</body>
+</html>
