@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Textverständnis-Training – Position und Gedankengang</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Inter", "DejaVu Sans", Arial, sans-serif;
+    font-size: 8.6pt; line-height: 1.32; color: #111;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .page {
+    width: 210mm; height: 297mm; padding: 9mm 10mm 8mm;
+    overflow: hidden; page-break-after: always; break-after: page;
+    display: flex; flex-direction: column;
+  }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+  header {
+    display: flex; justify-content: space-between; align-items: flex-end;
+    border-bottom: 2.2pt solid #111; padding-bottom: 2mm; margin-bottom: 3mm;
+  }
+  header .nr { font-size: 8pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #444; }
+  header h1 { font-size: 17pt; margin: 0; line-height: 1.1; font-weight: 800; }
+  header .sub { font-size: 8pt; color: #444; text-align: right; }
+  .cols { display: flex; gap: 4mm; flex: 1; min-height: 0; }
+  .col { flex: 1; display: flex; flex-direction: column; gap: 2.6mm; min-width: 0; }
+  .box { border: 0.8pt solid #333; border-radius: 2mm; padding: 2mm 2.6mm 2.2mm; }
+  .box h2 {
+    font-size: 9.6pt; margin: -2mm -2.6mm 1.6mm; padding: 1.2mm 2.6mm;
+    background: #e6e6e6; border-bottom: 0.8pt solid #333; border-radius: 2mm 2mm 0 0;
+    font-weight: 800;
+  }
+  .box.key { border-width: 1.6pt; }
+  .box.key h2 { background: #222; color: #fff; }
+  h3 { font-size: 8.8pt; margin: 1.4mm 0 .6mm; font-weight: 800; }
+  p { margin: 0 0 1mm; }
+  ul, ol { margin: 0 0 1mm; padding-left: 4.2mm; }
+  li { margin: 0 0 .5mm; }
+  b, strong { font-weight: 700; }
+  table { width: 100%; border-collapse: collapse; font-size: 8.1pt; }
+  th, td { border: 0.6pt solid #666; padding: .8mm 1.2mm; vertical-align: top; text-align: left; }
+  th { background: #efefef; font-weight: 700; }
+  .tip { background: #f2f2f2; border-left: 2.4pt solid #111; padding: 1.2mm 2mm; margin: 1mm 0; }
+  .small { font-size: 7.8pt; color: #333; }
+  .two { display: flex; gap: 2mm; }
+  .two > div { flex: 1; }
+  .line { border-bottom: 0.6pt dotted #555; height: 5.2mm; }
+  .chk li { list-style: none; margin-left: -4.2mm; }
+  .chk li::before { content: "☐  "; font-size: 9pt; }
+  .tag { display: inline-block; border: 0.7pt solid #111; border-radius: 1mm; padding: 0 1.2mm; font-size: 7.4pt; font-weight: 700; }
+  .flow { display: flex; align-items: stretch; gap: 1mm; margin: 1mm 0; }
+  .flow div { flex: 1; border: 0.8pt solid #333; border-radius: 1.4mm; padding: 1mm; text-align: center; font-size: 7.9pt; }
+  .flow div b { display: block; font-size: 8.6pt; }
+  .arrow { flex: 0 0 auto !important; border: none !important; padding: 1mm 0 !important; align-self: center; }
+  footer { font-size: 7pt; color: #666; text-align: right; margin-top: 2mm; }
+  .q { font-weight: 700; margin-top: 1mm; }
+</style>
+<style>
+.tcol { flex: 0 0 113mm; }
+.acol { flex: 1; display: flex; flex-direction: column; gap: 2.4mm; min-width: 0; }
+.ttitle { font-size: 12pt; font-weight: 800; margin: 0 0 .6mm; }
+.tmeta { font-size: 7.6pt; color: #444; margin-bottom: 2mm; }
+.ln { position: relative; padding-left: 8mm; white-space: nowrap; font-size: 9.3pt; line-height: 1.47; font-family: "DejaVu Serif", Georgia, serif; }
+.ln .n { position: absolute; left: 0; width: 5.5mm; text-align: right; font-family: Inter, sans-serif; font-size: 7pt; color: #555; top: .5mm; }
+.ln.ps { margin-top: 1.1mm; }
+.lvl { font-size: 8pt; font-weight: 700; border: .7pt solid #111; border-radius: 1mm; padding: 0 1.4mm; margin-left: 2mm; vertical-align: middle; }
+.mc li { margin-bottom: .8mm; }
+</style></head>
+<body>
+<section class="page">
+  <header>
+    <div><div class="nr">Methodenblatt</div><h1>Position &amp; Gedankengang erkennen</h1></div>
+    <div class="sub">Erst lesen, dann die 5 Übungstexte bearbeiten<br>(leicht → schwer)</div>
+  </header>
+  <div class="cols">
+    <div class="col">
+      <div class="box key"><h2>Zwei Begriffe, die du trennen musst</h2>
+        <p><b>Position (These):</b> <i>Was</i> meint der Autor? Seine eigene Meinung zum Thema, in 1–2 Sätzen.</p>
+        <p><b>Gedankengang:</b> <i>Wie</i> kommt er dahin? Die Schritte des Textes, Absatz für Absatz: Was <b>tut</b> der Autor in jedem Abschnitt?</p>
+        <p class="tip">Ein Text enthält oft <b>mehrere Meinungen</b>. Deine Aufgabe ist, herauszufinden, welche davon die des Autors ist.</p></div>
+      <div class="box key"><h2>In 5 Schritten zur Position</h2>
+        <ol>
+          <li><b>Überschrift und letzten Absatz zuerst lesen.</b> Die Position steht sehr oft am Ende, im Fazit („also“, „deshalb“).</li>
+          <li><b>Absätze nummerieren.</b> Zu jedem Absatz ein Verb an den Rand: <i>behauptet, räumt ein, widerspricht, begründet …</i></li>
+          <li><b>Fremde Meinungen einklammern:</b> „Kritiker meinen …“, „viele glauben …“, „so scheint es“, Zitate. Das ist <b>nicht</b> der Autor!</li>
+          <li><b>Die Wende suchen:</b> Nach <i>doch, jedoch, aber, dennoch, tatsächlich</i> kommt meist die eigene Meinung.</li>
+          <li><b>Die Probe machen:</b> „Der Autor meint, dass …, weil …“. Passt jeder Absatz zu diesem Satz? Wenn nicht, hast du die Position noch nicht.</li>
+        </ol></div>
+      <div class="box"><h2>Die 4 häufigsten Fallen</h2>
+        <ol>
+          <li><b>Gegenposition mit Autor verwechseln:</b> Der Text beginnt mit einer fremden Meinung, die später widerlegt wird.</li>
+          <li><b>Einräumung für die Position halten:</b> „Zwar ist es richtig, dass …“ ist nur ein Zugeständnis. Nach dem „aber“ kommt die eigentliche Meinung.</li>
+          <li><b>Ironie wörtlich nehmen:</b> In Glossen meint der Autor das Gegenteil. Signale: Übertreibung, unpassende Begeisterung, Spott über die Vernünftigen.</li>
+          <li><b>Nacherzählen statt Funktion:</b> „Dann sagt er …“ ist falsch. Richtig ist „Er begründet seine These damit, dass …“.</li>
+        </ol></div>
+    </div>
+    <div class="col">
+      <div class="box key"><h2>Signalwörter</h2>
+        <table>
+          <tr><th style="width:34%">Funktion</th><th>Signalwörter</th></tr>
+          <tr><td><b>fremde Meinung</b></td><td>manche meinen, oft heißt es, Kritiker fordern, gilt als, so scheint es, „…“</td></tr>
+          <tr><td><b>Einräumung</b></td><td>zwar, natürlich, gewiss, zugegeben, das ist richtig, nachvollziehbar</td></tr>
+          <tr><td><b>Wende → Autor</b></td><td>doch, jedoch, aber, dennoch, tatsächlich, in Wahrheit, wer genauer hinsieht</td></tr>
+          <tr><td><b>Begründung</b></td><td>denn, weil, da, nämlich, der Grund liegt</td></tr>
+          <tr><td><b>weiteres Argument</b></td><td>hinzu kommt, außerdem, zudem, auch</td></tr>
+          <tr><td><b>Beispiel</b></td><td>zum Beispiel, etwa, so, zeigt das deutlich</td></tr>
+          <tr><td><b>Einschränkung</b></td><td>allerdings, das heißt nicht, nur dann, wenn</td></tr>
+          <tr><td><b>Fazit</b></td><td>also, daher, deshalb, somit, kurz</td></tr>
+          <tr><td><b>Appell</b></td><td>wir sollten, man muss, es braucht, es ist Zeit</td></tr>
+        </table></div>
+      <div class="box"><h2>Verben für den Gedankengang</h2>
+        <p>leitet ein · stellt die These auf · gibt die Gegenposition wieder · räumt ein · widerspricht · begründet · stützt durch · veranschaulicht am Beispiel · vertieft · schränkt ein · widerlegt · zieht ein Fazit · appelliert</p></div>
+      <div class="box"><h2>Satzbausteine</h2>
+        <ul>
+          <li>Zu Beginn gibt der Autor die verbreitete Meinung wieder, dass …</li>
+          <li>Dem widerspricht er, indem er die These aufstellt, …</li>
+          <li>Seine These begründet er damit, dass …</li>
+          <li>Er veranschaulicht dies am Beispiel …</li>
+          <li>Anschließend räumt er ein, dass …, schränkt jedoch ein, …</li>
+          <li>Abschließend folgert er, dass …</li>
+        </ul>
+        <p class="small">Meinung des Autors immer im <b>Konjunktiv I</b>: Er meint, Komik <i>sei</i> … / <i>habe</i> … / <i>könne</i> …</p></div>
+      <div class="box"><h2>Mini-Beispiel</h2>
+        <p style="font-size:8.2pt"><span class="tag">fremde Meinung</span> Viele halten Hausaufgaben für überflüssig. <span class="tag">Einräumung</span> Zwar kosten sie Freizeit. <span class="tag">Wende + These</span> Doch ohne Üben bleibt nichts hängen. <span class="tag">Begründung</span> Denn erst beim selbstständigen Anwenden merkt man, was man nicht verstanden hat.</p>
+        <p class="small">Position: Hausaufgaben sind sinnvoll, weil man erst beim Üben Lücken erkennt.</p></div>
+    </div>
+  </div>
+  <footer>Methodenblatt · Textverständnis</footer>
+</section><section class="page">
+  <header>
+    <div><div class="nr">Übungstext 1 von 5 <span class="lvl">●○○ leicht</span></div><h1>Textverständnis: Position &amp; Gedankengang</h1></div>
+    <div class="sub">Textsorte: Kommentar<br>Lösung auf den Lösungsseiten</div>
+  </header>
+  <div class="cols">
+    <div class="tcol">
+      <div class="ttitle">Das unterschätzte Lachen</div>
+      <div class="tmeta">Übungstext, für dieses Training geschrieben (kein Originaltext)</div>
+      <div class="ln"><span class="n">1</span>Wer im Theater lacht, so meint man oft, nimmt das Gezeigte</div><div class="ln">nicht ernst. Die Komödie gilt deshalb vielen als die kleine</div><div class="ln">Schwester der Tragödie: unterhaltsam, aber ohne Tiefgang.</div><div class="ln">Diese Einschätzung greift jedoch zu kurz. Gerade das Lachen</div><div class="ln"><span class="n">5</span>kann ein schärferes Werkzeug der Kritik sein als jede Träne.</div><div class="ln ps">Der Grund liegt in der Distanz, die das Lachen erzeugt. Wer</div><div class="ln">weint, leidet mit einer Figur mit und verliert dabei leicht</div><div class="ln">den Überblick. Wer dagegen lacht, betrachtet das Geschehen</div><div class="ln">von außen. Er erkennt, dass ein Verhalten nicht nur falsch,</div><div class="ln"><span class="n">10</span>sondern lächerlich ist – und was lächerlich ist, verliert</div><div class="ln">seine Macht.</div><div class="ln ps">Kleists „Der zerbrochne Krug“ zeigt das besonders deutlich.</div><div class="ln">Dorfrichter Adam verstrickt sich in immer neue Ausreden, und</div><div class="ln">das Publikum durchschaut ihn lange vor den anderen Figuren.</div><div class="ln"><span class="n">15</span>Jede Lüge, über die wir lachen, entlarvt ein Stück mehr von</div><div class="ln">seinem Machtmissbrauch. Das Lachen macht den Richter klein,</div><div class="ln">der sich selbst für unantastbar hält.</div><div class="ln ps">Natürlich gibt es auch Komödien, die nur unterhalten wollen.</div><div class="ln">Doch daraus folgt nicht, dass Komik grundsätzlich harmlos</div><div class="ln"><span class="n">20</span>ist. Entscheidend ist, worüber gelacht wird: über die</div><div class="ln">Schwachen oder über die Mächtigen.</div><div class="ln ps">Wer Komödien als oberflächlich abtut, übersieht also ihre</div><div class="ln">eigentliche Stärke. Sie zwingen uns nicht zum Mitleiden,</div><div class="ln">sondern zum Durchschauen – und genau darin liegt ihre</div><div class="ln"><span class="n">25</span>kritische Kraft.</div>
+    </div>
+    <div class="acol">
+      <div class="box key"><h2>Tipp</h2><p>Achte auf das erste „jedoch“. Was steht davor, was danach?</p></div>
+      <div class="box"><h2>1. Thema</h2><p>Worum geht es? Ein Satz: „Der Text beschäftigt sich mit der Frage, …“</p><div class="line"></div><div class="line"></div></div>
+      <div class="box"><h2>2. Position</h2><p>Was meint der Autor selbst? „Der Autor ist der Meinung, dass …, weil …“</p><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="box"><h2>3. Gedankengang</h2><p class="small">Pro Absatz: Was <b>tut</b> der Autor? (begründet, räumt ein, widerspricht, veranschaulicht, folgert …)</p>
+        <table><tr><th style="width:9%">Abs.</th><th style="width:19%">Z.</th><th>Was tut der Autor?</th></tr><tr><td>1</td><td></td><td></td></tr><tr><td>2</td><td></td><td></td></tr><tr><td>3</td><td></td><td></td></tr><tr><td>4</td><td></td><td></td></tr><tr><td>5</td><td></td><td></td></tr></table></div>
+      <div class="box"><h2>4. Verständnis-Check</h2><p>Welche Aussage gibt <b>nicht</b> die Meinung des Autors wieder?</p><ol type="a" class="mc"><li>Lachen schafft Distanz zum Geschehen.</li><li>Die Komödie ist die kleine Schwester der Tragödie.</li><li>Komik, die sich gegen Mächtige richtet, ist kritisch.</li><li>Es gibt Komödien, die nur unterhalten wollen.</li></ol></div>
+      <div class="box"><h2>5. Signalwörter</h2><p>Markiere die Wörter, die eine <b>fremde Meinung</b> einleiten, und das Wort, mit dem der Autor <b>widerspricht</b>.</p></div>
+    </div>
+  </div>
+  <footer>Übungstext 1 · Das unterschätzte Lachen</footer>
+</section><section class="page">
+  <header>
+    <div><div class="nr">Übungstext 2 von 5 <span class="lvl">●●○ mittel</span></div><h1>Textverständnis: Position &amp; Gedankengang</h1></div>
+    <div class="sub">Textsorte: Essay<br>Lösung auf den Lösungsseiten</div>
+  </header>
+  <div class="cols">
+    <div class="tcol">
+      <div class="ttitle">Muss Kleist nach Kleist aussehen?</div>
+      <div class="tmeta">Übungstext, für dieses Training geschrieben (kein Originaltext)</div>
+      <div class="ln"><span class="n">1</span>Wenn ein Theater einen Klassiker neu inszeniert, ist die</div><div class="ln">Empörung oft vorprogrammiert. Da tragen Figuren Jeans statt</div><div class="ln">Kniebundhosen, da wird ein Dorfgericht aus dem 17.</div><div class="ln">Jahrhundert in einen kahlen Betonraum verlegt. Kritiker</div><div class="ln"><span class="n">5</span>sprechen dann gern von „Regietheater“ und fordern Werktreue:</div><div class="ln">Ein Stück solle so gezeigt werden, wie der Autor es gemeint</div><div class="ln">habe.</div><div class="ln ps">Diese Forderung ist nachvollziehbar. Wer ins Theater geht,</div><div class="ln">um Kleist zu sehen, möchte nicht den Eindruck haben, dass</div><div class="ln"><span class="n">10</span>ein Regisseur vor allem sich selbst inszeniert. Und</div><div class="ln">tatsächlich gibt es Aufführungen, in denen vom</div><div class="ln">ursprünglichen Text kaum mehr übrig bleibt als der Titel.</div><div class="ln ps">Dennoch beruht die Forderung nach Werktreue auf einem</div><div class="ln">Missverständnis. Was „der Autor gemeint hat“, lässt sich</div><div class="ln"><span class="n">15</span>nämlich nie eindeutig feststellen. Schon die Uraufführung</div><div class="ln">des „Zerbrochnen Krugs“ 1808 war eine Deutung – und zwar</div><div class="ln">eine, die beim Publikum durchfiel. Jede Aufführung muss</div><div class="ln">Entscheidungen treffen, die im Text nicht stehen: Wie laut</div><div class="ln">spricht Adam? Wie viel Raum bekommt Eve? Eine „neutrale“</div><div class="ln"><span class="n">20</span>Inszenierung gibt es nicht.</div><div class="ln ps">Hinzu kommt, dass ein Stück, das nur museal nachgestellt</div><div class="ln">wird, sein Publikum kaum noch erreicht. Ein Zuschauer von</div><div class="ln">heute erkennt Machtmissbrauch eher in einem modernen Raum</div><div class="ln">als in historischen Kostümen, die ihn auf Abstand halten.</div><div class="ln ps"><span class="n">25</span>Das heißt allerdings nicht, dass alles erlaubt ist. Eine</div><div class="ln">Aktualisierung überzeugt nur dann, wenn sie etwas sichtbar</div><div class="ln">macht, das im Text bereits angelegt ist. Wer Eve als Opfer</div><div class="ln">in den Mittelpunkt rückt, kann sich auf Kleist berufen; wer</div><div class="ln">dagegen Figuren und Handlung beliebig austauscht, erzählt</div><div class="ln"><span class="n">30</span>ein anderes Stück.</div><div class="ln ps">Nicht die Frage „Modern oder werktreu?“ ist also</div><div class="ln">entscheidend, sondern die Frage, ob eine Inszenierung den</div><div class="ln">Text ernst nimmt. Kleist muss nicht nach 1808 aussehen –</div><div class="ln">aber er muss nach Kleist klingen.</div>
+    </div>
+    <div class="acol">
+      <div class="box key"><h2>Tipp</h2><p>Die ersten zwei Absätze sind eine Falle. Wo kippt der Text?</p></div>
+      <div class="box"><h2>1. Thema</h2><p>Worum geht es? Ein Satz: „Der Text beschäftigt sich mit der Frage, …“</p><div class="line"></div><div class="line"></div></div>
+      <div class="box"><h2>2. Position</h2><p>Was meint der Autor selbst? „Der Autor ist der Meinung, dass …, weil …“</p><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="box"><h2>3. Gedankengang</h2><p class="small">Pro Absatz: Was <b>tut</b> der Autor? (begründet, räumt ein, widerspricht, veranschaulicht, folgert …)</p>
+        <table><tr><th style="width:9%">Abs.</th><th style="width:19%">Z.</th><th>Was tut der Autor?</th></tr><tr><td>1</td><td></td><td></td></tr><tr><td>2</td><td></td><td></td></tr><tr><td>3</td><td></td><td></td></tr><tr><td>4</td><td></td><td></td></tr><tr><td>5</td><td></td><td></td></tr><tr><td>6</td><td></td><td></td></tr></table></div>
+      <div class="box"><h2>4. Verständnis-Check</h2><p>Welche Aussage gibt <b>nicht</b> die Meinung des Autors wieder?</p><ol type="a" class="mc"><li>Klassiker sollten so gezeigt werden, wie der Autor sie gemeint hat.</li><li>Jede Inszenierung ist bereits eine Deutung.</li><li>Nicht jede Aktualisierung überzeugt.</li><li>Historische Kostüme können Distanz schaffen.</li></ol></div>
+      <div class="box"><h2>5. Signalwörter</h2><p>Markiere die <b>Einräumung</b> (der Autor gibt der Gegenseite kurz recht) und das Wort, mit dem er sich <b>wieder abwendet</b>.</p></div>
+    </div>
+  </div>
+  <footer>Übungstext 2 · Muss Kleist nach Kleist aussehen?</footer>
+</section><section class="page">
+  <header>
+    <div><div class="nr">Übungstext 3 von 5 <span class="lvl">●●○ mittel</span></div><h1>Textverständnis: Position &amp; Gedankengang</h1></div>
+    <div class="sub">Textsorte: Interpretationsessay<br>Lösung auf den Lösungsseiten</div>
+  </header>
+  <div class="cols">
+    <div class="tcol">
+      <div class="ttitle">Ein Richter fällt – das System bleibt</div>
+      <div class="tmeta">Übungstext, für dieses Training geschrieben (kein Originaltext)</div>
+      <div class="ln"><span class="n">1</span>In vielen Schulbüchern wird „Der zerbrochne Krug“ als</div><div class="ln">Geschichte eines einzelnen schlechten Richters gelesen: Adam</div><div class="ln">lügt, erpresst und bricht das Recht – am Ende wird er</div><div class="ln">entlarvt und flieht. Die Ordnung, so scheint es, ist</div><div class="ln"><span class="n">5</span>wiederhergestellt.</div><div class="ln ps">An dieser Lesart ist manches richtig. Adam ist zweifellos</div><div class="ln">der Täter, und Kleist stellt ihn mit großer Lust an der</div><div class="ln">Übertreibung als egoistischen, triebhaften Menschen dar. Wer</div><div class="ln">nur auf ihn schaut, sieht eine Komödie mit klarem Ausgang:</div><div class="ln"><span class="n">10</span>Der Schuldige wird bestraft.</div><div class="ln ps">Wer genauer hinsieht, bemerkt jedoch, dass Kleists Kritik</div><div class="ln">weiter reicht. Denn der eigentliche Vertreter des Staates,</div><div class="ln">Gerichtsrat Walter, durchschaut Adam früh, greift aber nicht</div><div class="ln">ein. Er lässt den Prozess weiterlaufen, weil ihm vor allem</div><div class="ln"><span class="n">15</span>daran liegt, dass das Ansehen des Gerichts keinen Schaden</div><div class="ln">nimmt. Selbst nach Adams Flucht ist er eher um</div><div class="ln">Schadensbegrenzung bemüht als um Gerechtigkeit für Eve.</div><div class="ln ps">Damit verschiebt sich die Frage. Nicht nur: Wie konnte Adam</div><div class="ln">so handeln? Sondern auch: Warum konnte er es so lange? Die</div><div class="ln"><span class="n">20</span>Antwort liegt in einem System, in dem Abhängigkeiten,</div><div class="ln">Schweigen und das Interesse der Institution schwerer wiegen</div><div class="ln">als das Recht des Einzelnen. Eve schweigt nicht, weil sie</div><div class="ln">schwach ist, sondern weil sie weiß, wie wenig ihr Wort gegen</div><div class="ln">das eines Richters zählt.</div><div class="ln ps"><span class="n">25</span>Dass am Ende Licht, der ehrgeizige Schreiber, Adams Amt</div><div class="ln">übernehmen soll, verstärkt diesen Eindruck. Ein Mann wird</div><div class="ln">ausgetauscht, die Strukturen bleiben. Und Frau Marthe, die</div><div class="ln">bis zuletzt auf ihr Recht pocht, muss sich weiter an die</div><div class="ln">Regierung in Utrecht wenden.</div><div class="ln ps"><span class="n">30</span>Kleists Lustspiel endet also nur scheinbar versöhnlich. Wer</div><div class="ln">es auf die Geschichte eines einzelnen Täters reduziert,</div><div class="ln">übersieht seine schärfste Pointe: Ein Richter fällt – das</div><div class="ln">System, das ihn möglich gemacht hat, bleibt bestehen.</div>
+    </div>
+    <div class="acol">
+      <div class="box key"><h2>Tipp</h2><p>Der Titel verrät die Position schon halb. Prüfe, welche Absätze sie stützen.</p></div>
+      <div class="box"><h2>1. Thema</h2><p>Worum geht es? Ein Satz: „Der Text beschäftigt sich mit der Frage, …“</p><div class="line"></div><div class="line"></div></div>
+      <div class="box"><h2>2. Position</h2><p>Was meint der Autor selbst? „Der Autor ist der Meinung, dass …, weil …“</p><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="box"><h2>3. Gedankengang</h2><p class="small">Pro Absatz: Was <b>tut</b> der Autor? (begründet, räumt ein, widerspricht, veranschaulicht, folgert …)</p>
+        <table><tr><th style="width:9%">Abs.</th><th style="width:19%">Z.</th><th>Was tut der Autor?</th></tr><tr><td>1</td><td></td><td></td></tr><tr><td>2</td><td></td><td></td></tr><tr><td>3</td><td></td><td></td></tr><tr><td>4</td><td></td><td></td></tr><tr><td>5</td><td></td><td></td></tr><tr><td>6</td><td></td><td></td></tr></table></div>
+      <div class="box"><h2>4. Verständnis-Check</h2><p>Welche Aussage gibt <b>nicht</b> die Meinung des Autors wieder?</p><ol type="a" class="mc"><li>Adam ist der Täter.</li><li>Am Ende des Stücks ist die Ordnung wiederhergestellt.</li><li>Walter schützt vor allem die Institution.</li><li>Eve schweigt aus Abhängigkeit, nicht aus Schwäche.</li></ol></div>
+      <div class="box"><h2>5. Signalwörter</h2><p>Markiere alle Stellen, an denen der Autor <b>Belege aus dem Drama</b> anführt. Notiere am Rand, wofür sie Belege sind.</p></div>
+    </div>
+  </div>
+  <footer>Übungstext 3 · Ein Richter fällt – das System bleibt</footer>
+</section><section class="page">
+  <header>
+    <div><div class="nr">Übungstext 4 von 5 <span class="lvl">●●● schwer</span></div><h1>Textverständnis: Position &amp; Gedankengang</h1></div>
+    <div class="sub">Textsorte: Glosse<br>Lösung auf den Lösungsseiten</div>
+  </header>
+  <div class="cols">
+    <div class="tcol">
+      <div class="ttitle">Endlich: Klassiker ohne Nebenwirkungen</div>
+      <div class="tmeta">Übungstext, für dieses Training geschrieben (kein Originaltext)</div>
+      <div class="ln"><span class="n">1</span>Gute Nachrichten für alle, die im Theater nicht gestört</div><div class="ln">werden möchten: Immer mehr Bühnen haben erkannt, dass</div><div class="ln">Klassiker vor allem eines sein sollten – gemütlich. Wozu</div><div class="ln">sich zwei Stunden lang mit Machtmissbrauch, Schuld und Lüge</div><div class="ln"><span class="n">5</span>herumschlagen, wenn man auch einfach lachen kann?</div><div class="ln ps">Nehmen wir Kleists „Zerbrochnen Krug“. Ein Dorfrichter, der</div><div class="ln">eine junge Frau erpresst – das klingt zunächst unangenehm.</div><div class="ln">Zum Glück lässt sich das Problem elegant lösen: Man setze</div><div class="ln">Adam eine besonders lustige Perücke auf, lasse ihn möglichst</div><div class="ln"><span class="n">10</span>oft stolpern, und schon denkt niemand mehr darüber nach, was</div><div class="ln">er Eve eigentlich angetan hat. Eve selbst stört dabei</div><div class="ln">ohnehin nur; am besten sagt sie so wenig wie möglich. Das</div><div class="ln">hat sie bei Kleist ja auch schon geübt.</div><div class="ln ps">Auch das Ende sollte man dem Publikum nicht zumuten, wie es</div><div class="ln"><span class="n">15</span>geschrieben steht. Dass Frau Marthe immer noch kein Recht</div><div class="ln">bekommen hat, könnte den einen oder anderen Zuschauer auf</div><div class="ln">dem Heimweg ins Grübeln bringen. Wer will das schon? Ein</div><div class="ln">fröhliches Schlusslied wäre hier deutlich</div><div class="ln">publikumsfreundlicher.</div><div class="ln ps"><span class="n">20</span>Natürlich gibt es Spielverderber, die behaupten, gerade das</div><div class="ln">Unbequeme mache Klassiker wertvoll. Sie meinen, das Theater</div><div class="ln">sei ein Ort, an dem eine Gesellschaft über sich selbst</div><div class="ln">nachdenkt. Was für eine anstrengende Vorstellung! Als ob man</div><div class="ln">nach einem langen Arbeitstag noch Lust hätte, über Macht und</div><div class="ln"><span class="n">25</span>Gerechtigkeit nachzudenken.</div><div class="ln ps">Nein, die Zukunft gehört dem entschärften Klassiker: kurz,</div><div class="ln">lustig und garantiert ohne Nebenwirkungen. Kleist hätte das</div><div class="ln">sicher verstanden. Schließlich hat er sein Stück ja</div><div class="ln">ausdrücklich ein Lustspiel genannt.</div>
+    </div>
+    <div class="acol">
+      <div class="box key"><h2>Tipp</h2><p>Vorsicht, Ironie! Der Autor meint das Gegenteil von dem, was er schreibt. Wo klingt es übertrieben?</p></div>
+      <div class="box"><h2>1. Thema</h2><p>Worum geht es? Ein Satz: „Der Text beschäftigt sich mit der Frage, …“</p><div class="line"></div><div class="line"></div></div>
+      <div class="box"><h2>2. Position</h2><p>Was meint der Autor selbst? „Der Autor ist der Meinung, dass …, weil …“</p><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="box"><h2>3. Gedankengang</h2><p class="small">Pro Absatz: Was <b>tut</b> der Autor? (begründet, räumt ein, widerspricht, veranschaulicht, folgert …)</p>
+        <table><tr><th style="width:9%">Abs.</th><th style="width:19%">Z.</th><th>Was tut der Autor?</th></tr><tr><td>1</td><td></td><td></td></tr><tr><td>2</td><td></td><td></td></tr><tr><td>3</td><td></td><td></td></tr><tr><td>4</td><td></td><td></td></tr><tr><td>5</td><td></td><td></td></tr></table></div>
+      <div class="box"><h2>4. Verständnis-Check</h2><p>Welche Aussage entspricht der <b>eigentlichen</b> Meinung des Autors?</p><ol type="a" class="mc"><li>Theater soll vor allem entspannen.</li><li>Klassiker sollten entschärft werden.</li><li>Gerade das Unbequeme macht Klassiker wertvoll.</li><li>Kleist wollte mit seinem Lustspiel nur unterhalten.</li></ol></div>
+      <div class="box"><h2>5. Signalwörter</h2><p>Markiere mindestens <b>4 Ironiesignale</b> (Übertreibung, unpassende Begeisterung, Werbesprache, rhetorische Fragen, Abwertung der Gegenseite).</p></div>
+    </div>
+  </div>
+  <footer>Übungstext 4 · Endlich: Klassiker ohne Nebenwirkungen</footer>
+</section><section class="page">
+  <header>
+    <div><div class="nr">Übungstext 5 von 5 <span class="lvl">●●● schwer</span></div><h1>Textverständnis: Position &amp; Gedankengang</h1></div>
+    <div class="sub">Textsorte: Kommentar mit Gegenwartsbezug<br>Lösung auf den Lösungsseiten</div>
+  </header>
+  <div class="cols">
+    <div class="tcol">
+      <div class="ttitle">Schweigen ist kein Einverständnis</div>
+      <div class="tmeta">Übungstext, für dieses Training geschrieben (kein Originaltext)</div>
+      <div class="ln"><span class="n">1</span>„Warum hat sie nicht früher etwas gesagt?“ Diese Frage fällt</div><div class="ln">fast immer, wenn Fälle von Machtmissbrauch öffentlich werden</div><div class="ln">– ob am Arbeitsplatz, im Sport oder in der Kultur. Sie</div><div class="ln">klingt harmlos, beinahe verständnisvoll. Tatsächlich</div><div class="ln"><span class="n">5</span>verschiebt sie jedoch die Verantwortung: weg von denen, die</div><div class="ln">Macht missbraucht haben, hin zu denen, die darunter gelitten</div><div class="ln">haben.</div><div class="ln ps">Wer so fragt, unterstellt, dass Schweigen eine freie</div><div class="ln">Entscheidung sei. Doch Schweigen entsteht selten aus</div><div class="ln"><span class="n">10</span>Gleichgültigkeit. Wer von einem Vorgesetzten, einer</div><div class="ln">Trainerin oder einem Lehrer abhängig ist, riskiert mit einer</div><div class="ln">Beschwerde nicht selten die eigene Zukunft. Hinzu kommt die</div><div class="ln">Erfahrung, dass Aussagen von Betroffenen oft angezweifelt</div><div class="ln">werden – besonders dann, wenn ihnen eine angesehene Person</div><div class="ln"><span class="n">15</span>gegenübersteht.</div><div class="ln ps">Schon in der Literatur ist dieses Muster bekannt. In Kleists</div><div class="ln">„Der zerbrochne Krug“ schweigt Eve fast das ganze Stück</div><div class="ln">über, obwohl sie die Wahrheit kennt. Sie schweigt nicht,</div><div class="ln">weil sie etwas zu verbergen hätte, sondern weil der Täter</div><div class="ln"><span class="n">20</span>selbst der Richter ist. Mehr als zweihundert Jahre später</div><div class="ln">hat sich an der Logik der Abhängigkeit erstaunlich wenig</div><div class="ln">geändert.</div><div class="ln ps">Man kann einwenden, dass sich heute vieles verbessert hat:</div><div class="ln">Es gibt Beschwerdestellen, Gesetze gegen Belästigung und</div><div class="ln"><span class="n">25</span>eine Öffentlichkeit, die genauer hinsieht. Das ist richtig,</div><div class="ln">und es ist ein Fortschritt. Doch solche Angebote helfen nur,</div><div class="ln">wenn Betroffene ihnen vertrauen können. Eine</div><div class="ln">Beschwerdestelle, die beim Arbeitgeber selbst angesiedelt</div><div class="ln">ist, wirkt auf viele eher abschreckend als ermutigend.</div><div class="ln ps"><span class="n">30</span>Statt also zu fragen, warum Betroffene geschwiegen haben,</div><div class="ln">sollten wir fragen, was sie zum Schweigen gebracht hat.</div><div class="ln">Nicht der Mut Einzelner darf darüber entscheiden, ob</div><div class="ln">Machtmissbrauch ans Licht kommt, sondern Strukturen, die</div><div class="ln">Sprechen ohne Risiko möglich machen. Solange das nicht</div><div class="ln"><span class="n">35</span>gelingt, bleibt Eves Schweigen aktueller, als uns lieb sein</div><div class="ln">kann.</div>
+    </div>
+    <div class="acol">
+      <div class="box key"><h2>Tipp</h2><p>Der Text beginnt mit einer Frage, die nicht die des Autors ist. Wem gehört sie?</p></div>
+      <div class="box"><h2>1. Thema</h2><p>Worum geht es? Ein Satz: „Der Text beschäftigt sich mit der Frage, …“</p><div class="line"></div><div class="line"></div></div>
+      <div class="box"><h2>2. Position</h2><p>Was meint der Autor selbst? „Der Autor ist der Meinung, dass …, weil …“</p><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="box"><h2>3. Gedankengang</h2><p class="small">Pro Absatz: Was <b>tut</b> der Autor? (begründet, räumt ein, widerspricht, veranschaulicht, folgert …)</p>
+        <table><tr><th style="width:9%">Abs.</th><th style="width:19%">Z.</th><th>Was tut der Autor?</th></tr><tr><td>1</td><td></td><td></td></tr><tr><td>2</td><td></td><td></td></tr><tr><td>3</td><td></td><td></td></tr><tr><td>4</td><td></td><td></td></tr><tr><td>5</td><td></td><td></td></tr></table></div>
+      <div class="box"><h2>4. Verständnis-Check</h2><p>Welche Aussage gibt <b>nicht</b> die Meinung der Autorin oder des Autors wieder?</p><ol type="a" class="mc"><li>Schweigen ist meistens eine freie Entscheidung.</li><li>Es gibt heute Fortschritte, etwa Beschwerdestellen.</li><li>Strukturen sollten Sprechen ohne Risiko ermöglichen.</li><li>Eves Schweigen hat mit Abhängigkeit zu tun.</li></ol></div>
+      <div class="box"><h2>5. Signalwörter</h2><p>Markiere den <b>Einwand</b>, den der Text selbst vorwegnimmt, und die Stelle, an der er <b>entkräftet</b> wird.</p></div>
+    </div>
+  </div>
+  <footer>Übungstext 5 · Schweigen ist kein Einverständnis</footer>
+</section><section class="page"><header><div><div class="nr">Lösungen 1/3</div><h1>Lösungen zu Text 1 und 2</h1></div><div class="sub">Deine Formulierung darf abweichen,<br>der Sinn muss stimmen.</div></header>
+<div class="cols"><div class="col"><div class="box"><h2>Text 1: Das unterschätzte Lachen</h2>
+      <p><b>Thema:</b> Der Text beschäftigt sich mit der Frage, ob Komödien weniger ernst zu nehmen sind als Tragödien und welche kritische Kraft im Lachen steckt.</p>
+      <p><b>Position:</b> Der Autor ist der Meinung, Komik sei kein Zeichen fehlenden Ernstes, sondern ein besonders wirksames Mittel der Kritik, vor allem dann, wenn sich das Lachen gegen die Mächtigen richte.</p>
+      <table><tr><th style="width:6%">Abs.</th><th style="width:15%">Z.</th><th>Was tut der Autor?</th></tr><tr><td>1</td><td>Z. 1–5</td><td>gibt die verbreitete Meinung wieder (Komödie ohne Tiefgang), <b>widerspricht</b> ihr („jedoch“) und stellt seine <b>These</b> auf</td></tr><tr><td>2</td><td>Z. 6–11</td><td><b>begründet</b> die These: Lachen schafft Distanz, man durchschaut das Verhalten, Lächerliches verliert Macht</td></tr><tr><td>3</td><td>Z. 12–17</td><td><b>veranschaulicht</b> am Beispiel Kleist: Das Publikum durchschaut Adam, jede Lüge entlarvt ihn</td></tr><tr><td>4</td><td>Z. 18–21</td><td><b>räumt ein</b>, dass es rein unterhaltende Komödien gibt, <b>schränkt</b> das <b>ein</b> und nennt ein Kriterium: worüber gelacht wird</td></tr><tr><td>5</td><td>Z. 22–25</td><td>zieht ein <b>Fazit</b> („also“) und greift die These wieder auf</td></tr></table>
+      <p style="margin-top:1mm"><b>Check:</b> <b>b</b>. „gilt vielen“ (Z. 2) leitet eine fremde Meinung ein, die der Autor mit „jedoch“ zurückweist. d) ist eine Einräumung, der Autor stimmt also zu.</p>
+      <p><b>Signalwörter:</b> Fremde Meinung: „so meint man oft“, „gilt deshalb vielen“. Widerspruch: „jedoch“ (Z. 4).</p></div><div class="box key"><h2>Muster: Gedankengang als Fließtext (Text 1)</h2>
+<p style="font-size:8.3pt">Der Autor setzt sich in seinem Kommentar mit der Frage auseinander, ob Komödien weniger ernst zu nehmen seien als Tragödien. Zu Beginn gibt er die verbreitete Auffassung wieder, die Komödie sei unterhaltsam, aber ohne Tiefgang (vgl. Z. 1–5). Dieser Einschätzung widerspricht er und stellt die These auf, das Lachen könne ein schärferes Werkzeug der Kritik sein als die Träne. Seine These begründet er damit, dass Lachen Distanz erzeuge: Wer lache, durchschaue ein Verhalten, und was lächerlich sei, verliere seine Macht (vgl. Z. 6–11). Er veranschaulicht dies am Beispiel von Kleists „Der zerbrochne Krug“, in dem das Publikum Dorfrichter Adam lange vor den anderen Figuren durchschaue (vgl. Z. 12–17). Anschließend räumt er ein, dass es auch rein unterhaltende Komödien gebe, schränkt jedoch ein, entscheidend sei, ob über die Schwachen oder die Mächtigen gelacht werde (vgl. Z. 18–21). Abschließend folgert er, dass Komödien nicht zum Mitleiden, sondern zum Durchschauen zwängen und gerade darin ihre kritische Kraft liege (vgl. Z. 22–25).</p>
+<p class="small"><b>Beachte:</b> Konjunktiv I für die Meinung des Autors · jeder Satz beginnt mit dem, was der Autor <b>tut</b> (gibt wieder, widerspricht, begründet, veranschaulicht, räumt ein, folgert) · Zeilenangaben · kein „Dann sagt er …“</p></div></div><div class="col"><div class="box"><h2>Text 2: Muss Kleist nach Kleist aussehen?</h2>
+      <p><b>Thema:</b> Der Text beschäftigt sich mit der Frage, ob man Klassiker modern inszenieren darf oder sie „werktreu“ zeigen muss.</p>
+      <p><b>Position:</b> Der Autor meint, die Forderung nach Werktreue beruhe auf einem Missverständnis. Aktualisierungen seien legitim und sogar nötig, überzeugten aber nur, wenn sie etwas sichtbar machten, was im Text bereits angelegt sei.</p>
+      <table><tr><th style="width:6%">Abs.</th><th style="width:15%">Z.</th><th>Was tut der Autor?</th></tr><tr><td>1</td><td>Z. 1–7</td><td><b>Hinführung</b> mit Beispielen, gibt die <b>Gegenposition</b> wieder (Kritiker fordern Werktreue)</td></tr><tr><td>2</td><td>Z. 8–12</td><td><b>räumt ein</b>, die Forderung sei nachvollziehbar, und nennt misslungene Aufführungen. <i>Achtung: Das ist noch nicht seine Position!</i></td></tr><tr><td>3</td><td>Z. 13–20</td><td><b>Wende</b> („Dennoch“), <b>Gegenthese</b>, Begründung 1: Die Autorabsicht ist nicht feststellbar, jede Aufführung ist eine Deutung (Beispiel 1808)</td></tr><tr><td>4</td><td>Z. 21–24</td><td>Begründung 2 („Hinzu kommt“): Museale Inszenierungen erreichen das Publikum nicht.</td></tr><tr><td>5</td><td>Z. 25–30</td><td><b>schränkt</b> die eigene Position <b>ein</b> („allerdings“): Kriterium „im Text angelegt“, Beispiel Eve</td></tr><tr><td>6</td><td>Z. 31–34</td><td><b>Fazit</b> („also“): Entscheidend ist, ob der Text ernst genommen wird, mit pointiertem Schlusssatz</td></tr></table>
+      <p style="margin-top:1mm"><b>Check:</b> <b>a</b>. Das ist die Forderung der Kritiker aus dem 1. Absatz, die der Autor ab „Dennoch“ zurückweist.</p>
+      <p><b>Signalwörter:</b> Einräumung: „ist nachvollziehbar“, „tatsächlich“. Abwendung: „Dennoch“ (Anfang 3. Absatz). Später schränkt er mit „allerdings“ seine <i>eigene</i> Position ein.</p></div></div></div>
+<footer>Lösungen 1/3</footer></section><section class="page"><header><div><div class="nr">Lösungen 2/3</div><h1>Lösungen zu Text 3 und 4</h1></div><div class="sub">Deine Formulierung darf abweichen,<br>der Sinn muss stimmen.</div></header>
+<div class="cols"><div class="col"><div class="box"><h2>Text 3: Ein Richter fällt – das System bleibt</h2>
+      <p><b>Thema:</b> Der Text beschäftigt sich mit der Frage, ob Kleists Lustspiel nur einen einzelnen korrupten Richter kritisiert oder ein ganzes System.</p>
+      <p><b>Position:</b> Der Autor vertritt die Auffassung, Kleist kritisiere nicht nur den Einzeltäter Adam, sondern ein System, das Machtmissbrauch ermögliche und schütze. Das versöhnliche Ende sei nur Schein.</p>
+      <table><tr><th style="width:6%">Abs.</th><th style="width:15%">Z.</th><th>Was tut der Autor?</th></tr><tr><td>1</td><td>Z. 1–5</td><td>gibt die <b>verbreitete Lesart</b> wieder (Einzeltäter, Ordnung wiederhergestellt), „so scheint es“ zeigt Distanz</td></tr><tr><td>2</td><td>Z. 6–10</td><td><b>räumt ein</b>, was an dieser Lesart richtig ist (Adam ist der Täter)</td></tr><tr><td>3</td><td>Z. 11–17</td><td><b>Wende</b> („jedoch“) und <b>These</b>: Die Kritik reicht weiter. <b>Beleg</b>: Walter schützt das Ansehen des Gerichts.</td></tr><tr><td>4</td><td>Z. 18–24</td><td><b>vertieft</b> die These: neue Leitfrage, das System als Erklärung, Eves Schweigen als Folge</td></tr><tr><td>5</td><td>Z. 25–29</td><td><b>weitere Belege</b>: Licht als Nachfolger, Marthes Klage bleibt offen</td></tr><tr><td>6</td><td>Z. 30–33</td><td><b>Fazit</b> („also“, „nur scheinbar“) und Pointe, die den Titel aufgreift</td></tr></table>
+      <p style="margin-top:1mm"><b>Check:</b> <b>b</b>. Das ist die Lesart der Schulbücher. Der Autor meint, das Ende sei „nur scheinbar versöhnlich“ (letzter Absatz).</p>
+      <p><b>Signalwörter:</b> Belege: Walter greift nicht ein (Ansehen des Gerichts) · Eves Schweigen (Abhängigkeit) · Licht übernimmt das Amt · Marthe muss nach Utrecht. Alle stützen die These „System statt Einzeltäter“.</p></div></div><div class="col"><div class="box"><h2>Text 4: Endlich: Klassiker ohne Nebenwirkungen</h2>
+      <p><b>Thema:</b> Der Text beschäftigt sich mit der Frage, ob Klassiker im Theater entschärft und nur noch unterhaltsam gezeigt werden sollten (Glosse).</p>
+      <p><b>Position:</b> Der Autor kritisiert ironisch, dass Klassiker verharmlost werden. Er meint, gerade das Unbequeme (Machtmissbrauch, Eves Leid, das offene Ende) mache sie wertvoll, und das Theater solle eine Gesellschaft zum Nachdenken bringen.</p>
+      <table><tr><th style="width:6%">Abs.</th><th style="width:15%">Z.</th><th>Was tut der Autor?</th></tr><tr><td>1</td><td>Z. 1–5</td><td>scheinbares <b>Lob</b> des „gemütlichen“ Klassikers, eine <b>ironische These</b></td></tr><tr><td>2</td><td>Z. 6–13</td><td><b>ironisches Beispiel</b> Kleist: Adam wird verharmlost, Eve zum Schweigen gebracht. Der zynische Ton entlarvt die Verharmlosung.</td></tr><tr><td>3</td><td>Z. 14–19</td><td>weiteres <b>ironisches Beispiel</b>: Das Ende soll umgeschrieben werden, damit niemand nachdenkt.</td></tr><tr><td>4</td><td>Z. 20–25</td><td>gibt die Position der „Spielverderber“ wieder. <b>Das ist die eigentliche Meinung des Autors</b>, die er nur scheinbar lächerlich macht.</td></tr><tr><td>5</td><td>Z. 26–29</td><td><b>ironisches Fazit</b> mit einem Scheinargument (der Gattungsname „Lustspiel“)</td></tr></table>
+      <p style="margin-top:1mm"><b>Check:</b> <b>c</b>. Sie steht im 4. Absatz als Meinung der „Spielverderber“. Man erkennt sie daran, dass sie als einzige ernsthaft begründet ist.</p>
+      <p><b>Signalwörter:</b> „Gute Nachrichten“, „Zum Glück … elegant“, „Das hat sie bei Kleist ja auch schon geübt“, „Wer will das schon?“, „Spielverderber“, „Was für eine anstrengende Vorstellung!“, „garantiert ohne Nebenwirkungen“ (Werbesprache)</p></div></div></div>
+<footer>Lösungen 2/3</footer></section><section class="page"><header><div><div class="nr">Lösungen 3/3</div><h1>Lösung zu Text 5 und Tipps</h1></div><div class="sub">Deine Formulierung darf abweichen,<br>der Sinn muss stimmen.</div></header>
+<div class="cols"><div class="col"><div class="box"><h2>Text 5: Schweigen ist kein Einverständnis</h2>
+      <p><b>Thema:</b> Der Text beschäftigt sich mit der Frage, warum Betroffene von Machtmissbrauch oft schweigen und wie Gesellschaft und Institutionen darauf reagieren sollten.</p>
+      <p><b>Position:</b> Der Text vertritt die These, die Frage nach dem Schweigen der Betroffenen verschiebe die Verantwortung. Schweigen sei eine Folge von Abhängigkeit. Statt auf den Mut Einzelner zu setzen, brauche es vertrauenswürdige, unabhängige Strukturen.</p>
+      <table><tr><th style="width:6%">Abs.</th><th style="width:15%">Z.</th><th>Was tut der Autor?</th></tr><tr><td>1</td><td>Z. 1–7</td><td><b>Einstieg</b> mit einer typischen Frage (Zitat einer fremden Haltung), dann <b>These</b> („Tatsächlich … jedoch“): Die Frage verschiebt die Verantwortung.</td></tr><tr><td>2</td><td>Z. 8–15</td><td><b>Begründung</b>: Schweigen ist keine freie Entscheidung (Abhängigkeit, Aussagen werden angezweifelt).</td></tr><tr><td>3</td><td>Z. 16–22</td><td><b>literarisches Beispiel</b> Eve und Brücke zur Gegenwart</td></tr><tr><td>4</td><td>Z. 23–29</td><td><b>Einwand</b> („Man kann einwenden“) und <b>Einräumung</b> („Das ist richtig“), dann <b>Entkräftung</b> („Doch“) mit Beispiel</td></tr><tr><td>5</td><td>Z. 30–36</td><td><b>Fazit mit Appell</b> („sollten wir“): Die Frage soll umgedreht werden, Strukturen statt Einzelmut, Rückbezug auf Eve</td></tr></table>
+      <p style="margin-top:1mm"><b>Check:</b> <b>a</b>. Diese Unterstellung schreibt der Text denen zu, die so fragen, und widerspricht ihr mit „Doch“ (2. Absatz). b) ist eine Einräumung, der Text stimmt also zu.</p>
+      <p><b>Signalwörter:</b> Einwand: „Man kann einwenden, dass sich heute vieles verbessert hat“. Entkräftung: „Doch solche Angebote helfen nur, wenn …“</p></div></div><div class="col"><div class="box key"><h2>Selbstcheck nach jedem Text</h2><ul class="chk">
+<li>Habe ich fremde Meinungen und die Autormeinung getrennt?</li>
+<li>Steht meine Position nach dem Wende-Signalwort?</li>
+<li>Passt jeder Absatz zu meiner Position?</li>
+<li>Habe ich für jeden Absatz ein Funktionsverb, nicht „sagt“?</li>
+<li>Steht die Meinung des Autors im Konjunktiv I?</li>
+</ul></div><div class="box"><h2>Weiter üben: jeder Kommentar ist eine Übung</h2>
+<p>Kommentare und Leitartikel aus Zeitungen (auch online, z. B. die Rubrik „Kommentar“ oder „Meinung“) haben fast immer denselben Aufbau wie diese Übungstexte.</p>
+<ol>
+<li>Überschrift lesen und raten: Wofür oder wogegen ist der Autor?</li>
+<li>Absätze nummerieren und am Rand je ein Funktionsverb notieren</li>
+<li>Fremde Meinungen einklammern, Wende-Wörter einkreisen</li>
+<li>Position in einem Satz aufschreiben (Konjunktiv I)</li>
+<li>Den Gedankengang in 5–6 Sätzen mit den Satzbausteinen vom Methodenblatt aufschreiben</li>
+</ol>
+<p class="tip"><b>Ziel:</b> 2–3 Texte pro Woche, ca. 20 Minuten pro Text. Nach ein paar Texten erkennst du die Muster automatisch.</p></div></div></div>
+<footer>Lösungen 3/3</footer></section>
+</body>
+</html>
