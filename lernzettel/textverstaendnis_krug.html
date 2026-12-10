@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Textverständnis-Training – Der zerbrochne Krug</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Inter", "DejaVu Sans", Arial, sans-serif;
+    font-size: 8.6pt; line-height: 1.32; color: #111;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .page {
+    width: 210mm; height: 297mm; padding: 9mm 10mm 8mm;
+    overflow: hidden; page-break-after: always; break-after: page;
+    display: flex; flex-direction: column;
+  }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+  header {
+    display: flex; justify-content: space-between; align-items: flex-end;
+    border-bottom: 2.2pt solid #111; padding-bottom: 2mm; margin-bottom: 3mm;
+  }
+  header .nr { font-size: 8pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #444; }
+  header h1 { font-size: 17pt; margin: 0; line-height: 1.1; font-weight: 800; }
+  header .sub { font-size: 8pt; color: #444; text-align: right; }
+  .cols { display: flex; gap: 4mm; flex: 1; min-height: 0; }
+  .col { flex: 1; display: flex; flex-direction: column; gap: 2.6mm; min-width: 0; }
+  .box { border: 0.8pt solid #333; border-radius: 2mm; padding: 2mm 2.6mm 2.2mm; }
+  .box h2 {
+    font-size: 9.6pt; margin: -2mm -2.6mm 1.6mm; padding: 1.2mm 2.6mm;
+    background: #e6e6e6; border-bottom: 0.8pt solid #333; border-radius: 2mm 2mm 0 0;
+    font-weight: 800;
+  }
+  .box.key { border-width: 1.6pt; }
+  .box.key h2 { background: #222; color: #fff; }
+  h3 { font-size: 8.8pt; margin: 1.4mm 0 .6mm; font-weight: 800; }
+  p { margin: 0 0 1mm; }
+  ul, ol { margin: 0 0 1mm; padding-left: 4.2mm; }
+  li { margin: 0 0 .5mm; }
+  b, strong { font-weight: 700; }
+  table { width: 100%; border-collapse: collapse; font-size: 8.1pt; }
+  th, td { border: 0.6pt solid #666; padding: .8mm 1.2mm; vertical-align: top; text-align: left; }
+  th { background: #efefef; font-weight: 700; }
+  .tip { background: #f2f2f2; border-left: 2.4pt solid #111; padding: 1.2mm 2mm; margin: 1mm 0; }
+  .small { font-size: 7.8pt; color: #333; }
+  .two { display: flex; gap: 2mm; }
+  .two > div { flex: 1; }
+  .line { border-bottom: 0.6pt dotted #555; height: 5.2mm; }
+  .chk li { list-style: none; margin-left: -4.2mm; }
+  .chk li::before { content: "☐  "; font-size: 9pt; }
+  .tag { display: inline-block; border: 0.7pt solid #111; border-radius: 1mm; padding: 0 1.2mm; font-size: 7.4pt; font-weight: 700; }
+  .flow { display: flex; align-items: stretch; gap: 1mm; margin: 1mm 0; }
+  .flow div { flex: 1; border: 0.8pt solid #333; border-radius: 1.4mm; padding: 1mm; text-align: center; font-size: 7.9pt; }
+  .flow div b { display: block; font-size: 8.6pt; }
+  .arrow { flex: 0 0 auto !important; border: none !important; padding: 1mm 0 !important; align-self: center; }
+  footer { font-size: 7pt; color: #666; text-align: right; margin-top: 2mm; }
+  .q { font-weight: 700; margin-top: 1mm; }
+</style>
+<style>
+.tcol { flex: 0 0 113mm; }
+.acol { flex: 1; display: flex; flex-direction: column; gap: 2.4mm; min-width: 0; }
+.ttitle { font-size: 12pt; font-weight: 800; margin: 0 0 .6mm; }
+.tmeta { font-size: 7.6pt; color: #444; margin-bottom: 2mm; }
+.ln { position: relative; padding-left: 8mm; white-space: nowrap; font-size: 9.3pt; line-height: 1.47; font-family: "DejaVu Serif", Georgia, serif; }
+.ln .n { position: absolute; left: 0; width: 5.5mm; text-align: right; font-family: Inter, sans-serif; font-size: 7pt; color: #555; top: .5mm; }
+.ln.ps { margin-top: 1.1mm; }
+.lvl { font-size: 8pt; font-weight: 700; border: .7pt solid #111; border-radius: 1mm; padding: 0 1.4mm; margin-left: 2mm; vertical-align: middle; }
+.mc li { margin-bottom: .8mm; }
+</style></head>
+<body>
+<section class="page">
+  <header>
+    <div><div class="nr">Methodenblatt</div><h1>Position &amp; Gedankengang erkennen</h1></div>
+    <div class="sub">Erst lesen, dann die 5 Übungstexte bearbeiten<br>(leicht → schwer)</div>
+  </header>
+  <div class="cols">
+    <div class="col">
+      <div class="box key"><h2>Zwei Begriffe, die du trennen musst</h2>
+        <p><b>Position (These):</b> <i>Was</i> meint der Autor? Seine eigene Meinung zum Thema, in 1–2 Sätzen.</p>
+        <p><b>Gedankengang:</b> <i>Wie</i> kommt er dahin? Die Schritte des Textes, Absatz für Absatz: Was <b>tut</b> der Autor in jedem Abschnitt?</p>
+        <p class="tip">Ein Text enthält oft <b>mehrere Meinungen</b>. Deine Aufgabe ist, herauszufinden, welche davon die des Autors ist.</p></div>
+      <div class="box key"><h2>In 5 Schritten zur Position</h2>
+        <ol>
+          <li><b>Überschrift und letzten Absatz zuerst lesen.</b> Die Position steht sehr oft am Ende, im Fazit („also“, „deshalb“).</li>
+          <li><b>Absätze nummerieren.</b> Zu jedem Absatz ein Verb an den Rand: <i>behauptet, räumt ein, widerspricht, begründet …</i></li>
+          <li><b>Fremde Meinungen einklammern:</b> „Kritiker meinen …“, „viele glauben …“, „so scheint es“, Zitate. Das ist <b>nicht</b> der Autor!</li>
+          <li><b>Die Wende suchen:</b> Nach <i>doch, jedoch, aber, dennoch, tatsächlich</i> kommt meist die eigene Meinung.</li>
+          <li><b>Die Probe machen:</b> „Der Autor meint, dass …, weil …“. Passt jeder Absatz zu diesem Satz? Wenn nicht, hast du die Position noch nicht.</li>
+        </ol></div>
+      <div class="box"><h2>Die 4 häufigsten Fallen</h2>
+        <ol>
+          <li><b>Gegenposition mit Autor verwechseln:</b> Der Text beginnt mit einer fremden Meinung, die später widerlegt wird.</li>
+          <li><b>Einräumung für die Position halten:</b> „Zwar ist es richtig, dass …“ ist nur ein Zugeständnis. Nach dem „aber“ kommt die eigentliche Meinung.</li>
+          <li><b>Ironie wörtlich nehmen:</b> In Glossen meint der Autor das Gegenteil. Signale: Übertreibung, unpassende Begeisterung, Spott über die Vernünftigen.</li>
+          <li><b>Nacherzählen statt Funktion:</b> „Dann sagt er …“ ist falsch. Richtig ist „Er begründet seine These damit, dass …“.</li>
+        </ol></div>
+    </div>
+    <div class="col">
+      <div class="box key"><h2>Signalwörter</h2>
+        <table>
+          <tr><th style="width:34%">Funktion</th><th>Signalwörter</th></tr>
+          <tr><td><b>fremde Meinung</b></td><td>manche meinen, oft heißt es, Kritiker fordern, gilt als, so scheint es, „…“</td></tr>
+          <tr><td><b>Einräumung</b></td><td>zwar, natürlich, gewiss, zugegeben, das ist richtig, nachvollziehbar</td></tr>
+          <tr><td><b>Wende → Autor</b></td><td>doch, jedoch, aber, dennoch, tatsächlich, in Wahrheit, wer genauer hinsieht</td></tr>
+          <tr><td><b>Begründung</b></td><td>denn, weil, da, nämlich, der Grund liegt</td></tr>
+          <tr><td><b>weiteres Argument</b></td><td>hinzu kommt, außerdem, zudem, auch</td></tr>
+          <tr><td><b>Beispiel</b></td><td>zum Beispiel, etwa, so, zeigt das deutlich</td></tr>
+          <tr><td><b>Einschränkung</b></td><td>allerdings, das heißt nicht, nur dann, wenn</td></tr>
+          <tr><td><b>Fazit</b></td><td>also, daher, deshalb, somit, kurz</td></tr>
+          <tr><td><b>Appell</b></td><td>wir sollten, man muss, es braucht, es ist Zeit</td></tr>
+        </table></div>
+      <div class="box"><h2>Verben für den Gedankengang</h2>
+        <p>leitet ein · stellt die These auf · gibt die Gegenposition wieder · räumt ein · widerspricht · begründet · stützt durch · veranschaulicht am Beispiel · vertieft · schränkt ein · widerlegt · zieht ein Fazit · appelliert</p></div>
+      <div class="box"><h2>Satzbausteine</h2>
+        <ul>
+          <li>Zu Beginn gibt der Autor die verbreitete Meinung wieder, dass …</li>
+          <li>Dem widerspricht er, indem er die These aufstellt, …</li>
+          <li>Seine These begründet er damit, dass …</li>
+          <li>Er veranschaulicht dies am Beispiel …</li>
+          <li>Anschließend räumt er ein, dass …, schränkt jedoch ein, …</li>
+          <li>Abschließend folgert er, dass …</li>
+        </ul>
+        <p class="small">Meinung des Autors immer im <b>Konjunktiv I</b>: Er meint, Komik <i>sei</i> … / <i>habe</i> … / <i>könne</i> …</p></div>
+      <div class="box"><h2>Mini-Beispiel</h2>
+        <p style="font-size:8.2pt"><span class="tag">fremde Meinung</span> Viele halten Hausaufgaben für überflüssig. <span class="tag">Einräumung</span> Zwar kosten sie Freizeit. <span class="tag">Wende + These</span> Doch ohne Üben bleibt nichts hängen. <span class="tag">Begründung</span> Denn erst beim selbstständigen Anwenden merkt man, was man nicht verstanden hat.</p>
+        <p class="small">Position: Hausaufgaben sind sinnvoll, weil man erst beim Üben Lücken erkennt.</p></div>
+    </div>
+  </div>
+  <footer>Methodenblatt · Textverständnis</footer>
+</section><section class="page">
+  <header>
+    <div><div class="nr">Krug-Übungstext 1 von 5 <span class="lvl">●○○ leicht</span></div><h1>Position &amp; Gedankengang</h1></div>
+    <div class="sub">Textsorte: Theaterkritik (fiktive Inszenierung)<br>Lösung auf den Lösungsseiten</div>
+  </header>
+  <div class="cols">
+    <div class="tcol">
+      <div class="ttitle">Zu viel Gelächter im Gerichtssaal</div>
+      <div class="tmeta">Übungstext, für dieses Training geschrieben (kein Originaltext)</div>
+      <div class="ln"><span class="n">1</span>Kleists „Der zerbrochne Krug“ gehört zu den meistgespielten</div><div class="ln">Komödien deutscher Sprache. Kaum ein Stadttheater, das ihn</div><div class="ln">nicht regelmäßig auf den Spielplan setzt. Die neue</div><div class="ln">Inszenierung, die in dieser Spielzeit Premiere feierte, will</div><div class="ln"><span class="n">5</span>das Publikum vor allem eines: zum Lachen bringen. Das</div><div class="ln">gelingt ihr – und genau darin liegt ihr Problem.</div><div class="ln ps">Schon der Beginn gibt den Ton vor. Adam taumelt mit</div><div class="ln">verrutschter Perücke über eine bunte Bühne, stolpert über</div><div class="ln">Stühle und verstrickt sich unter dem Gelächter des Publikums</div><div class="ln"><span class="n">10</span>in immer neue Ausreden. Der Hauptdarsteller beherrscht sein</div><div class="ln">Handwerk: Jede Grimasse sitzt, jede Pointe zündet.</div><div class="ln ps">Doch je länger der Abend dauert, desto deutlicher wird, was</div><div class="ln">dabei verloren geht. Kleists Adam ist nicht nur ein Trottel,</div><div class="ln">sondern ein Richter, der eine junge Frau erpresst hat. Diese</div><div class="ln"><span class="n">15</span>Seite der Figur verschwindet hinter dem Klamauk fast</div><div class="ln">vollständig. Wenn Eve schließlich erzählt, was in jener</div><div class="ln">Nacht geschehen ist, lachen Teile des Publikums noch über</div><div class="ln">die letzte Pointe. Ihre Aussage geht im allgemeinen</div><div class="ln">Vergnügen unter.</div><div class="ln ps"><span class="n">20</span>Dabei bietet Kleists Text durchaus Anlass zum Lachen.</div><div class="ln">Niemand verlangt, aus dem Lustspiel eine Tragödie zu machen.</div><div class="ln">Aber gute Komik lebt davon, dass man weiß, worüber man</div><div class="ln">lacht. Lacht man über Adams Lügen, entlarvt man ihn. Lacht</div><div class="ln">man nur noch über seine Stolperer, verharmlost man ihn.</div><div class="ln ps"><span class="n">25</span>So bleibt ein unterhaltsamer, aber zwiespältiger Abend. Wer</div><div class="ln">einen komischen Adam sehen will, kommt auf seine Kosten. Wer</div><div class="ln">verstehen will, warum Kleist ein Stück über Machtmissbrauch</div><div class="ln">geschrieben hat, wird enttäuscht nach Hause gehen.</div>
+    </div>
+    <div class="acol">
+      <div class="box key"><h2>Tipp</h2><p>Die These steht schon im ersten Absatz, ganz am Ende. Danach erst Lob, dann Kritik: Wo kippt es?</p></div>
+      <div class="box"><h2>1. Thema</h2><p>Worum geht es? Ein Satz: „Der Text beschäftigt sich mit der Frage, …“</p><div class="line"></div><div class="line"></div></div>
+      <div class="box"><h2>2. Position</h2><p>Was meint der Autor selbst? „Der Autor ist der Meinung, dass …, weil …“</p><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="box"><h2>3. Gedankengang</h2><p class="small">Pro Absatz: Was <b>tut</b> der Autor? (begründet, räumt ein, widerspricht, veranschaulicht, folgert …)</p>
+        <table><tr><th style="width:9%">Abs.</th><th style="width:19%">Z.</th><th>Was tut der Autor?</th></tr><tr><td>1</td><td></td><td></td></tr><tr><td>2</td><td></td><td></td></tr><tr><td>3</td><td></td><td></td></tr><tr><td>4</td><td></td><td></td></tr><tr><td>5</td><td></td><td></td></tr></table></div>
+      <div class="box"><h2>4. Verständnis-Check</h2><p>Welche Aussage gibt <b>nicht</b> die Meinung des Kritikers wieder?</p><ol type="a" class="mc"><li>Der Hauptdarsteller spielt handwerklich gut.</li><li>Man sollte aus dem Lustspiel eine Tragödie machen.</li><li>Eves Aussage geht in dieser Inszenierung unter.</li><li>Wer über Adams Lügen lacht, entlarvt ihn.</li></ol></div>
+      <div class="box"><h2>5. Signalwörter</h2><p>Markiere das Wort, mit dem der Kritiker vom <b>Lob zur Kritik</b> wechselt, und die Einräumung im 4. Absatz.</p></div>
+    </div>
+  </div>
+  <footer>Übungstext 1 · Zu viel Gelächter im Gerichtssaal</footer>
+</section><section class="page">
+  <header>
+    <div><div class="nr">Krug-Übungstext 2 von 5 <span class="lvl">●●○ mittel</span></div><h1>Position &amp; Gedankengang</h1></div>
+    <div class="sub">Textsorte: Literaturwissenschaftlicher Aufsatz (Auszug)<br>Lösung auf den Lösungsseiten</div>
+  </header>
+  <div class="cols">
+    <div class="tcol">
+      <div class="ttitle">Lustspiel mit Abgrund</div>
+      <div class="tmeta">Übungstext, für dieses Training geschrieben (kein Originaltext)</div>
+      <div class="ln"><span class="n">1</span>Ist Kleists „Der zerbrochne Krug“ eine Komödie? Die Frage</div><div class="ln">scheint überflüssig, denn Kleist selbst hat das Stück</div><div class="ln">ausdrücklich als Lustspiel bezeichnet. Dennoch ist sie in</div><div class="ln">der Forschung immer wieder gestellt worden. Einige</div><div class="ln"><span class="n">5</span>Interpreten verweisen auf die ernsten Themen des Stücks –</div><div class="ln">Erpressung, sexuelle Nötigung, eine korrupte Justiz – und</div><div class="ln">sprechen von einer verkappten Tragödie.</div><div class="ln ps">Für diese Sicht spricht vor allem der Aufbau. Wie in</div><div class="ln">Sophokles’ „König Ödipus“ sucht ein Richter nach einem</div><div class="ln"><span class="n">10</span>Täter, der er selbst ist. Kleist hat auf diese Parallele</div><div class="ln">selbst hingewiesen. Wer das Stück so liest, sieht in Adam</div><div class="ln">eine Art heruntergekommenen Ödipus.</div><div class="ln ps">Diese Parallele trägt jedoch nur auf den ersten Blick.</div><div class="ln">Ödipus weiß nicht, dass er der Täter ist; seine Suche nach</div><div class="ln"><span class="n">15</span>der Wahrheit führt ihn in die Katastrophe. Adam dagegen weiß</div><div class="ln">von Anfang an alles. Er sucht die Wahrheit nicht, er</div><div class="ln">versucht sie mit allen Mitteln zu verhindern. Aus der</div><div class="ln">tragischen Verblendung wird bei Kleist eine bewusste Lüge –</div><div class="ln">und eine Lüge, die immer neue, immer absurdere Ausreden nach</div><div class="ln"><span class="n">20</span>sich zieht, ist der klassische Stoff der Komödie.</div><div class="ln ps">Das bedeutet nicht, dass das Stück harmlos wäre. Gerade weil</div><div class="ln">das Publikum mehr weiß als die Figuren, betrachtet es Adams</div><div class="ln">Manöver von außen und erkennt, wie Macht funktioniert: durch</div><div class="ln">Einschüchterung, Ablenkung und das Vertrauen auf das eigene</div><div class="ln"><span class="n">25</span>Amt. Die Komik ist hier kein Gegensatz zum Ernst, sondern</div><div class="ln">das Mittel, mit dem er sichtbar wird.</div><div class="ln ps">„Der zerbrochne Krug“ ist daher weder eine verkappte</div><div class="ln">Tragödie noch eine bloße Posse. Es ist ein Lustspiel, das in</div><div class="ln">einen Abgrund blicken lässt – und gerade durch sein Lachen</div><div class="ln"><span class="n">30</span>zeigt, wie tief dieser Abgrund ist.</div>
+    </div>
+    <div class="acol">
+      <div class="box key"><h2>Tipp</h2><p>Absatz 2 klingt überzeugend. Aber ist das schon das Argument des Autors oder noch das der anderen?</p></div>
+      <div class="box"><h2>1. Thema</h2><p>Worum geht es? Ein Satz: „Der Text beschäftigt sich mit der Frage, …“</p><div class="line"></div><div class="line"></div></div>
+      <div class="box"><h2>2. Position</h2><p>Was meint der Autor selbst? „Der Autor ist der Meinung, dass …, weil …“</p><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="box"><h2>3. Gedankengang</h2><p class="small">Pro Absatz: Was <b>tut</b> der Autor? (begründet, räumt ein, widerspricht, veranschaulicht, folgert …)</p>
+        <table><tr><th style="width:9%">Abs.</th><th style="width:19%">Z.</th><th>Was tut der Autor?</th></tr><tr><td>1</td><td></td><td></td></tr><tr><td>2</td><td></td><td></td></tr><tr><td>3</td><td></td><td></td></tr><tr><td>4</td><td></td><td></td></tr><tr><td>5</td><td></td><td></td></tr></table></div>
+      <div class="box"><h2>4. Verständnis-Check</h2><p>Welche Aussage gibt <b>nicht</b> die Meinung des Autors wieder?</p><ol type="a" class="mc"><li>Kleist hat das Stück als Lustspiel bezeichnet.</li><li>Adam ist ein heruntergekommener Ödipus.</li><li>Komik kann Ernst sichtbar machen.</li><li>Adam weiß von Anfang an, dass er der Täter ist.</li></ol></div>
+      <div class="box"><h2>5. Signalwörter</h2><p>Markiere, wo der Autor die Ödipus-Parallele <b>zurückweist</b>, und die Wörter, mit denen er Ödipus und Adam <b>gegenüberstellt</b>.</p></div>
+    </div>
+  </div>
+  <footer>Übungstext 2 · Lustspiel mit Abgrund</footer>
+</section><section class="page">
+  <header>
+    <div><div class="nr">Krug-Übungstext 3 von 5 <span class="lvl">●●○ mittel</span></div><h1>Position &amp; Gedankengang</h1></div>
+    <div class="sub">Textsorte: Essay zur Figur Eve<br>Lösung auf den Lösungsseiten</div>
+  </header>
+  <div class="cols">
+    <div class="tcol">
+      <div class="ttitle">Mehr als ein Opfer</div>
+      <div class="tmeta">Übungstext, für dieses Training geschrieben (kein Originaltext)</div>
+      <div class="ln"><span class="n">1</span>Neuere Inszenierungen des „Zerbrochnen Krugs“ rücken häufig</div><div class="ln">Eve in den Mittelpunkt. Sie erscheint dann vor allem als</div><div class="ln">Opfer: eingeschüchtert von einem mächtigen Richter,</div><div class="ln">misstrauisch beäugt von ihrem Verlobten, unter Druck gesetzt</div><div class="ln"><span class="n">5</span>von der eigenen Mutter. Diese Deutung ist berechtigt, denn</div><div class="ln">sie macht sichtbar, was ein rein komischer Blick auf das</div><div class="ln">Stück leicht übersieht.</div><div class="ln ps">Und doch greift sie zu kurz, wenn sie Eve auf ihre</div><div class="ln">Opferrolle reduziert. Denn Eves Schweigen ist nicht nur</div><div class="ln"><span class="n">10</span>Ohnmacht. Sie schweigt, weil sie Ruprecht schützen will:</div><div class="ln">Adam hat ihr gedroht, ihr Verlobter müsse sonst als Soldat</div><div class="ln">nach Ostindien. Ihr Schweigen ist also auch eine</div><div class="ln">Entscheidung – eine Entscheidung aus Loyalität, die sie</div><div class="ln">teuer bezahlt.</div><div class="ln ps"><span class="n">15</span>Besonders deutlich wird das in ihrem Verhältnis zu Ruprecht.</div><div class="ln">Sie verlangt von ihm, ihr ohne Beweise zu glauben, einfach</div><div class="ln">weil er sie kennt. Ruprecht kann das nicht; er vertraut dem,</div><div class="ln">was er gesehen zu haben meint. In diesem Konflikt ist Eve</div><div class="ln">diejenige, die einen moralischen Anspruch formuliert:</div><div class="ln"><span class="n">20</span>Vertrauen darf nicht vom Augenschein abhängen.</div><div class="ln ps">Man mag einwenden, dass Eve erst sehr spät spricht, als</div><div class="ln">Adams Schuld sich bereits abzeichnet. Das ist richtig. Aber</div><div class="ln">auch hier ist ihr Sprechen kein bloßes Bestätigen. Erst</div><div class="ln">durch ihre Aussage wird klar, was Adam getan hat und womit</div><div class="ln"><span class="n">25</span>er sie unter Druck gesetzt hat. Ohne Eve bliebe der Prozess</div><div class="ln">eine Geschichte über einen zerbrochenen Krug.</div><div class="ln ps">Eve ist daher mehr als ein Opfer. Sie ist die moralische</div><div class="ln">Mitte des Stücks: die einzige Figur, die nicht aus Eigennutz</div><div class="ln">handelt. Wer sie nur als Leidende inszeniert, nimmt ihr</div><div class="ln"><span class="n">30</span>genau das, was Kleist ihr gegeben hat – eine eigene Haltung.</div>
+    </div>
+    <div class="acol">
+      <div class="box key"><h2>Tipp</h2><p>Im 1. Absatz stimmt der Autor einer Deutung zu, aber nur zum Teil. Wo kommt das „Aber“?</p></div>
+      <div class="box"><h2>1. Thema</h2><p>Worum geht es? Ein Satz: „Der Text beschäftigt sich mit der Frage, …“</p><div class="line"></div><div class="line"></div></div>
+      <div class="box"><h2>2. Position</h2><p>Was meint der Autor selbst? „Der Autor ist der Meinung, dass …, weil …“</p><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="box"><h2>3. Gedankengang</h2><p class="small">Pro Absatz: Was <b>tut</b> der Autor? (begründet, räumt ein, widerspricht, veranschaulicht, folgert …)</p>
+        <table><tr><th style="width:9%">Abs.</th><th style="width:19%">Z.</th><th>Was tut der Autor?</th></tr><tr><td>1</td><td></td><td></td></tr><tr><td>2</td><td></td><td></td></tr><tr><td>3</td><td></td><td></td></tr><tr><td>4</td><td></td><td></td></tr><tr><td>5</td><td></td><td></td></tr></table></div>
+      <div class="box"><h2>4. Verständnis-Check</h2><p>Welche Aussage gibt <b>nicht</b> die Meinung des Autors wieder?</p><ol type="a" class="mc"><li>Die Deutung Eves als Opfer macht etwas Wichtiges sichtbar.</li><li>Eve schweigt nur aus Angst und Schwäche.</li><li>Eve verlangt von Ruprecht Vertrauen ohne Beweise.</li><li>Eve spricht im Prozess erst sehr spät.</li></ol></div>
+      <div class="box"><h2>5. Signalwörter</h2><p>Markiere die beiden <b>Einräumungen</b> („berechtigt“, „Das ist richtig“) und jeweils das Wort danach, mit dem der Autor <b>weiterdenkt</b>.</p></div>
+    </div>
+  </div>
+  <footer>Übungstext 3 · Mehr als ein Opfer</footer>
+</section><section class="page">
+  <header>
+    <div><div class="nr">Krug-Übungstext 4 von 5 <span class="lvl">●●● schwer</span></div><h1>Position &amp; Gedankengang</h1></div>
+    <div class="sub">Textsorte: Interpretationsessay zu Adams Sprache<br>Lösung auf den Lösungsseiten</div>
+  </header>
+  <div class="cols">
+    <div class="tcol">
+      <div class="ttitle">Die Macht der Ausrede</div>
+      <div class="tmeta">Übungstext, für dieses Training geschrieben (kein Originaltext)</div>
+      <div class="ln"><span class="n">1</span>Man hat Kleists Dorfrichter Adam oft als komische Figur</div><div class="ln">beschrieben: ein Mann mit Glatze und Klumpfuß, verletzt,</div><div class="ln">verkatert, ohne Perücke. Doch das eigentlich Bemerkenswerte</div><div class="ln">an ihm ist nicht sein Aussehen, sondern seine Sprache. Adam</div><div class="ln"><span class="n">5</span>ist ein Meister der Ausrede – und gerade darin zeigt Kleist,</div><div class="ln">wie Macht funktioniert.</div><div class="ln ps">Schon in der ersten Szene erfindet Adam für seine Wunden</div><div class="ln">eine Erklärung nach der anderen; für die verschwundene</div><div class="ln">Perücke behauptet er, die Katze habe darin Junge bekommen.</div><div class="ln"><span class="n">10</span>Die Ausreden sind absurd, und das Publikum lacht.</div><div class="ln">Bemerkenswert ist aber, dass niemand im Stück sie offen</div><div class="ln">zurückweist. Adams Wort gilt, weil er der Richter ist.</div><div class="ln ps">Im Prozess nutzt er dieselbe Technik als Waffe. Er</div><div class="ln">unterbricht Zeugen, stellt Fragen so, dass sie in die</div><div class="ln"><span class="n">15</span>gewünschte Richtung führen, und lenkt den Verdacht auf</div><div class="ln">Ruprecht. Seine Sprache dient nicht dazu, die Wahrheit zu</div><div class="ln">finden, sondern sie zu verdecken. Wer das Wort führt,</div><div class="ln">bestimmt, was als wahr gilt.</div><div class="ln ps">Dass Adams Strategie dennoch scheitert, liegt nicht daran,</div><div class="ln"><span class="n">20</span>dass ihm jemand rhetorisch gewachsen wäre. Sie scheitert an</div><div class="ln">Dingen: an der Perücke im Spalier, an der Spur des</div><div class="ln">Klumpfußes im Schnee. Gegen Beweise helfen keine Worte.</div><div class="ln">Kleist lässt die Wahrheit also nicht durch Argumente siegen,</div><div class="ln">sondern durch Tatsachen, die sich nicht wegreden lassen.</div><div class="ln ps"><span class="n">25</span>Hier liegt die beunruhigende Seite des Lustspiels. Hätte</div><div class="ln">Adam seine Perücke nicht verloren, hätte er seinen Prozess</div><div class="ln">womöglich gewonnen. Das Lachen über seine Ausreden ist</div><div class="ln">deshalb nur die halbe Wahrheit. Die andere Hälfte lautet:</div><div class="ln">Eine Macht, die über die Sprache verfügt, kann lange</div><div class="ln"><span class="n">30</span>unangreifbar sein – solange niemand die Spuren findet.</div>
+    </div>
+    <div class="acol">
+      <div class="box key"><h2>Tipp</h2><p>Der 1. Absatz zeigt nur die Richtung. Die ganze Position wird erst im letzten Absatz klar.</p></div>
+      <div class="box"><h2>1. Thema</h2><p>Worum geht es? Ein Satz: „Der Text beschäftigt sich mit der Frage, …“</p><div class="line"></div><div class="line"></div></div>
+      <div class="box"><h2>2. Position</h2><p>Was meint der Autor selbst? „Der Autor ist der Meinung, dass …, weil …“</p><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="box"><h2>3. Gedankengang</h2><p class="small">Pro Absatz: Was <b>tut</b> der Autor? (begründet, räumt ein, widerspricht, veranschaulicht, folgert …)</p>
+        <table><tr><th style="width:9%">Abs.</th><th style="width:19%">Z.</th><th>Was tut der Autor?</th></tr><tr><td>1</td><td></td><td></td></tr><tr><td>2</td><td></td><td></td></tr><tr><td>3</td><td></td><td></td></tr><tr><td>4</td><td></td><td></td></tr><tr><td>5</td><td></td><td></td></tr></table></div>
+      <div class="box"><h2>4. Verständnis-Check</h2><p>Welche Aussage gibt <b>nicht</b> die Meinung des Autors wieder?</p><ol type="a" class="mc"><li>Adams Ausreden sind absurd.</li><li>Adam scheitert, weil ihn jemand rhetorisch besiegt.</li><li>Ohne die Beweise hätte Adam womöglich gewonnen.</li><li>Adams Sprache verdeckt die Wahrheit, statt sie zu finden.</li></ol></div>
+      <div class="box"><h2>5. Signalwörter</h2><p>Markiere die <b>Beispiele aus dem Stück</b> und unterstreiche die Sätze, in denen der Autor sie <b>deutet</b> (z. B. „Adams Wort gilt, weil …“).</p></div>
+    </div>
+  </div>
+  <footer>Übungstext 4 · Die Macht der Ausrede</footer>
+</section><section class="page">
+  <header>
+    <div><div class="nr">Krug-Übungstext 5 von 5 <span class="lvl">●●● schwer</span></div><h1>Position &amp; Gedankengang</h1></div>
+    <div class="sub">Textsorte: Essay zum Symbol des Kruges<br>Lösung auf den Lösungsseiten</div>
+  </header>
+  <div class="cols">
+    <div class="tcol">
+      <div class="ttitle">Viel Lärm um einen Krug?</div>
+      <div class="tmeta">Übungstext, für dieses Training geschrieben (kein Originaltext)</div>
+      <div class="ln"><span class="n">1</span>Ein zerbrochener Krug als Anlass für einen Prozess – das</div><div class="ln">wirkt auf den ersten Blick wie ein bewusst lächerlicher</div><div class="ln">Aufhänger. Viele Leser halten den Krug daher für einen</div><div class="ln">bloßen Vorwand: Er bringe die Handlung in Gang, sei aber</div><div class="ln"><span class="n">5</span>selbst ohne Bedeutung. Worum es eigentlich gehe, sei die</div><div class="ln">Frage, wer in Eves Kammer war.</div><div class="ln ps">Tatsächlich interessiert sich außer Frau Marthe kaum jemand</div><div class="ln">im Stück für den Krug. Der Gerichtsrat will das Verfahren</div><div class="ln">möglichst ohne Aufsehen zu Ende bringen, Adam will vor allem</div><div class="ln"><span class="n">10</span>nicht entdeckt werden, und Ruprecht geht es um Eves Treue.</div><div class="ln">Insofern ist der Krug tatsächlich nur der Anlass.</div><div class="ln ps">Auffällig ist allerdings, wie viel Raum Kleist ihm dennoch</div><div class="ln">gibt. In einer langen Rede beschreibt Marthe die Bilder, die</div><div class="ln">auf dem Krug zu sehen waren: die feierliche Übergabe der</div><div class="ln"><span class="n">15</span>Niederlande durch Kaiser Karl V. an seinen Sohn Philipp.</div><div class="ln">Ausgerechnet ein Bild staatlicher Ordnung und rechtmäßiger</div><div class="ln">Herrschaft liegt nun in Scherben – und das in einem</div><div class="ln">Gerichtssaal, in dem der Richter selbst das Recht bricht.</div><div class="ln ps">Hinzu kommt, dass Marthe am Ende als einzige Figur leer</div><div class="ln"><span class="n">20</span>ausgeht. Eve und Ruprecht versöhnen sich, Adam ist entlarvt,</div><div class="ln">das Ansehen des Gerichts wird so gut es geht gewahrt. Der</div><div class="ln">Krug aber bleibt zerbrochen, und Marthe muss ihr Recht</div><div class="ln">weiter in Utrecht suchen. Was zerbrochen ist, lässt sich</div><div class="ln">offenbar nicht einfach wieder zusammensetzen.</div><div class="ln ps"><span class="n">25</span>Man kann den Krug also als Vorwand lesen. Man verschenkt</div><div class="ln">dann aber eine der klügsten Ideen des Stücks. Denn in den</div><div class="ln">Scherben, über die so viel gelacht wird, spiegelt sich, was</div><div class="ln">der Prozess eigentlich verhandelt: eine Ordnung, die</div><div class="ln">derjenige, der sie schützen soll, selbst zerschlagen hat.</div>
+    </div>
+    <div class="acol">
+      <div class="box key"><h2>Tipp</h2><p>Absatz 2 und der Anfang von Absatz 5 klingen wie Zustimmung zur Gegenmeinung. Lies genau weiter!</p></div>
+      <div class="box"><h2>1. Thema</h2><p>Worum geht es? Ein Satz: „Der Text beschäftigt sich mit der Frage, …“</p><div class="line"></div><div class="line"></div></div>
+      <div class="box"><h2>2. Position</h2><p>Was meint der Autor selbst? „Der Autor ist der Meinung, dass …, weil …“</p><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="box"><h2>3. Gedankengang</h2><p class="small">Pro Absatz: Was <b>tut</b> der Autor? (begründet, räumt ein, widerspricht, veranschaulicht, folgert …)</p>
+        <table><tr><th style="width:9%">Abs.</th><th style="width:19%">Z.</th><th>Was tut der Autor?</th></tr><tr><td>1</td><td></td><td></td></tr><tr><td>2</td><td></td><td></td></tr><tr><td>3</td><td></td><td></td></tr><tr><td>4</td><td></td><td></td></tr><tr><td>5</td><td></td><td></td></tr></table></div>
+      <div class="box"><h2>4. Verständnis-Check</h2><p>Welche Aussage gibt <b>nicht</b> die Meinung des Autors wieder?</p><ol type="a" class="mc"><li>Außer Marthe interessiert sich kaum jemand für den Krug.</li><li>Der Krug ist für das Stück ohne Bedeutung.</li><li>Die Bilder auf dem Krug zeigen staatliche Ordnung.</li><li>Am Ende bleibt der Krug zerbrochen.</li></ol></div>
+      <div class="box"><h2>5. Signalwörter</h2><p>Markiere die zwei <b>Einräumungen</b> („Tatsächlich … Insofern“, „Man kann … also“) und das Wort, mit dem der Autor jeweils <b>weiterführt</b>.</p></div>
+    </div>
+  </div>
+  <footer>Übungstext 5 · Viel Lärm um einen Krug?</footer>
+</section><section class="page"><header><div><div class="nr">Lösungen 1/3</div><h1>Lösungen zu Text 1 und 2</h1></div><div class="sub">Deine Formulierung darf abweichen,<br>der Sinn muss stimmen.</div></header>
+<div class="cols"><div class="col"><div class="box"><h2>Text 1: Zu viel Gelächter im Gerichtssaal</h2>
+      <p><b>Thema:</b> Der Text beschäftigt sich mit der Frage, ob eine Inszenierung des „Zerbrochnen Krugs“, die ganz auf Komik setzt, dem Stück gerecht wird.</p>
+      <p><b>Position:</b> Der Kritiker meint, die Inszenierung sei zwar unterhaltsam und gut gespielt, verharmlose aber Adams Machtmissbrauch und Eves Leid, weil sie nur auf Klamauk setze. Gute Komik müsse Adam entlarven, statt ihn zu verharmlosen.</p>
+      <table><tr><th style="width:6%">Abs.</th><th style="width:15%">Z.</th><th>Was tut der Autor?</th></tr><tr><td>1</td><td>Z. 1–6</td><td><b>Einordnung</b> des Stücks und <b>These</b>: Die Inszenierung bringt zum Lachen, „genau darin liegt ihr Problem“.</td></tr><tr><td>2</td><td>Z. 7–11</td><td><b>beschreibt</b> den Beginn und <b>lobt</b> den Hauptdarsteller (Stärken werden eingeräumt).</td></tr><tr><td>3</td><td>Z. 12–19</td><td><b>Wende</b> („Doch“) und <b>Kritik</b>: Adams Machtmissbrauch verschwindet. <b>Beleg</b>: Eves Aussage geht im Gelächter unter.</td></tr><tr><td>4</td><td>Z. 20–24</td><td><b>räumt ein</b> (der Text bietet Anlass zum Lachen) und nennt ein <b>Kriterium</b> („Aber“): worüber man lacht</td></tr><tr><td>5</td><td>Z. 25–28</td><td><b>Fazit</b> und <b>Bewertung</b>: unterhaltsam, aber zwiespältig, mit indirekter Empfehlung</td></tr></table>
+      <p style="margin-top:1mm"><b>Check:</b> <b>b</b>. „Niemand verlangt, aus dem Lustspiel eine Tragödie zu machen“ (4. Absatz). Der Kritiker will Komik, aber die richtige. a) ist sein Lob aus Absatz 2.</p>
+      <p><b>Signalwörter:</b> Wechsel zur Kritik: „Doch“ (Anfang 3. Absatz). Einräumung: „Dabei bietet Kleists Text durchaus Anlass zum Lachen“, danach „Aber“.</p></div><div class="box key"><h2>Muster: Gedankengang als Fließtext (Text 1)</h2>
+<p style="font-size:8.3pt">In seiner Theaterkritik bespricht der Autor eine Inszenierung von Kleists Lustspiel „Der zerbrochne Krug“. Nach einer kurzen Einordnung des Stücks stellt er die These auf, die Inszenierung bringe das Publikum zwar erfolgreich zum Lachen, gerade darin liege aber ihr Problem (vgl. Z. 1–6). Zunächst beschreibt er den komischen Beginn und lobt das Können des Hauptdarstellers (vgl. Z. 7–11). Anschließend kritisiert er, dass Adams Machtmissbrauch hinter dem Klamauk verschwinde. Als Beleg führt er an, dass Eves Aussage im Gelächter des Publikums untergehe (vgl. Z. 12–19). Er räumt ein, dass Kleists Text durchaus Anlass zum Lachen biete, betont jedoch, gute Komik müsse Adam entlarven, statt ihn zu verharmlosen (vgl. Z. 20–24). Abschließend bewertet er den Abend als unterhaltsam, aber zwiespältig: Wer verstehen wolle, warum Kleist ein Stück über Machtmissbrauch geschrieben habe, werde enttäuscht (vgl. Z. 25–28).</p>
+<p class="small"><b>Beachte:</b> Konjunktiv I für die Meinung des Autors · jeder Satz beginnt mit dem, was der Autor <b>tut</b> (stellt die These auf, beschreibt, kritisiert, räumt ein, bewertet) · Zeilenangaben · kein „Dann sagt er …“</p></div></div><div class="col"><div class="box"><h2>Text 2: Lustspiel mit Abgrund</h2>
+      <p><b>Thema:</b> Der Text beschäftigt sich mit der Frage, ob „Der zerbrochne Krug“ eine Komödie oder eine verkappte Tragödie ist.</p>
+      <p><b>Position:</b> Der Autor meint, das Stück sei eine echte Komödie und keine verkappte Tragödie, weil Adam nicht tragisch verblendet sei, sondern bewusst lüge. Harmlos sei es trotzdem nicht, denn gerade die Komik mache den Machtmissbrauch sichtbar.</p>
+      <table><tr><th style="width:6%">Abs.</th><th style="width:15%">Z.</th><th>Was tut der Autor?</th></tr><tr><td>1</td><td>Z. 1–7</td><td><b>Fragestellung</b> und <b>Gegenposition</b> aus der Forschung (verkappte Tragödie)</td></tr><tr><td>2</td><td>Z. 8–12</td><td>gibt das <b>Hauptargument der Gegenposition</b> wieder (Ödipus-Parallele). <i>Achtung: noch nicht die Meinung des Autors!</i></td></tr><tr><td>3</td><td>Z. 13–20</td><td><b>Wende</b> („jedoch“): <b>widerlegt</b> die Parallele (Ödipus weiß nichts, Adam weiß alles) und folgert daraus seine <b>These</b>: Komödie</td></tr><tr><td>4</td><td>Z. 21–26</td><td><b>schränkt ein</b> und <b>vertieft</b> („Das bedeutet nicht …“): nicht harmlos, Komik ist das Mittel des Ernstes</td></tr><tr><td>5</td><td>Z. 27–30</td><td><b>Fazit</b> („daher“): differenzierte Position mit Bild vom „Abgrund“</td></tr></table>
+      <p style="margin-top:1mm"><b>Check:</b> <b>b</b>. Diese Lesart gibt der Autor im 2. Absatz nur wieder („Wer das Stück so liest …“) und weist sie im 3. Absatz zurück.</p>
+      <p><b>Signalwörter:</b> Zurückweisung: „Diese Parallele trägt jedoch nur auf den ersten Blick“. Gegenüberstellung: „Ödipus weiß nicht …“ und „Adam dagegen weiß …“, „Aus der tragischen Verblendung wird … eine bewusste Lüge“.</p></div></div></div>
+<footer>Lösungen 1/3</footer></section><section class="page"><header><div><div class="nr">Lösungen 2/3</div><h1>Lösungen zu Text 3 und 4</h1></div><div class="sub">Deine Formulierung darf abweichen,<br>der Sinn muss stimmen.</div></header>
+<div class="cols"><div class="col"><div class="box"><h2>Text 3: Mehr als ein Opfer</h2>
+      <p><b>Thema:</b> Der Text beschäftigt sich mit der Frage, ob man Eve im „Zerbrochnen Krug“ vor allem als Opfer verstehen sollte.</p>
+      <p><b>Position:</b> Der Autor meint, die Deutung Eves als Opfer sei berechtigt, greife aber zu kurz. Eve sei eine handelnde Figur und die moralische Mitte des Stücks: Sie schweige aus Loyalität, fordere Vertrauen und kläre den Fall auf.</p>
+      <table><tr><th style="width:6%">Abs.</th><th style="width:15%">Z.</th><th>Was tut der Autor?</th></tr><tr><td>1</td><td>Z. 1–7</td><td>gibt eine <b>verbreitete Deutung</b> wieder (Eve als Opfer) und <b>räumt</b> ihre Berechtigung <b>ein</b></td></tr><tr><td>2</td><td>Z. 8–14</td><td><b>Wende</b> („Und doch“) und <b>These</b>: Die Deutung greift zu kurz. <b>Begründung</b>: Ihr Schweigen ist eine Entscheidung aus Loyalität.</td></tr><tr><td>3</td><td>Z. 15–20</td><td><b>weiteres Argument</b> und <b>Beispiel</b>: Der Konflikt mit Ruprecht zeigt Eves moralischen Anspruch.</td></tr><tr><td>4</td><td>Z. 21–26</td><td><b>Einwand</b> („Man mag einwenden“), <b>Einräumung</b> („Das ist richtig“) und <b>Entkräftung</b> („Aber“): Ihre Aussage klärt den Fall.</td></tr><tr><td>5</td><td>Z. 27–30</td><td><b>Fazit</b> („daher“) und <b>Kritik</b> an Inszenierungen, die Eve nur leiden lassen</td></tr></table>
+      <p style="margin-top:1mm"><b>Check:</b> <b>b</b>. Der Autor betont gerade, ihr Schweigen sei „nicht nur Ohnmacht“, sondern eine Entscheidung (2. Absatz). a) und d) räumt er ein, stimmt also zu.</p>
+      <p><b>Signalwörter:</b> „Diese Deutung ist berechtigt“, danach „Und doch greift sie zu kurz“. „Das ist richtig“, danach „Aber auch hier …“.</p></div></div><div class="col"><div class="box"><h2>Text 4: Die Macht der Ausrede</h2>
+      <p><b>Thema:</b> Der Text beschäftigt sich mit der Frage, welche Rolle Adams Sprache für seine Macht spielt.</p>
+      <p><b>Position:</b> Der Autor meint, Adams Sprache (Ausreden, Manipulation) sei das eigentliche Mittel seiner Macht. Die Wahrheit siege nur durch Beweise, nicht durch Worte. Das sei die beunruhigende Seite des Lustspiels: Wer über die Sprache verfüge, könne lange unangreifbar bleiben.</p>
+      <table><tr><th style="width:6%">Abs.</th><th style="width:15%">Z.</th><th>Was tut der Autor?</th></tr><tr><td>1</td><td>Z. 1–6</td><td>gibt die <b>übliche Sicht</b> wieder (komische Figur, Aussehen), <b>widerspricht</b> („Doch“) und nennt die <b>Richtung der These</b>: Sprache zeigt, wie Macht funktioniert</td></tr><tr><td>2</td><td>Z. 7–12</td><td><b>Beispiel 1</b>: die Ausreden in der ersten Szene, <b>Deutung</b>: Adams Wort gilt wegen seines Amtes</td></tr><tr><td>3</td><td>Z. 13–18</td><td><b>Beispiel 2</b> und <b>Vertiefung</b>: Im Prozess wird die Sprache zur Waffe. Wer das Wort führt, bestimmt die Wahrheit.</td></tr><tr><td>4</td><td>Z. 19–24</td><td><b>Erklärung</b>, warum die Strategie scheitert: an Beweisen (Perücke, Spur), nicht an Argumenten</td></tr><tr><td>5</td><td>Z. 25–30</td><td><b>Fazit</b> und <b>Zuspitzung</b>: die beunruhigende Seite. Hier steht die vollständige Position.</td></tr></table>
+      <p style="margin-top:1mm"><b>Check:</b> <b>b</b>. Der Autor sagt ausdrücklich, Adam scheitere „nicht daran, dass ihm jemand rhetorisch gewachsen wäre“, sondern an Dingen (4. Absatz).</p>
+      <p><b>Signalwörter:</b> Beispiele: Ausreden zu den Wunden, Katze in der Perücke, Zeugen unterbrechen, Verdacht auf Ruprecht, Perücke im Spalier, Klumpfuß-Spur. Deutungen: „Adams Wort gilt, weil er der Richter ist“, „Wer das Wort führt, bestimmt, was als wahr gilt“, „Gegen Beweise helfen keine Worte“.</p></div></div></div>
+<footer>Lösungen 2/3</footer></section><section class="page"><header><div><div class="nr">Lösungen 3/3</div><h1>Lösung zu Text 5 und Tipps</h1></div><div class="sub">Deine Formulierung darf abweichen,<br>der Sinn muss stimmen.</div></header>
+<div class="cols"><div class="col"><div class="box"><h2>Text 5: Viel Lärm um einen Krug?</h2>
+      <p><b>Thema:</b> Der Text beschäftigt sich mit der Frage, ob der zerbrochene Krug nur ein Vorwand für die Handlung ist oder eine eigene Bedeutung hat.</p>
+      <p><b>Position:</b> Der Autor meint, der Krug sei nicht bloß ein Vorwand, sondern ein Symbol: In ihm spiegle sich die zerbrochene staatliche Ordnung, die ausgerechnet der Richter selbst zerschlagen habe.</p>
+      <table><tr><th style="width:6%">Abs.</th><th style="width:15%">Z.</th><th>Was tut der Autor?</th></tr><tr><td>1</td><td>Z. 1–6</td><td>gibt die <b>verbreitete Meinung</b> wieder (der Krug als bloßer Vorwand, im Konjunktiv)</td></tr><tr><td>2</td><td>Z. 7–11</td><td><b>räumt ein</b> und <b>stützt</b> diese Sicht scheinbar mit Belegen („Tatsächlich“, „Insofern“). <i>Falle!</i></td></tr><tr><td>3</td><td>Z. 12–18</td><td><b>Wende</b> („allerdings“) und <b>Gegenbeobachtung</b>: Marthes Rede, die Bilder staatlicher Ordnung liegen in Scherben. Hier entsteht die <b>These</b>.</td></tr><tr><td>4</td><td>Z. 19–24</td><td><b>weiteres Argument</b> („Hinzu kommt“): Der Krug bleibt am Ende zerbrochen, Marthe geht leer aus.</td></tr><tr><td>5</td><td>Z. 25–29</td><td><b>Einräumung</b> („Man kann … also“), <b>Wertung</b> („aber … verschenkt“) und <b>These als Pointe</b> („Denn …“)</td></tr></table>
+      <p style="margin-top:1mm"><b>Check:</b> <b>b</b>. Das ist die Meinung der „vielen Leser“ aus dem 1. Absatz. Der Autor räumt nur ein, dass der Krug <i>auch</i> Anlass ist (a), widerspricht aber, dass er bedeutungslos sei.</p>
+      <p><b>Signalwörter:</b> Einräumung 1: „Tatsächlich … Insofern ist der Krug tatsächlich nur der Anlass“, danach „allerdings“. Einräumung 2: „Man kann den Krug also als Vorwand lesen“, danach „aber“.</p></div></div><div class="col"><div class="box key"><h2>Selbstcheck nach jedem Text</h2><ul class="chk">
+<li>Habe ich fremde Meinungen und die Autormeinung getrennt?</li>
+<li>Steht meine Position nach dem Wende-Signalwort?</li>
+<li>Passt jeder Absatz zu meiner Position?</li>
+<li>Habe ich für jeden Absatz ein Funktionsverb, nicht „sagt“?</li>
+<li>Steht die Meinung des Autors im Konjunktiv I?</li>
+</ul></div><div class="box"><h2>Weiter üben: jeder Kommentar ist eine Übung</h2>
+<p>Kommentare und Leitartikel aus Zeitungen (auch online, z. B. die Rubrik „Kommentar“ oder „Meinung“) haben fast immer denselben Aufbau wie diese Übungstexte.</p>
+<ol>
+<li>Überschrift lesen und raten: Wofür oder wogegen ist der Autor?</li>
+<li>Absätze nummerieren und am Rand je ein Funktionsverb notieren</li>
+<li>Fremde Meinungen einklammern, Wende-Wörter einkreisen</li>
+<li>Position in einem Satz aufschreiben (Konjunktiv I)</li>
+<li>Den Gedankengang in 5–6 Sätzen mit den Satzbausteinen vom Methodenblatt aufschreiben</li>
+</ol>
+<p class="tip"><b>Ziel:</b> 2–3 Texte pro Woche, ca. 20 Minuten pro Text. Nach ein paar Texten erkennst du die Muster automatisch.</p></div></div></div>
+<footer>Lösungen 3/3</footer></section>
+</body>
+</html>
