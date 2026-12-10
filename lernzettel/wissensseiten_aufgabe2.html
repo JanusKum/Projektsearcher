@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Wissensseiten Aufgabe 2 – Der zerbrochne Krug</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Inter", "DejaVu Sans", Arial, sans-serif;
+    font-size: 8.6pt; line-height: 1.32; color: #111;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .page {
+    width: 210mm; height: 297mm; padding: 9mm 10mm 8mm;
+    overflow: hidden; page-break-after: always; break-after: page;
+    display: flex; flex-direction: column;
+  }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+  header {
+    display: flex; justify-content: space-between; align-items: flex-end;
+    border-bottom: 2.2pt solid #111; padding-bottom: 2mm; margin-bottom: 3mm;
+  }
+  header .nr { font-size: 8pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #444; }
+  header h1 { font-size: 17pt; margin: 0; line-height: 1.1; font-weight: 800; }
+  header .sub { font-size: 8pt; color: #444; text-align: right; }
+  .cols { display: flex; gap: 4mm; flex: 1; min-height: 0; }
+  .col { flex: 1; display: flex; flex-direction: column; gap: 2.6mm; min-width: 0; }
+  .box { border: 0.8pt solid #333; border-radius: 2mm; padding: 2mm 2.6mm 2.2mm; }
+  .box h2 {
+    font-size: 9.6pt; margin: -2mm -2.6mm 1.6mm; padding: 1.2mm 2.6mm;
+    background: #e6e6e6; border-bottom: 0.8pt solid #333; border-radius: 2mm 2mm 0 0;
+    font-weight: 800;
+  }
+  .box.key { border-width: 1.6pt; }
+  .box.key h2 { background: #222; color: #fff; }
+  h3 { font-size: 8.8pt; margin: 1.4mm 0 .6mm; font-weight: 800; }
+  p { margin: 0 0 1mm; }
+  ul, ol { margin: 0 0 1mm; padding-left: 4.2mm; }
+  li { margin: 0 0 .5mm; }
+  b, strong { font-weight: 700; }
+  table { width: 100%; border-collapse: collapse; font-size: 8.1pt; }
+  th, td { border: 0.6pt solid #666; padding: .8mm 1.2mm; vertical-align: top; text-align: left; }
+  th { background: #efefef; font-weight: 700; }
+  .tip { background: #f2f2f2; border-left: 2.4pt solid #111; padding: 1.2mm 2mm; margin: 1mm 0; }
+  .small { font-size: 7.8pt; color: #333; }
+  .two { display: flex; gap: 2mm; }
+  .two > div { flex: 1; }
+  .line { border-bottom: 0.6pt dotted #555; height: 5.2mm; }
+  .chk li { list-style: none; margin-left: -4.2mm; }
+  .chk li::before { content: "☐  "; font-size: 9pt; }
+  .tag { display: inline-block; border: 0.7pt solid #111; border-radius: 1mm; padding: 0 1.2mm; font-size: 7.4pt; font-weight: 700; }
+  .flow { display: flex; align-items: stretch; gap: 1mm; margin: 1mm 0; }
+  .flow div { flex: 1; border: 0.8pt solid #333; border-radius: 1.4mm; padding: 1mm; text-align: center; font-size: 7.9pt; }
+  .flow div b { display: block; font-size: 8.6pt; }
+  .arrow { flex: 0 0 auto !important; border: none !important; padding: 1mm 0 !important; align-self: center; }
+  footer { font-size: 7pt; color: #666; text-align: right; margin-top: 2mm; }
+  .q { font-weight: 700; margin-top: 1mm; }
+</style>
+</head>
+<body>
+
+<!-- ===================== W1 ===================== -->
+<section class="page">
+  <header>
+    <div><div class="nr">Wissensseite 1 von 4 · Aufgabe 2</div><h1>Kontext &amp; Gattung: Komödie oder Tragödie?</h1></div>
+    <div class="sub">Hintergrundwissen und Belege<br>für die Erörterung</div>
+  </header>
+  <div class="cols">
+    <div class="col">
+      <div class="box key"><h2>Entstehung und Kontext</h2>
+        <ul>
+          <li><b>Heinrich von Kleist</b> (1777–1811): preußischer Offizierssohn, verließ das Militär, um zu schreiben. Er steht zwischen Klassik und Romantik und lässt sich keiner Epoche eindeutig zuordnen.</li>
+          <li><b>Anstoß 1802 in Bern:</b> Kleist und zwei Freunde wetteiferten, wer aus einem französischen Kupferstich die beste Dichtung macht. Der Stich hieß „Le juge, ou la cruche cassée“ (Der Richter oder der zerbrochene Krug) und zeigt eine Gerichtsszene um einen zerbrochenen Krug.</li>
+          <li><b>Vorrede:</b> Kleist beschreibt den Stich. Der Schreiber blicke den Richter misstrauisch an „wie Kreon […] den Ödip“. Damit legt Kleist die <b>Ödipus-Parallele</b> selbst nahe.</li>
+          <li><b>Uraufführung 1808 in Weimar</b> unter Goethe: Er teilte den Einakter in drei Akte auf, das Stück wirkte langatmig und fiel durch. Heute ist es eines der meistgespielten deutschen Lustspiele.</li>
+        </ul>
+        <p class="tip"><b>In der Erörterung nutzbar:</b> Das Stück war von Anfang an <b>Deutungssache</b>. Schon die erste Inszenierung hat das Stück stark geprägt. Das ist ein Argument dafür, dass Inszenierungen das Stück deuten dürfen und müssen.</p></div>
+      <div class="box"><h2>Gattungsmerkmale im Vergleich</h2>
+        <table>
+          <tr><th style="width:24%"></th><th>Komödie (Lustspiel)</th><th>Tragödie</th></tr>
+          <tr><td><b>Figuren</b></td><td>niedere Stände: Bürger, Bauern</td><td>hohe Stände: Könige, Adel (Ständeklausel)</td></tr>
+          <tr><td><b>Konflikt</b></td><td>Schwächen, Laster, Verwechslung</td><td>unlösbarer Konflikt, Schuld, Schicksal</td></tr>
+          <tr><td><b>Fallhöhe</b></td><td>gering, der Sturz ist lächerlich</td><td>hoch, der Sturz ist erschütternd</td></tr>
+          <tr><td><b>Ausgang</b></td><td>glücklich, Ordnung wiederhergestellt</td><td>Katastrophe, oft Tod</td></tr>
+          <tr><td><b>Wirkung</b></td><td>Verlachen: Fehler erkennen</td><td>Mitleid und Furcht, Erschütterung</td></tr>
+        </table></div>
+      <div class="box"><h2>Positionen aus der Forschung (aus eurem Buch)</h2>
+        <ul>
+          <li><b>Walter Hettche:</b> Das Stück ist ein Lustspiel. Komisch sind aber nicht so sehr Adams Handlungen, sondern die <b>Art und Weise, wie Schreiber Licht ihn entlarvt</b>.</li>
+          <li><b>Oskar Seidlin:</b> Er wird als Beleg dafür angeführt, dass die Forschung das Stück überwiegend als Lustspiel sieht.</li>
+          <li><b>Gegenposition:</b> Einige Interpreten sprechen wegen der ernsten Themen von einer „verkappten Tragödie“.</li>
+        </ul></div>
+    </div>
+    <div class="col">
+      <div class="box key"><h2>Belege für das Lustspiel</h2>
+        <table>
+          <tr><th style="width:30%">Art der Komik</th><th>Beleg im Stück</th></tr>
+          <tr><td><b>Figurenkomik</b></td><td>Adam mit Glatze, Klumpfuß und Wunden am Kopf. Brigitte hält den Täter deshalb für den Teufel.</td></tr>
+          <tr><td><b>Sprachkomik</b></td><td>absurde Ausreden: Sturz am Ofen, „die Katze hat in die Perücke gejungt“. Dazu Wortspiele und Doppeldeutigkeiten.</td></tr>
+          <tr><td><b>Situationskomik</b></td><td>Der Täter sitzt als Richter über seinen eigenen Fall und muss vor dem Revisor Walter ein ordentliches Verfahren vorspielen.</td></tr>
+          <tr><td><b>Dramatische Ironie</b></td><td>Die Zuschauer ahnen früh, dass Adam der Täter ist. Jede Ausrede wird so doppelt komisch.</td></tr>
+          <tr><td><b>Vorausdeutung</b></td><td>Adam erzählt, er habe geträumt, er säße als Richter über sich selbst und verurteilte sich.</td></tr>
+          <tr><td><b>Milieu und Ausgang</b></td><td>Dorfgericht, Bauern. Am Ende ist der Täter entlarvt, und Eve und Ruprecht versöhnen sich.</td></tr>
+        </table></div>
+      <div class="box key"><h2>Belege für tragische Elemente</h2>
+        <table>
+          <tr><th style="width:30%">Element</th><th>Beleg im Stück</th></tr>
+          <tr><td><b>Eves Not</b></td><td>Adam erpresst sie: Ruprecht müsse sonst als Soldat nach Ostindien (gefürchtet wegen Fieber und Tod). Für ein falsches Attest verlangt er sexuelle Gefälligkeiten.</td></tr>
+          <tr><td><b>Isolation</b></td><td>Ruprecht beschimpft Eve, die Mutter setzt sie unter Druck, niemand glaubt ihr ohne Beweis.</td></tr>
+          <tr><td><b>Ödipus-Struktur</b></td><td>Ein Richter sucht einen Täter, der er selbst ist (analytisches Drama).</td></tr>
+          <tr><td><b>Ungerechtes Ende</b></td><td>Adam flieht, Walter schützt das Ansehen des Gerichts, Marthe bekommt kein Recht für ihren Krug.</td></tr>
+        </table></div>
+      <div class="box"><h2>Das wichtigste Gegenargument zur Ödipus-These</h2>
+        <p><b>Ödipus</b> weiß nicht, dass er der Täter ist. Er ist <i>verblendet</i>, sucht ehrlich die Wahrheit und geht an ihr zugrunde. Das ist tragisch.</p>
+        <p><b>Adam</b> weiß von Anfang an alles. Er sucht die Wahrheit nicht, er <i>verhindert</i> sie. Aus tragischer Verblendung wird bewusste Lüge, und die ist Komödienstoff.</p>
+        <p class="tip"><b>Fazit-Formel für die Klausur:</b> Ein Lustspiel mit tragischem Kern. Die Komik ist kein Gegensatz zum Ernst, sondern macht ihn sichtbar.</p></div>
+    </div>
+  </div>
+  <footer>Wissensseite 1 · Kontext &amp; Gattung</footer>
+</section>
+
+<!-- ===================== W2 ===================== -->
+<section class="page">
+  <header>
+    <div><div class="nr">Wissensseite 2 von 4 · Aufgabe 2</div><h1>Machtmissbrauch &amp; Justiz</h1></div>
+    <div class="sub">Täter · System · Opfer<br>mit Belegen aus dem Stück</div>
+  </header>
+  <div class="cols">
+    <div class="col">
+      <div class="box key"><h2>Wie Adam seine Macht missbraucht</h2>
+        <table>
+          <tr><th style="width:28%">Machtmittel</th><th>Beleg</th></tr>
+          <tr><td><b>Amt und Drohung</b></td><td>Er nutzt sein Wissen über die Aushebung von Soldaten (Ostindien) und sein Amt, um Eve zu erpressen.</td></tr>
+          <tr><td><b>Täuschung</b></td><td>Er verspricht ein falsches Attest. Am Ende stellt sich heraus, dass die Drohung mit Ostindien gelogen war.</td></tr>
+          <tr><td><b>Sprache</b></td><td>Er unterbricht Zeugen, stellt Suggestivfragen und verdreht Aussagen.</td></tr>
+          <tr><td><b>Verdacht lenken</b></td><td>Er drängt auf eine Verurteilung Ruprechts und lenkt von sich ab.</td></tr>
+          <tr><td><b>Einschüchterung</b></td><td>Durch seine Stellung als Richter traut sich Eve nicht zu sprechen.</td></tr>
+        </table>
+        <p class="tip"><b>Kernsatz:</b> Adam ist <b>Richter in eigener Sache</b>. Das Prinzip der Unparteilichkeit, die Grundlage jeder Justiz, ist auf den Kopf gestellt.</p></div>
+      <div class="box"><h2>Wie der Machtmissbrauch scheitert</h2>
+        <ul>
+          <li>Nicht durch Argumente, sondern durch <b>Beweise</b>: Frau Brigitte findet die Perücke am Spalier unter Eves Fenster und folgt der Spur eines Klumpfußes im Schnee.</li>
+          <li>Licht treibt die Aufklärung voran, Walter lässt sie zu. Erst <b>Eves Aussage</b> macht die Erpressung öffentlich.</li>
+          <li><b>Für die Erörterung:</b> Ohne Zufall (die verlorene Perücke) hätte Adam womöglich gewonnen. Das ist ein Argument für die ernste, beunruhigende Seite des Stücks.</li>
+        </ul></div>
+      <div class="box"><h2>Die Opfer</h2>
+        <ul>
+          <li><b>Eve:</b> erpresst, genötigt, zum Schweigen gebracht. Sie schweigt aus Angst <i>und</i> aus Loyalität zu Ruprecht. Am Ende spricht sie.</li>
+          <li><b>Ruprecht:</b> wird zu Unrecht beschuldigt und fast verurteilt. Er verliert vorübergehend das Vertrauen in Eve.</li>
+          <li><b>Marthe:</b> will Recht statt Ersatz und geht als Einzige leer aus.</li>
+        </ul></div>
+    </div>
+    <div class="col">
+      <div class="box key"><h2>Einzeltäter oder System?</h2>
+        <h3>Belege für Kritik am System</h3>
+        <ul>
+          <li><b>Kein Einzelfall:</b> Licht berichtet zu Beginn, Walter habe im Nachbardorf Holla Richter und Schreiber ihres Amtes enthoben. Der Richter dort habe sich daraufhin erhängen wollen. Missstände gibt es also auch anderswo.</li>
+          <li><b>Walter:</b> Er durchschaut Adam früh, lässt ihn aber weiterverhandeln. Ihm geht es vor allem um das <b>Ansehen des Gerichts</b>, nicht um Gerechtigkeit für die Opfer. Am Ende will er einen Skandal vermeiden.</li>
+          <li><b>Licht:</b> Er hilft der Wahrheit, will aber selbst Richter werden und handelt also auch aus <b>Ehrgeiz</b>. Am Ende soll er Adams Amt übernehmen: Ein Mann wird ausgetauscht, die Strukturen bleiben.</li>
+          <li><b>Abhängigkeit:</b> Die Dorfbewohner sind dem Richter ausgeliefert. Es gibt keine unabhängige Instanz vor Ort.</li>
+        </ul>
+        <h3>Belege für Kritik am Einzeltäter</h3>
+        <ul>
+          <li>Adam ist eindeutig der Schuldige und wird entlarvt.</li>
+          <li>Die Revision durch Walter funktioniert am Ende, und die Obrigkeit greift ein.</li>
+        </ul>
+        <p class="tip"><b>Differenzierte These:</b> Kleist zeigt einen Einzeltäter, kritisiert aber zugleich ein System, das ihn lange schützt und nur halbherzig korrigiert.</p></div>
+      <div class="box"><h2>Wahrheit und Recht: Begriffe für die Erörterung</h2>
+        <ul>
+          <li><b>Rechtsbeugung:</b> Ein Richter entscheidet bewusst gegen das Recht.</li>
+          <li><b>Befangenheit:</b> Der Richter ist selbst betroffen und darf nicht urteilen.</li>
+          <li><b>Revision:</b> Eine höhere Instanz kontrolliert, hier Walter aus Utrecht.</li>
+          <li><b>Indizienbeweis:</b> Beweis durch Spuren (Perücke, Fußspur), nicht durch ein Geständnis.</li>
+          <li><b>Aufklärung:</b> Vernunft und Wahrheit statt Autorität, sprechend im Namen „Licht“.</li>
+        </ul></div>
+      <div class="box"><h2>Symbol: der Krug</h2>
+        <p>Marthe beschreibt in einer langen Rede die Bilder auf dem Krug: die <b>Übergabe der Niederlande</b> durch Kaiser Karl V. an seinen Sohn Philipp. Ein Bild <b>staatlicher Ordnung</b> liegt in Scherben, im Gericht eines Richters, der das Recht bricht. Am Ende bleibt der Krug zerbrochen: Die Ordnung ist nicht vollständig wiederhergestellt.</p></div>
+    </div>
+  </div>
+  <footer>Wissensseite 2 · Machtmissbrauch &amp; Justiz</footer>
+</section>
+
+<!-- ===================== W3 ===================== -->
+<section class="page">
+  <header>
+    <div><div class="nr">Wissensseite 3 von 4 · Aufgabe 2</div><h1>Inszenierung &amp; Verfilmung</h1></div>
+    <div class="sub">Mittel · Ulm 2022 · Film 1937<br>Werktreue oder Aktualisierung</div>
+  </header>
+  <div class="cols">
+    <div class="col">
+      <div class="box key"><h2>Was eine Inszenierung entscheiden muss</h2>
+        <p>Der Dramentext legt vieles nicht fest. Jede Inszenierung ist deshalb eine <b>Deutung</b>.</p>
+        <table>
+          <tr><th style="width:30%">Mittel</th><th>Deutungsfrage</th></tr>
+          <tr><td>Bühnenbild, Raum</td><td>Historisches Dorf oder abstrakter, zeitloser Raum? Weit oder beengend?</td></tr>
+          <tr><td>Licht</td><td>Wer steht im Licht und wer im Dunkeln? (Eve „allein im Rampenlicht“)</td></tr>
+          <tr><td>Kostüm, Maske</td><td>Adam als lächerlicher Clown oder als bedrohlicher „Unhold“?</td></tr>
+          <tr><td>Schauspiel</td><td>Körperkomik oder ernste Figurenzeichnung? Wie viel Raum bekommt Eve?</td></tr>
+          <tr><td>Musik, Ton</td><td>Markiert sie Wendepunkte oder sorgt sie für Stimmung?</td></tr>
+          <tr><td>Striche, Fassung</td><td>Was wird gekürzt? Welches Ende wird gespielt?</td></tr>
+        </table></div>
+      <div class="box key"><h2>Theater Ulm 2022 (Arnold)</h2>
+        <ul>
+          <li>Regie: Jasper Brandis · Bühnenbild: Andreas Freichels · Adam: Frank Röder</li>
+          <li><b>Raum:</b> Guckkastenbühne mit trostloser, rechtwinkliger Architektur, „mal riesig und mal klaustrophobisch eng“ (Z. 15 f.)</li>
+          <li><b>Adam:</b> „leicht überdreht“, mit „Körperkomik“, ein „Kleindespot“ (Z. 28–30) in einem „Biotop“ aus Betrügereien (Z. 32)</li>
+          <li><b>Wende:</b> In der 2. Spielhälfte wird die Komödie verlassen (Z. 41 ff.). Die Bühne fährt zurück, und Eve steht „allein im Rampenlicht“ als „das eigentliche Opfer“ (Z. 49–52).</li>
+          <li><b>Deutung:</b> MeToo-Bezug, das „konnotationsfreie“ Bühnenbild macht das Stück zur Gegenwart (Z. 52–57).</li>
+        </ul>
+        <p class="small"><b>Pro gelungen:</b> Opferperspektive, klare Wende, zeitloser Raum. <b>Kontra:</b> Die überdrehte Komik der 1. Hälfte kann verharmlosen. Ist ein „Vergnügen“ (Z. 21) beim Thema Machtmissbrauch angemessen?</p></div>
+    </div>
+    <div class="col">
+      <div class="box"><h2>Verfilmung 1937 (Gustav Ucicky)</h2>
+        <ul>
+          <li>Emil Jannings als Adam, einer der größten Filmstars seiner Zeit</li>
+          <li><b>Kontext:</b> entstanden im NS-Staat. Unterhaltungsfilme sollten ablenken und unterhalten. Offene Kritik an Amtsträgern war in der Diktatur heikel.</li>
+          <li><b>Prüffragen mit deinen Notizen aus dem Unterricht:</b> Steht Adams Komik im Zentrum? Wie viel Raum bekommt Eves Not? Wie wird die Obrigkeit (Walter) gezeigt?</li>
+        </ul>
+        <p class="tip"><b>Vergleichsthese:</b> Jede Zeit hebt etwas anderes hervor. 1937 eher den komischen Star-Adam, 2022 eher das Opfer und die Machtstrukturen. Beides ist im Text angelegt.</p></div>
+      <div class="box key"><h2>Werktreue oder Aktualisierung?</h2>
+        <h3>Pro Werktreue</h3>
+        <ul>
+          <li>Der Text und die Absicht des Autors verdienen Respekt.</li>
+          <li>Die Gefahr, ein Stück von 1808 mit heutiger Brille zu überdeuten</li>
+          <li>Das Publikum will Kleist sehen, nicht nur das Konzept der Regie.</li>
+        </ul>
+        <h3>Pro Aktualisierung</h3>
+        <ul>
+          <li>Die Absicht des Autors ist nicht eindeutig feststellbar. Jede Aufführung deutet.</li>
+          <li>Ein zeitloser Raum macht das Thema für heute erkennbar.</li>
+          <li>Klassiker bleiben nur lebendig, wenn sie das Publikum erreichen.</li>
+        </ul>
+        <p class="tip"><b>Kriterium für dein Fazit:</b> Eine Aktualisierung überzeugt, wenn sie etwas sichtbar macht, das <b>im Text angelegt</b> ist, zum Beispiel Eves Opferrolle.</p></div>
+      <div class="box"><h2>Kriterien: Wann ist eine Inszenierung „gelungen“?</h2>
+        <ol>
+          <li><b>Textnähe:</b> Lässt sich die Deutung am Dramentext belegen?</li>
+          <li><b>Schlüssigkeit:</b> Passen Raum, Spiel, Licht und Musik zusammen?</li>
+          <li><b>Balance:</b> Bleiben Komik und Ernst beide erkennbar?</li>
+          <li><b>Figurenzeichnung:</b> Werden die Figuren vielschichtig gezeigt, auch Eve?</li>
+          <li><b>Gegenwartsbezug:</b> Erkennt das heutige Publikum das Thema?</li>
+        </ol></div>
+    </div>
+  </div>
+  <footer>Wissensseite 3 · Inszenierung &amp; Verfilmung</footer>
+</section>
+
+<!-- ===================== W4 ===================== -->
+<section class="page">
+  <header>
+    <div><div class="nr">Wissensseite 4 von 4 · Aufgabe 2</div><h1>Aktualität &amp; Spickzettel für die Erörterung</h1></div>
+    <div class="sub">Gegenwartsbezüge · typische Fragen<br>Fachbegriffe im Satz</div>
+  </header>
+  <div class="cols">
+    <div class="col">
+      <div class="box key"><h2>Ist das Thema heute noch aktuell?</h2>
+        <h3>Pro: ja</h3>
+        <ul>
+          <li><b>MeToo</b> (ab 2017): Mächtige nutzen Abhängigkeiten sexuell aus, Betroffene schweigen aus Angst um ihre Karriere. Das entspricht Eves Lage.</li>
+          <li><b>Machtmissbrauch in Institutionen</b> (Sport, Kultur, Kirche, Arbeitsplatz): Die Institution schützt oft eher ihren Ruf als die Opfer. Das entspricht Walters Verhalten.</li>
+          <li><b>Korruption und Vetternwirtschaft:</b> Amtsträger vertuschen eigene Verfehlungen.</li>
+          <li><b>Unabhängige Justiz ist nicht überall selbstverständlich:</b> In autoritären Staaten urteilen Gerichte im Sinne der Mächtigen.</li>
+          <li><b>Vorverurteilung und Fake News:</b> Wie Ruprecht glauben viele dem Augenschein statt den Beweisen.</li>
+        </ul>
+        <h3>Kontra: nur eingeschränkt</h3>
+        <ul>
+          <li><b>Rechtsstaat:</b> In Deutschland sind Richter unabhängig und nur dem Gesetz unterworfen (Art. 97 GG). Ein befangener Richter darf nicht entscheiden.</li>
+          <li><b>Kontrolle:</b> Berufung und Revision, Pressefreiheit, Beschwerdestellen</li>
+          <li><b>Gleichberechtigung:</b> Die Stellung der Frau ist heute rechtlich eine völlig andere als um 1800.</li>
+        </ul>
+        <p class="tip"><b>Fazit-Idee:</b> Die Strukturen haben sich geändert, die <b>Mechanismen</b> (Abhängigkeit, Schweigen, Schutz der Institution) sind geblieben. Deshalb ist das Stück aktuell.</p></div>
+      <div class="box"><h2>Fachbegriffe richtig im Satz</h2>
+        <ul>
+          <li>Durch die <b>dramatische Ironie</b> weiß das Publikum mehr als die Figuren und durchschaut Adams Ausreden.</li>
+          <li>Als <b>analytisches Drama</b> deckt das Stück eine vergangene Tat schrittweise auf.</li>
+          <li>Adams <b>Fallhöhe</b> ist gering, weshalb sein Sturz eher komisch als tragisch wirkt.</li>
+          <li>Die Inszenierung <b>aktualisiert</b> das Stück, indem sie es in einen zeitlosen Raum versetzt.</li>
+        </ul></div>
+    </div>
+    <div class="col">
+      <div class="box key"><h2>Typische Erörterungsfragen: Spickzettel</h2>
+        <p class="q">1. Ist das Stück eher Lustspiel oder Tragödie?</p>
+        <p class="small">Pro Lustspiel: Komik, dramatische Ironie, Ausgang, Hettche · Pro Tragödie: Eve, Ödipus-Struktur, ungerechtes Ende · <b>Fazit:</b> Lustspiel mit tragischem Kern (Ödipus-Gegenargument nutzen!)</p>
+        <p class="q">2. Problematisiert die Inszenierung den Machtmissbrauch gelungen?</p>
+        <p class="small">Pro: Raum, Wende, Eve im Rampenlicht · Kontra: Klamauk, „Vergnügen“ · <b>Fazit:</b> nach den Kriterien von Wissensseite 3 urteilen</p>
+        <p class="q">3. Verharmlost die Komik den Machtmissbrauch, oder entlarvt sie ihn?</p>
+        <p class="small">Verharmlost: Lachen über einen Täter, lächerlicher Adam · Entlarvt: Verlachen, das Publikum durchschaut ihn · <b>Fazit:</b> Es kommt darauf an, worüber gelacht wird.</p>
+        <p class="q">4. Kritisiert Kleist einen Einzeltäter oder das System?</p>
+        <p class="small">Belege: Holla, Walter, Licht als Nachfolger, Marthes offene Klage · <b>Fazit:</b> Einzeltäter <i>und</i> System</p>
+        <p class="q">5. Ist das Thema heute noch relevant?</p>
+        <p class="small">MeToo, Institutionen, Justiz weltweit · Grenzen durch den Rechtsstaat · <b>Fazit:</b> Die Mechanismen sind geblieben.</p>
+        <p class="q">6. Sollte man Klassiker modern inszenieren?</p>
+        <p class="small">Werktreue oder Aktualisierung (Wissensseite 3) · <b>Fazit:</b> ja, wenn es im Text angelegt ist</p></div>
+      <div class="box"><h2>So nutzt du das Wissen in der Klausur</h2>
+        <ol>
+          <li>Die Erörterungsfrage genau bestimmen: Welche der 6 Fragen ist es, oder eine Mischung?</li>
+          <li>Passende Belege von diesen Seiten in die Pro/Kontra-Tabelle übernehmen.</li>
+          <li>Jeden Beleg nach B · B · B · R ausbauen: Behauptung, Begründung, Beleg und Rückbezug zur Frage.</li>
+          <li><b>Immer auf den Sachtext zurückbeziehen:</b> „Anders als Arnold meint, …“ oder „Arnolds These lässt sich stützen, denn …“</li>
+          <li>Das Fazit differenziert formulieren (siehe die Fazit-Ideen).</li>
+        </ol>
+        <p class="tip"><b>Wichtig:</b> Die Erörterung muss sich auf das <b>Drama</b> stützen, nicht nur auf den Sachtext. Pro Argument mindestens ein Beleg aus dem Stück!</p></div>
+    </div>
+  </div>
+  <footer>Wissensseite 4 · Aktualität &amp; Spickzettel</footer>
+</section>
+
+</body>
+</html>
